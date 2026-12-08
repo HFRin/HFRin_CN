@@ -1,0 +1,250 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1723532985679704064",
+    "conversation_id": "2126623088049902000",
+    "created_at": "2026-11-28T10:51:54.000Z",
+    "display_text_range": [
+      13,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-28T11:51:54.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126630156332855316"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1692168065650462720",
+          "start": 0,
+          "username": "EveningCity"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126630156332855316",
+    "in_reply_to_user_id": "1692168065650462720",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 1,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126629260018499801",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@EveningCity 臭唐氏😡👊🏻"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1723532985679704064",
+        "conversation_id": "2126623088049902000",
+        "created_at": "2026-11-28T10:51:54.000Z",
+        "display_text_range": [
+          13,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T11:51:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126630156332855316"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1692168065650462720",
+              "start": 0,
+              "username": "EveningCity"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126630156332855316",
+        "in_reply_to_user_id": "1692168065650462720",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126629260018499801",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@EveningCity 臭唐氏😡👊🏻"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1692168065650462720",
+        "conversation_id": "2126623088049902000",
+        "created_at": "2026-11-28T10:48:21.000Z",
+        "display_text_range": [
+          10,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T11:48:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126629260018499801"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1723532985679704064",
+              "start": 0,
+              "username": "HFRin_CN"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126629260018499801",
+        "in_reply_to_user_id": "1723532985679704064",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126627694834245936",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@HFRin_CN （发出了一些糖笑声）"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-12T02:47:55.000Z",
+        "description": "Oct 2007 | SCU | Computer Network major | 165cm/46kg | Network Operations | Huawei HCIE-Datacom | CISP certified (CNITSEC) \nHRT since 24.03.19✨\nOpen to friends",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "hfrin.com",
+                "end": 23,
+                "expanded_url": "https://www.hfrin.com/",
+                "start": 0,
+                "url": "https://t.co/N9WRdgcDlZ"
+              }
+            ]
+          }
+        },
+        "id": "1723532985679704064",
+        "is_identity_verified": false,
+        "location": "不明",
+        "most_recent_tweet_id": "2126630156332855316",
+        "name": "HFRin🍼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1723532985679704064/1795720558",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114715648920371200/m9lZGIvV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2583,
+          "following_count": 219,
+          "like_count": 2544,
+          "listed_count": 4,
+          "media_count": 509,
+          "tweet_count": 2969
+        },
+        "url": "https://t.co/N9WRdgcDlZ",
+        "username": "HFRin_CN",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-08-17T13:34:52.000Z",
+        "description": "07年 高三在读📖丨坐标成都 欢迎贴贴🐱丨HRT 2024.3.7🌸丨永远怀念 @eve_city 😭丨 喜欢音游和轨交🚇丨一直爱 @Dymoons_tis🥰",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 49,
+                "start": 40,
+                "username": "eve_city"
+              },
+              {
+                "end": 78,
+                "start": 66,
+                "username": "Dymoons_tis"
+              }
+            ]
+          }
+        },
+        "id": "1692168065650462720",
+        "is_identity_verified": false,
+        "location": "Estradiol Planet",
+        "most_recent_tweet_id": "2126629816984301912",
+        "name": "雨城EveCity🍥",
+        "pinned_tweet_id": "2037492746257322133",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1692168065650462720/1781796232",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2126188363619422208/0E7pv88f_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 367,
+          "following_count": 292,
+          "like_count": 3888,
+          "listed_count": 1,
+          "media_count": 114,
+          "tweet_count": 868
+        },
+        "url": "",
+        "username": "EveningCity",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

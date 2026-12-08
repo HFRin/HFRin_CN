@@ -1,0 +1,239 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2111121457078296576"
+      ]
+    },
+    "author_id": "1723532985679704064",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2111121467979260243",
+    "created_at": "2026-10-16T15:45:55.000Z",
+    "display_text_range": [
+      0,
+      102
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-16T16:45:55.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2111121467979260243"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/fLCChWC1Lt",
+          "end": 126,
+          "expanded_url": "https://x.com/HFRin_CN/status/2111121467979260243/photo/1",
+          "media_key": "3_2111121457078296576",
+          "start": 103,
+          "url": "https://t.co/fLCChWC1Lt"
+        }
+      ]
+    },
+    "geo": {
+      "place_id": "c999e6a453e9ef72"
+    },
+    "id": "2111121467979260243",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2111121457078296576"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "颠覆了天下😡贪一夜浮夸🌌\n人生只不过💪🏻一场厮杀⚔️\n赤血染黄沙🤜🤛青春成白发🦳\n若是真英雄🥴怎会怕💪\n快刀斩乱麻🔪金戈伴铁马🐎\n收拾旧山河🖼再出发🚩\n不死的战马🐴心不会崩塌❤️‍🔥\n我是真英雄🤴怎会假✅ https://t.co/fLCChWC1Lt"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1171,
+        "media_key": "3_2111121457078296576",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUw1x67bYAA87KW.jpg",
+        "width": 1259
+      }
+    ],
+    "places": [
+      {
+        "country": "North Korea",
+        "country_code": "KP",
+        "full_name": "North Korea",
+        "geo": {
+          "bbox": [
+            124.18079,
+            37.6036389,
+            130.6980295,
+            43.0115891
+          ],
+          "properties": {},
+          "type": "Feature"
+        },
+        "id": "c999e6a453e9ef72",
+        "name": "North Korea",
+        "place_type": "country"
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111121457078296576"
+          ]
+        },
+        "author_id": "1723532985679704064",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2111121467979260243",
+        "created_at": "2026-10-16T15:45:55.000Z",
+        "display_text_range": [
+          0,
+          102
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T16:45:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111121467979260243"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/fLCChWC1Lt",
+              "end": 126,
+              "expanded_url": "https://x.com/HFRin_CN/status/2111121467979260243/photo/1",
+              "media_key": "3_2111121457078296576",
+              "start": 103,
+              "url": "https://t.co/fLCChWC1Lt"
+            }
+          ]
+        },
+        "geo": {
+          "place_id": "c999e6a453e9ef72"
+        },
+        "id": "2111121467979260243",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2111121457078296576"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "颠覆了天下😡贪一夜浮夸🌌\n人生只不过💪🏻一场厮杀⚔️\n赤血染黄沙🤜🤛青春成白发🦳\n若是真英雄🥴怎会怕💪\n快刀斩乱麻🔪金戈伴铁马🐎\n收拾旧山河🖼再出发🚩\n不死的战马🐴心不会崩塌❤️‍🔥\n我是真英雄🤴怎会假✅ https://t.co/fLCChWC1Lt"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-12T02:47:55.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "BT",
+              "full_name": "Bhutan",
+              "geo": {
+                "coordinates": [
+                  90.5,
+                  27.5
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "2007.10/准大二休学中/165-46kg/已有对象/欢迎扩列",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "hfrin.com",
+                "end": 23,
+                "expanded_url": "https://www.hfrin.com/",
+                "start": 0,
+                "url": "https://t.co/N9WRdgdbbx"
+              }
+            ]
+          }
+        },
+        "id": "1723532985679704064",
+        "is_identity_verified": false,
+        "location": "不明",
+        "most_recent_tweet_id": "2111121467979260243",
+        "name": "HFRin🍼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1723532985679704064/1773728873",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2052322043283259392/ncPV9icw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2604,
+          "following_count": 208,
+          "like_count": 2462,
+          "listed_count": 4,
+          "media_count": 484,
+          "tweet_count": 2847
+        },
+        "url": "https://t.co/N9WRdgdbbx",
+        "username": "HFRin_CN",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

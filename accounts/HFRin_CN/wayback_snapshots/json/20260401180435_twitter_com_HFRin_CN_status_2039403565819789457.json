@@ -1,0 +1,163 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2039403562229473280"
+      ]
+    },
+    "author_id": "1723532985679704064",
+    "conversation_id": "2039403565819789457",
+    "created_at": "2026-04-01T18:04:35.000Z",
+    "edit_controls": {
+      "editable_until": "2026-04-01T19:04:35.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2039403565819789457"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/UStyuOnRIj",
+          "end": 91,
+          "expanded_url": "https://x.com/HFRin_CN/status/2039403565819789457/photo/1",
+          "media_key": "3_2039403562229473280",
+          "start": 68,
+          "url": "https://t.co/UStyuOnRIj"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2039403565819789457",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 1,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "上天若赐我一副细腻的性格，也请一并赐我一副强大的心脏，倘若我的心注定会捕捉每一丝的情绪波动，那么我也想要一副...不那莫容易破碎的伪装 https://t.co/UStyuOnRIj"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1763,
+        "media_key": "3_2039403562229473280",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HE1qvBBaoAAUXu_.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2039403562229473280"
+          ]
+        },
+        "author_id": "1723532985679704064",
+        "conversation_id": "2039403565819789457",
+        "created_at": "2026-04-01T18:04:35.000Z",
+        "edit_controls": {
+          "editable_until": "2026-04-01T19:04:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2039403565819789457"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/UStyuOnRIj",
+              "end": 91,
+              "expanded_url": "https://x.com/HFRin_CN/status/2039403565819789457/photo/1",
+              "media_key": "3_2039403562229473280",
+              "start": 68,
+              "url": "https://t.co/UStyuOnRIj"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2039403565819789457",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "上天若赐我一副细腻的性格，也请一并赐我一副强大的心脏，倘若我的心注定会捕捉每一丝的情绪波动，那么我也想要一副...不那莫容易破碎的伪装 https://t.co/UStyuOnRIj"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2023-11-12T02:47:55.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "BT",
+              "full_name": "Bhutan",
+              "geo": {
+                "coordinates": [
+                  90.5,
+                  27.5
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "2007.10/大一在读/165-46kg/已有对象/欢迎扩列",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "hfrin.com",
+                "end": 23,
+                "expanded_url": "https://www.hfrin.com/",
+                "start": 0,
+                "url": "https://t.co/N9WRdgdbbx"
+              }
+            ]
+          }
+        },
+        "id": "1723532985679704064",
+        "location": "不明",
+        "name": "HFRin🍼",
+        "pinned_tweet_id": "2033792619210514680",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2033783669253672963/8BATKIJH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2614,
+          "following_count": 210,
+          "like_count": 2339,
+          "listed_count": 4,
+          "media_count": 412,
+          "tweet_count": 2637
+        },
+        "url": "https://t.co/N9WRdgdbbx",
+        "username": "HFRin_CN",
+        "verified": false
+      }
+    ]
+  }
+}

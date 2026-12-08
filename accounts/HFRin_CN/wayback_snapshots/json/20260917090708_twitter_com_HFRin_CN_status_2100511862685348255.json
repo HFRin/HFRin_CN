@@ -1,0 +1,269 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1723532985679704064",
+    "conversation_id": "2099540987400098066",
+    "created_at": "2026-09-17T09:07:08.000Z",
+    "display_text_range": [
+      11,
+      14
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-17T10:07:08.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2100511862685348255"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1120911007629529091",
+          "start": 0,
+          "username": "Li2CO3ICU"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2100511862685348255",
+    "in_reply_to_user_id": "1120911007629529091",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2100034771787411826",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Li2CO3ICU 那咋了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1723532985679704064",
+        "conversation_id": "2099540987400098066",
+        "created_at": "2026-09-17T09:07:08.000Z",
+        "display_text_range": [
+          11,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-17T10:07:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2100511862685348255"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1120911007629529091",
+              "start": 0,
+              "username": "Li2CO3ICU"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2100511862685348255",
+        "in_reply_to_user_id": "1120911007629529091",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2100034771787411826",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Li2CO3ICU 那咋了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1120911007629529091",
+        "conversation_id": "2099540987400098066",
+        "created_at": "2026-09-16T01:31:21.000Z",
+        "display_text_range": [
+          10,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-16T02:31:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2100034771787411826"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1723532985679704064",
+              "start": 0,
+              "username": "HFRin_CN"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2100034771787411826",
+        "in_reply_to_user_id": "1723532985679704064",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 9,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2099540987400098066",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@HFRin_CN 操你妈你不是退圈了吗"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-12T02:47:55.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "BT",
+              "full_name": "Bhutan",
+              "geo": {
+                "coordinates": [
+                  90.5,
+                  27.5
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "2007.10/准大二休学中/165-46kg/已有对象/欢迎扩列",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "hfrin.com",
+                "end": 23,
+                "expanded_url": "https://www.hfrin.com/",
+                "start": 0,
+                "url": "https://t.co/N9WRdgdbbx"
+              }
+            ]
+          }
+        },
+        "id": "1723532985679704064",
+        "is_identity_verified": false,
+        "location": "不明",
+        "most_recent_tweet_id": "2100511862685348255",
+        "name": "HFRin🍼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1723532985679704064/1773728873",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2052322043283259392/ncPV9icw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2575,
+          "following_count": 212,
+          "like_count": 2470,
+          "listed_count": 4,
+          "media_count": 481,
+          "tweet_count": 2830
+        },
+        "url": "https://t.co/N9WRdgdbbx",
+        "username": "HFRin_CN",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-04-24T04:43:04.000Z",
+        "description": "04 MTF | HRT EST. May 2023 | 175cm•57kg | SC•EN•JP\n💻Rust/Linux Dev | 🎮APEX/CS2\n🩷最可爱的妹妹@Time_Observer69🩷\n使用此站点向我发送匿名问题https://t.co/0w8rTaErZ0",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 102,
+                "start": 86,
+                "username": "Time_Observer69"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/li2co3icu",
+                "end": 140,
+                "expanded_url": "http://ngl.link/li2co3icu",
+                "start": 117,
+                "url": "https://t.co/0w8rTaErZ0"
+              }
+            ]
+          }
+        },
+        "id": "1120911007629529091",
+        "is_identity_verified": true,
+        "location": "pacman",
+        "most_recent_tweet_id": "2100464058176790758",
+        "name": "Li2CO3FUN",
+        "pinned_tweet_id": "2098638709780324359",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1120911007629529091/1776113385",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1947125574415126528/loYfVti-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1200,
+          "following_count": 323,
+          "like_count": 1818,
+          "listed_count": 4,
+          "media_count": 190,
+          "tweet_count": 552
+        },
+        "url": "",
+        "username": "Li2CO3ICU",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

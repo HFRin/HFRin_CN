@@ -1,0 +1,243 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1723532985679704064",
+    "conversation_id": "2049544202435113021",
+    "created_at": "2026-04-30T14:26:32.000Z",
+    "edit_controls": {
+      "editable_until": "2026-04-30T15:26:32.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2049857940476358983"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1582420236329840642",
+          "start": 0,
+          "username": "Coldtea2025"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2049857940476358983",
+    "in_reply_to_user_id": "1582420236329840642",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2049544202435113021",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Coldtea2025 笨比"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1173,
+        "media_key": "3_2049544195690606592",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HHFxlkeaMAAVQ07.jpg",
+        "width": 988
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1723532985679704064",
+        "conversation_id": "2049544202435113021",
+        "created_at": "2026-04-30T14:26:32.000Z",
+        "edit_controls": {
+          "editable_until": "2026-04-30T15:26:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2049857940476358983"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1582420236329840642",
+              "start": 0,
+              "username": "Coldtea2025"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2049857940476358983",
+        "in_reply_to_user_id": "1582420236329840642",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2049544202435113021",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Coldtea2025 笨比"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2049544195690606592"
+          ]
+        },
+        "author_id": "1582420236329840642",
+        "conversation_id": "2049544202435113021",
+        "created_at": "2026-04-29T17:39:51.000Z",
+        "edit_controls": {
+          "editable_until": "2026-04-29T18:39:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2049544202435113021"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/PwmkrNTQcI",
+              "end": 37,
+              "expanded_url": "https://x.com/Coldtea2025/status/2049544202435113021/photo/1",
+              "media_key": "3_2049544195690606592",
+              "start": 14,
+              "url": "https://t.co/PwmkrNTQcI"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2049544202435113021",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 18,
+          "like_count": 4,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "不知不觉又快两点了，该碎了 https://t.co/PwmkrNTQcI"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2023-11-12T02:47:55.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "BT",
+              "full_name": "Bhutan",
+              "geo": {
+                "coordinates": [
+                  90.5,
+                  27.5
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "2007.10/大一在读/165-46kg/已有对象/欢迎扩列",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "hfrin.com",
+                "end": 23,
+                "expanded_url": "https://www.hfrin.com/",
+                "start": 0,
+                "url": "https://t.co/N9WRdgdbbx"
+              }
+            ]
+          }
+        },
+        "id": "1723532985679704064",
+        "location": "不明",
+        "name": "HFRin🍼",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2033783669253672963/8BATKIJH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2602,
+          "following_count": 208,
+          "like_count": 2381,
+          "listed_count": 4,
+          "media_count": 438,
+          "tweet_count": 2693
+        },
+        "url": "https://t.co/N9WRdgdbbx",
+        "username": "HFRin_CN",
+        "verified": false
+      },
+      {
+        "created_at": "2022-10-18T17:16:15.000Z",
+        "description": "90后老古董已从良/身高181cm 体重60kg 🤪在现实的泥潭里疯狂挣扎🫠/愿意倾听，善于理解🤗/欢迎互fo🥳/最爱的老婆酱@HFLMTF🤬/三流影视工业末梢人事🎥/摄影剪辑📸/短视频运营📺/玩车一族（赛道）🏎/业余胶佬💸/",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 70,
+                "start": 63,
+                "username": "HFLMTF"
+              }
+            ]
+          }
+        },
+        "id": "1582420236329840642",
+        "location": "海浮林的被窝里❤️",
+        "name": "Coldtea",
+        "pinned_tweet_id": "1909294139008860194",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2033797980210565120/U1TA-_zv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 459,
+          "following_count": 536,
+          "like_count": 705,
+          "listed_count": 2,
+          "media_count": 109,
+          "tweet_count": 1626
+        },
+        "username": "Coldtea2025",
+        "verified": false
+      }
+    ]
+  }
+}

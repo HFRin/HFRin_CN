@@ -1,0 +1,187 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "7_2038792243377823744"
+      ]
+    },
+    "author_id": "1723532985679704064",
+    "conversation_id": "2038792254320697444",
+    "created_at": "2026-03-31T01:35:27.000Z",
+    "edit_controls": {
+      "editable_until": "2026-03-31T02:35:27.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2038792254320697444"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/ZTNS18VT8V",
+          "end": 55,
+          "expanded_url": "https://x.com/HFRin_CN/status/2038792254320697444/video/1",
+          "media_key": "7_2038792243377823744",
+          "start": 32,
+          "url": "https://t.co/ZTNS18VT8V"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2038792254320697444",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "什么叫我经常熬夜导致前额叶损伤 我脑子里长叶子那不是纯捣乱吗😡 https://t.co/ZTNS18VT8V"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 3266,
+        "height": 722,
+        "media_key": "7_2038792243377823744",
+        "preview_image_url": "https://pbs.twimg.com/ext_tw_video_thumb/2038792243377823744/pu/img/Ez6G1TiqO-3G9v0B.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/2038792243377823744/pu/vid/avc1/320x320/1CpYRCYkOB70nZeJ.mp4?tag=12"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/2038792243377823744/pu/vid/avc1/480x480/BGAO_7Mgcb2Aihle.mp4?tag=12"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/2038792243377823744/pu/vid/avc1/720x722/pnYApHHtoRQlX1iI.mp4?tag=12"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/ext_tw_video/2038792243377823744/pu/pl/PTvyJVRmj9KdY0Aq.m3u8?tag=12"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "7_2038792243377823744"
+          ]
+        },
+        "author_id": "1723532985679704064",
+        "conversation_id": "2038792254320697444",
+        "created_at": "2026-03-31T01:35:27.000Z",
+        "edit_controls": {
+          "editable_until": "2026-03-31T02:35:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2038792254320697444"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/ZTNS18VT8V",
+              "end": 55,
+              "expanded_url": "https://x.com/HFRin_CN/status/2038792254320697444/video/1",
+              "media_key": "7_2038792243377823744",
+              "start": 32,
+              "url": "https://t.co/ZTNS18VT8V"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2038792254320697444",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "什么叫我经常熬夜导致前额叶损伤 我脑子里长叶子那不是纯捣乱吗😡 https://t.co/ZTNS18VT8V"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2023-11-12T02:47:55.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "BT",
+              "full_name": "Bhutan",
+              "geo": {
+                "coordinates": [
+                  90.5,
+                  27.5
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "2007.10/大一在读/165-46kg/已有对象/欢迎扩列",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "hfrin.com",
+                "end": 23,
+                "expanded_url": "https://www.hfrin.com/",
+                "start": 0,
+                "url": "https://t.co/N9WRdgdbbx"
+              }
+            ]
+          }
+        },
+        "id": "1723532985679704064",
+        "location": "不明",
+        "name": "HFRin🍼",
+        "pinned_tweet_id": "2033792619210514680",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2033783669253672963/8BATKIJH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2621,
+          "following_count": 210,
+          "like_count": 2328,
+          "listed_count": 4,
+          "media_count": 407,
+          "tweet_count": 2628
+        },
+        "url": "https://t.co/N9WRdgdbbx",
+        "username": "HFRin_CN",
+        "verified": false
+      }
+    ]
+  }
+}

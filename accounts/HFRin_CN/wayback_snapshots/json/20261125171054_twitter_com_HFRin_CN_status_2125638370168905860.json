@@ -1,0 +1,316 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2125638329140146176"
+      ]
+    },
+    "author_id": "1723532985679704064",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2125549904508674399",
+    "created_at": "2026-11-25T17:10:54.000Z",
+    "display_text_range": [
+      11,
+      12
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-25T18:10:54.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125638370168905860"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2059685711847280640",
+          "start": 0,
+          "username": "MitureTai"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/HbavZiFu0V",
+          "end": 36,
+          "expanded_url": "https://x.com/HFRin_CN/status/2125638370168905860/photo/1",
+          "media_key": "3_2125638329140146176",
+          "start": 13,
+          "url": "https://t.co/HbavZiFu0V"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125638370168905860",
+    "in_reply_to_user_id": "2059685711847280640",
+    "lang": "qme",
+    "media_metadata": [
+      {
+        "media_key": "3_2125638329140146176"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125637638065701306",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@MitureTai 🤪 https://t.co/HbavZiFu0V"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 705,
+        "media_key": "3_2125638329140146176",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX_IzFlacAAmFeS.jpg",
+        "width": 943
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125638329140146176"
+          ]
+        },
+        "author_id": "1723532985679704064",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2125549904508674399",
+        "created_at": "2026-11-25T17:10:54.000Z",
+        "display_text_range": [
+          11,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T18:10:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125638370168905860"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2059685711847280640",
+              "start": 0,
+              "username": "MitureTai"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/HbavZiFu0V",
+              "end": 36,
+              "expanded_url": "https://x.com/HFRin_CN/status/2125638370168905860/photo/1",
+              "media_key": "3_2125638329140146176",
+              "start": 13,
+              "url": "https://t.co/HbavZiFu0V"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125638370168905860",
+        "in_reply_to_user_id": "2059685711847280640",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2125638329140146176"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125637638065701306",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@MitureTai 🤪 https://t.co/HbavZiFu0V"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2059685711847280640",
+        "conversation_id": "2125549904508674399",
+        "created_at": "2026-11-25T17:08:00.000Z",
+        "display_text_range": [
+          19,
+          49
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T18:08:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125637638065701306"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1723532985679704064",
+              "start": 0,
+              "username": "HFRin_CN"
+            },
+            {
+              "end": 18,
+              "id": "1729782382386126848",
+              "start": 10,
+              "username": "wowo_yz"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125637638065701306",
+        "in_reply_to_user_id": "1723532985679704064",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 5,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125637052180111756",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@HFRin_CN @wowo_yz 啊，那就没必要搜了，只是不认识头像而已，这位还是久仰大名（的"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-12T02:47:55.000Z",
+        "description": "2007.10/准大二休学中/165-46kg/已有对象/欢迎扩列",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "hfrin.com",
+                "end": 23,
+                "expanded_url": "https://www.hfrin.com/",
+                "start": 0,
+                "url": "https://t.co/N9WRdgdbbx"
+              }
+            ]
+          }
+        },
+        "id": "1723532985679704064",
+        "is_identity_verified": false,
+        "location": "不明",
+        "most_recent_tweet_id": "2125638370168905860",
+        "name": "HFRin🍼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1723532985679704064/1773728873",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114715648920371200/m9lZGIvV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2568,
+          "following_count": 217,
+          "like_count": 2520,
+          "listed_count": 4,
+          "media_count": 504,
+          "tweet_count": 2931
+        },
+        "url": "https://t.co/N9WRdgdbbx",
+        "username": "HFRin_CN",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-27T17:19:49.000Z",
+        "description": "中修投降主义者，机会主义反革命，建制拥趸黑五类，纳粹民族小粉红，右倾消极之辣祝，尾巴主义法西斯，阶级敌人基本盘，资产走狗中特社，不反毛不反共不反修，不知道看到我什么帖子指望这三反关注我的还是洗洗睡吧，合流不了一点",
+        "id": "2059685711847280640",
+        "is_identity_verified": false,
+        "location": "命莲寺",
+        "most_recent_tweet_id": "2125637638065701306",
+        "name": "一般扑克脸秦小姐",
+        "pinned_tweet_id": "2116512694643933454",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2059685711847280640/1790012624",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105584198568603649/5PpJ-9F__normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 80,
+          "following_count": 129,
+          "like_count": 689,
+          "listed_count": 0,
+          "media_count": 29,
+          "tweet_count": 635
+        },
+        "url": "",
+        "username": "MitureTai",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

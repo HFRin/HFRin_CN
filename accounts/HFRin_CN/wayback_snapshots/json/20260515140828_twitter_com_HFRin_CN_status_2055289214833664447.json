@@ -1,0 +1,162 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2055289211239243776"
+      ]
+    },
+    "author_id": "1723532985679704064",
+    "conversation_id": "2055289214833664447",
+    "created_at": "2026-05-15T14:08:28.000Z",
+    "edit_controls": {
+      "editable_until": "2026-05-15T15:08:28.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2055289214833664447"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/ByJ81u4XZ8",
+          "end": 39,
+          "expanded_url": "https://x.com/HFRin_CN/status/2055289214833664447/photo/1",
+          "media_key": "3_2055289211239243776",
+          "start": 16,
+          "url": "https://t.co/ByJ81u4XZ8"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2055289214833664447",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "咦？只有这么一点点吗～（鄙夷） https://t.co/ByJ81u4XZ8"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1920,
+        "media_key": "3_2055289211239243776",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HIXapfKboAAA9sC.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2055289211239243776"
+          ]
+        },
+        "author_id": "1723532985679704064",
+        "conversation_id": "2055289214833664447",
+        "created_at": "2026-05-15T14:08:28.000Z",
+        "edit_controls": {
+          "editable_until": "2026-05-15T15:08:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2055289214833664447"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/ByJ81u4XZ8",
+              "end": 39,
+              "expanded_url": "https://x.com/HFRin_CN/status/2055289214833664447/photo/1",
+              "media_key": "3_2055289211239243776",
+              "start": 16,
+              "url": "https://t.co/ByJ81u4XZ8"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2055289214833664447",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "咦？只有这么一点点吗～（鄙夷） https://t.co/ByJ81u4XZ8"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2023-11-12T02:47:55.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "BT",
+              "full_name": "Bhutan",
+              "geo": {
+                "coordinates": [
+                  90.5,
+                  27.5
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "2007.10/大一在读/165-46kg/已有对象/欢迎扩列",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "hfrin.com",
+                "end": 23,
+                "expanded_url": "https://www.hfrin.com/",
+                "start": 0,
+                "url": "https://t.co/N9WRdgdbbx"
+              }
+            ]
+          }
+        },
+        "id": "1723532985679704064",
+        "location": "不明",
+        "name": "HFRin🍼",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2052322043283259392/ncPV9icw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2593,
+          "following_count": 210,
+          "like_count": 2407,
+          "listed_count": 3,
+          "media_count": 448,
+          "tweet_count": 2733
+        },
+        "url": "https://t.co/N9WRdgdbbx",
+        "username": "HFRin_CN",
+        "verified": false
+      }
+    ]
+  }
+}

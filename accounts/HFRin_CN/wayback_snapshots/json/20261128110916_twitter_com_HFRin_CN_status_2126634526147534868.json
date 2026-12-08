@@ -1,0 +1,360 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1723532985679704064",
+    "conversation_id": "2126620364830900575",
+    "created_at": "2026-11-28T11:09:16.000Z",
+    "display_text_range": [
+      43,
+      51
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-28T12:09:16.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126634526147534868"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1756227963870474240",
+          "start": 0,
+          "username": "ShengRen54867"
+        },
+        {
+          "end": 27,
+          "id": "1692168065650462720",
+          "start": 15,
+          "username": "EveningCity"
+        },
+        {
+          "end": 42,
+          "id": "1694835877418258435",
+          "start": 28,
+          "username": "Paranoia23334"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126634526147534868",
+    "in_reply_to_user_id": "1756227963870474240",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126633802525282575",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ShengRen54867 @EveningCity @Paranoia23334 这我真的吓哭了😨"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1723532985679704064",
+        "conversation_id": "2126620364830900575",
+        "created_at": "2026-11-28T11:09:16.000Z",
+        "display_text_range": [
+          43,
+          51
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T12:09:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126634526147534868"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1756227963870474240",
+              "start": 0,
+              "username": "ShengRen54867"
+            },
+            {
+              "end": 27,
+              "id": "1692168065650462720",
+              "start": 15,
+              "username": "EveningCity"
+            },
+            {
+              "end": 42,
+              "id": "1694835877418258435",
+              "start": 28,
+              "username": "Paranoia23334"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126634526147534868",
+        "in_reply_to_user_id": "1756227963870474240",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126633802525282575",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ShengRen54867 @EveningCity @Paranoia23334 这我真的吓哭了😨"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1756227963870474240",
+        "conversation_id": "2126620364830900575",
+        "created_at": "2026-11-28T11:06:24.000Z",
+        "display_text_range": [
+          38,
+          70
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T12:06:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126633802525282575"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1692168065650462720",
+              "start": 0,
+              "username": "EveningCity"
+            },
+            {
+              "end": 22,
+              "id": "1723532985679704064",
+              "start": 13,
+              "username": "HFRin_CN"
+            },
+            {
+              "end": 37,
+              "id": "1694835877418258435",
+              "start": 23,
+              "username": "Paranoia23334"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126633802525282575",
+        "in_reply_to_user_id": "1692168065650462720",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 6,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126632915962626121",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@EveningCity @HFRin_CN @Paranoia23334 （那不得再加入一些睡眠控制 强制吃下一些潲水 再进行一些精神控制"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-12T02:47:55.000Z",
+        "description": "Oct 2007 | SCU | Computer Network major | 165cm/46kg | Network Operations | Huawei HCIE-Datacom | CISP certified (CNITSEC) \nHRT since 24.03.19✨\nOpen to friends",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "hfrin.com",
+                "end": 23,
+                "expanded_url": "https://www.hfrin.com/",
+                "start": 0,
+                "url": "https://t.co/N9WRdgcDlZ"
+              }
+            ]
+          }
+        },
+        "id": "1723532985679704064",
+        "is_identity_verified": false,
+        "location": "不明",
+        "most_recent_tweet_id": "2126634526147534868",
+        "name": "HFRin🍼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1723532985679704064/1795720558",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114715648920371200/m9lZGIvV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2583,
+          "following_count": 219,
+          "like_count": 2545,
+          "listed_count": 4,
+          "media_count": 509,
+          "tweet_count": 2971
+        },
+        "url": "https://t.co/N9WRdgcDlZ",
+        "username": "HFRin_CN",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-02-10T08:06:11.000Z",
+        "description": "萌新 思考中 \n小猪：@Zhuangsisi",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 22,
+                "start": 11,
+                "username": "Zhuangsisi"
+              }
+            ]
+          }
+        },
+        "id": "1756227963870474240",
+        "is_identity_verified": false,
+        "location": "长安",
+        "most_recent_tweet_id": "2126633802525282575",
+        "name": "Anzu",
+        "pinned_tweet_id": "2104959484645023873",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1756227963870474240/1790517517",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104210256280866816/JZNWo87S_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 988,
+          "following_count": 487,
+          "like_count": 966,
+          "listed_count": 1,
+          "media_count": 25,
+          "tweet_count": 71
+        },
+        "url": "",
+        "username": "ShengRen54867",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-08-17T13:34:52.000Z",
+        "description": "07年 高三在读📖丨坐标成都 欢迎贴贴🐱丨HRT 2024.3.7🌸丨永远怀念 @eve_city 😭丨 喜欢音游和轨交🚇丨一直爱 @Dymoons_tis🥰",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 49,
+                "start": 40,
+                "username": "eve_city"
+              },
+              {
+                "end": 78,
+                "start": 66,
+                "username": "Dymoons_tis"
+              }
+            ]
+          }
+        },
+        "id": "1692168065650462720",
+        "is_identity_verified": false,
+        "location": "Estradiol Planet",
+        "most_recent_tweet_id": "2126632915962626121",
+        "name": "雨城EveCity🍥",
+        "pinned_tweet_id": "2037492746257322133",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1692168065650462720/1781796232",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2126188363619422208/0E7pv88f_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 370,
+          "following_count": 291,
+          "like_count": 3909,
+          "listed_count": 1,
+          "media_count": 114,
+          "tweet_count": 874
+        },
+        "url": "",
+        "username": "EveningCity",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-08-24T22:15:44.000Z",
+        "description": "03/车万/FPS疯狂整活人/弱智绕道别找骂谢谢/见习绳师/坐标0871/随时自爆(?)/随时欢迎找咱来扩列/直通车：傻逼牢洛-@chishengyu628",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 78,
+                "start": 64,
+                "username": "chishengyu628"
+              }
+            ]
+          }
+        },
+        "id": "1694835877418258435",
+        "is_identity_verified": false,
+        "location": "喵喵小镇",
+        "most_recent_tweet_id": "2126624880305311956",
+        "name": "黑猫哒哒哒",
+        "pinned_tweet_id": "1837245940488622180",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1694835877418258435/1792334227",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111828927861952512/hBS2lu8z_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5504,
+          "following_count": 2467,
+          "like_count": 529,
+          "listed_count": 15,
+          "media_count": 289,
+          "tweet_count": 2239
+        },
+        "url": "",
+        "username": "Paranoia23334",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

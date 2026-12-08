@@ -1,0 +1,191 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2040103030893527040"
+      ]
+    },
+    "author_id": "1723532985679704064",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+          "id": "1557696888568045569",
+          "name": "Food & Beverage Business"
+        }
+      }
+    ],
+    "conversation_id": "2040103046794060007",
+    "created_at": "2026-04-03T16:24:04.000Z",
+    "edit_controls": {
+      "editable_until": "2026-04-03T17:24:04.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2040103046794060007"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/7soNXS5T7a",
+          "end": 54,
+          "expanded_url": "https://x.com/HFRin_CN/status/2040103046794060007/photo/1",
+          "media_key": "3_2040103030893527040",
+          "start": 31,
+          "url": "https://t.co/7soNXS5T7a"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2040103046794060007",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "和女同学一起在成都玩了一天，累死我了🥺\n直接狂吃吃吃！！！🥰 https://t.co/7soNXS5T7a"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3512,
+        "media_key": "3_2040103030893527040",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HE_m5c2bQAAnFCG.jpg",
+        "width": 4096
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2040103030893527040"
+          ]
+        },
+        "author_id": "1723532985679704064",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2040103046794060007",
+        "created_at": "2026-04-03T16:24:04.000Z",
+        "edit_controls": {
+          "editable_until": "2026-04-03T17:24:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2040103046794060007"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/7soNXS5T7a",
+              "end": 54,
+              "expanded_url": "https://x.com/HFRin_CN/status/2040103046794060007/photo/1",
+              "media_key": "3_2040103030893527040",
+              "start": 31,
+              "url": "https://t.co/7soNXS5T7a"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2040103046794060007",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "和女同学一起在成都玩了一天，累死我了🥺\n直接狂吃吃吃！！！🥰 https://t.co/7soNXS5T7a"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2023-11-12T02:47:55.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "BT",
+              "full_name": "Bhutan",
+              "geo": {
+                "coordinates": [
+                  90.5,
+                  27.5
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "2007.10/大一在读/165-46kg/已有对象/欢迎扩列",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "hfrin.com",
+                "end": 23,
+                "expanded_url": "https://www.hfrin.com/",
+                "start": 0,
+                "url": "https://t.co/N9WRdgdbbx"
+              }
+            ]
+          }
+        },
+        "id": "1723532985679704064",
+        "location": "不明",
+        "name": "HFRin🍼",
+        "pinned_tweet_id": "2033792619210514680",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2033783669253672963/8BATKIJH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2609,
+          "following_count": 210,
+          "like_count": 2345,
+          "listed_count": 4,
+          "media_count": 415,
+          "tweet_count": 2642
+        },
+        "url": "https://t.co/N9WRdgdbbx",
+        "username": "HFRin_CN",
+        "verified": false
+      }
+    ]
+  }
+}

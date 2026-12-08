@@ -1,0 +1,162 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2043517975819661312"
+      ]
+    },
+    "author_id": "1723532985679704064",
+    "conversation_id": "2043517981804945522",
+    "created_at": "2026-04-13T02:33:48.000Z",
+    "edit_controls": {
+      "editable_until": "2026-04-13T03:33:48.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2043517981804945522"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/dTIvLPAQaw",
+          "end": 36,
+          "expanded_url": "https://x.com/HFRin_CN/status/2043517981804945522/photo/1",
+          "media_key": "3_2043517975819661312",
+          "start": 13,
+          "url": "https://t.co/dTIvLPAQaw"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2043517981804945522",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "感觉头发扎起来更有韵味耶 https://t.co/dTIvLPAQaw"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1920,
+        "media_key": "3_2043517975819661312",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HFwIxaDbMAA0kqC.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2043517975819661312"
+          ]
+        },
+        "author_id": "1723532985679704064",
+        "conversation_id": "2043517981804945522",
+        "created_at": "2026-04-13T02:33:48.000Z",
+        "edit_controls": {
+          "editable_until": "2026-04-13T03:33:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2043517981804945522"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/dTIvLPAQaw",
+              "end": 36,
+              "expanded_url": "https://x.com/HFRin_CN/status/2043517981804945522/photo/1",
+              "media_key": "3_2043517975819661312",
+              "start": 13,
+              "url": "https://t.co/dTIvLPAQaw"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2043517981804945522",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "感觉头发扎起来更有韵味耶 https://t.co/dTIvLPAQaw"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2023-11-12T02:47:55.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "BT",
+              "full_name": "Bhutan",
+              "geo": {
+                "coordinates": [
+                  90.5,
+                  27.5
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "2007.10/大一在读/165-46kg/已有对象/欢迎扩列",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "hfrin.com",
+                "end": 23,
+                "expanded_url": "https://www.hfrin.com/",
+                "start": 0,
+                "url": "https://t.co/N9WRdgdbbx"
+              }
+            ]
+          }
+        },
+        "id": "1723532985679704064",
+        "location": "不明",
+        "name": "HFRin🍼",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2033783669253672963/8BATKIJH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2554,
+          "following_count": 208,
+          "like_count": 2367,
+          "listed_count": 4,
+          "media_count": 428,
+          "tweet_count": 2671
+        },
+        "url": "https://t.co/N9WRdgdbbx",
+        "username": "HFRin_CN",
+        "verified": false
+      }
+    ]
+  }
+}

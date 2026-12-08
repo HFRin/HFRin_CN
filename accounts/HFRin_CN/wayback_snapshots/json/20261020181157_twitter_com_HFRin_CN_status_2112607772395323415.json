@@ -1,0 +1,314 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1723532985679704064",
+    "conversation_id": "2112447697194307849",
+    "created_at": "2026-10-20T18:11:57.000Z",
+    "display_text_range": [
+      15,
+      22
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-20T19:11:57.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112607772395323415"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2110026710116950016",
+          "start": 0,
+          "username": "Emovooooo9178"
+        }
+      ]
+    },
+    "geo": {
+      "place_id": "c999e6a453e9ef72"
+    },
+    "id": "2112607772395323415",
+    "in_reply_to_user_id": "2110026710116950016",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112510844609470766",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Emovooooo9178 这不是emo吗"
+  },
+  "includes": {
+    "places": [
+      {
+        "country": "North Korea",
+        "country_code": "KP",
+        "full_name": "North Korea",
+        "geo": {
+          "bbox": [
+            124.18079,
+            37.6036389,
+            130.6980295,
+            43.0115891
+          ],
+          "properties": {},
+          "type": "Feature"
+        },
+        "id": "c999e6a453e9ef72",
+        "name": "North Korea",
+        "place_type": "country"
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1723532985679704064",
+        "conversation_id": "2112447697194307849",
+        "created_at": "2026-10-20T18:11:57.000Z",
+        "display_text_range": [
+          15,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T19:11:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112607772395323415"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2110026710116950016",
+              "start": 0,
+              "username": "Emovooooo9178"
+            }
+          ]
+        },
+        "geo": {
+          "place_id": "c999e6a453e9ef72"
+        },
+        "id": "2112607772395323415",
+        "in_reply_to_user_id": "2110026710116950016",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112510844609470766",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Emovooooo9178 这不是emo吗"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2110026710116950016",
+        "conversation_id": "2112447697194307849",
+        "created_at": "2026-10-20T11:46:48.000Z",
+        "display_text_range": [
+          12,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T12:46:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112510844609470766"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2019787701432532992",
+              "start": 0,
+              "username": "cx330_xyn2"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112510844609470766",
+        "in_reply_to_user_id": "2019787701432532992",
+        "lang": "und",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 106,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112447697194307849",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@cx330_xyn2 2"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-12T02:47:55.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "BT",
+              "full_name": "Bhutan",
+              "geo": {
+                "coordinates": [
+                  90.5,
+                  27.5
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "2007.10/准大二休学中/165-46kg/已有对象/欢迎扩列",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "hfrin.com",
+                "end": 23,
+                "expanded_url": "https://www.hfrin.com/",
+                "start": 0,
+                "url": "https://t.co/N9WRdgdbbx"
+              }
+            ]
+          }
+        },
+        "id": "1723532985679704064",
+        "is_identity_verified": false,
+        "location": "不明",
+        "most_recent_tweet_id": "2112607772395323415",
+        "name": "HFRin🍼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1723532985679704064/1773728873",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2052322043283259392/ncPV9icw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2599,
+          "following_count": 208,
+          "like_count": 2463,
+          "listed_count": 4,
+          "media_count": 485,
+          "tweet_count": 2850
+        },
+        "url": "https://t.co/N9WRdgdbbx",
+        "username": "HFRin_CN",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-13T15:18:07.000Z",
+        "description": "我愛你❤️，坐標北京，互fo飼料我",
+        "id": "2110026710116950016",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2112591580188352969",
+        "name": "Emo🏳️‍⚧️（互fo，我愛所有人❤️",
+        "pinned_tweet_id": "2110985464945811690",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2110026710116950016/1791904795",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111394840575619072/aWMhdyOK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 273,
+          "following_count": 387,
+          "like_count": 11,
+          "listed_count": 0,
+          "media_count": 33,
+          "tweet_count": 172
+        },
+        "url": "",
+        "username": "Emovooooo9178",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-02-06T14:58:22.000Z",
+        "description": "mtf | 跨性别女同 | 闲聊推 | 生产日期2012.8.10 | 168cm70kg东北小药娘 | 现居北京 | 重度抑郁 | 无证含糖 | hrt开始时间2025.6.25 | 炸柜转家长党 | kiger | 同类互fo | 最爱的宝宝@Storine_V | 最喜欢的妈妈@EmoVooooo9178",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 133,
+                "start": 123,
+                "username": "Storine_V"
+              },
+              {
+                "end": 156,
+                "start": 142,
+                "username": "EmoVooooo9178"
+              }
+            ]
+          }
+        },
+        "id": "2019787701432532992",
+        "is_identity_verified": false,
+        "location": "北京",
+        "most_recent_tweet_id": "2112582331903136173",
+        "name": "cx330🍥🏳️‍⚧️",
+        "pinned_tweet_id": "2038348080182186181",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2019787701432532992/1773308331",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2032028385405530113/r9jQ0gP5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 841,
+          "following_count": 373,
+          "like_count": 225,
+          "listed_count": 0,
+          "media_count": 64,
+          "tweet_count": 241
+        },
+        "url": "",
+        "username": "cx330_xyn2",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

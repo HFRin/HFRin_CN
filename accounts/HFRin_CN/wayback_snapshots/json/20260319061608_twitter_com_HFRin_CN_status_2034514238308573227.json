@@ -1,0 +1,223 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1723532985679704064",
+    "conversation_id": "2034500970684838018",
+    "created_at": "2026-03-19T06:16:08.000Z",
+    "edit_controls": {
+      "editable_until": "2026-03-19T07:16:08.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2034514238308573227"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1981697698685419520",
+          "start": 0,
+          "username": "yue_li63632"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2034514238308573227",
+    "in_reply_to_user_id": "1981697698685419520",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2034511902760484973",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@yue_li63632 番茄虾仁炒蛋"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1723532985679704064",
+        "conversation_id": "2034500970684838018",
+        "created_at": "2026-03-19T06:16:08.000Z",
+        "edit_controls": {
+          "editable_until": "2026-03-19T07:16:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2034514238308573227"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1981697698685419520",
+              "start": 0,
+              "username": "yue_li63632"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2034514238308573227",
+        "in_reply_to_user_id": "1981697698685419520",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2034511902760484973",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@yue_li63632 番茄虾仁炒蛋"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1981697698685419520",
+        "conversation_id": "2034500970684838018",
+        "created_at": "2026-03-19T06:06:51.000Z",
+        "edit_controls": {
+          "editable_until": "2026-03-19T07:06:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2034511902760484973"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1723532985679704064",
+              "start": 0,
+              "username": "HFRin_CN"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2034511902760484973",
+        "in_reply_to_user_id": "1723532985679704064",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2034500970684838018",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@HFRin_CN 番茄炒蛋吗"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2023-11-12T02:47:55.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "BT",
+              "full_name": "Bhutan",
+              "geo": {
+                "coordinates": [
+                  90.5,
+                  27.5
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "2007.10/大一在读/165-46kg/已有对象/欢迎扩列",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "hfrin.com",
+                "end": 23,
+                "expanded_url": "https://www.hfrin.com/",
+                "start": 0,
+                "url": "https://t.co/N9WRdgdbbx"
+              }
+            ]
+          }
+        },
+        "id": "1723532985679704064",
+        "location": "不明",
+        "name": "HFRin🍼",
+        "pinned_tweet_id": "2033792619210514680",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2033783669253672963/8BATKIJH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2628,
+          "following_count": 206,
+          "like_count": 2204,
+          "listed_count": 4,
+          "media_count": 388,
+          "tweet_count": 2550
+        },
+        "url": "https://t.co/N9WRdgdbbx",
+        "username": "HFRin_CN",
+        "verified": false
+      },
+      {
+        "created_at": "2025-10-24T12:22:21.000Z",
+        "description": "时间是一条无尽的河流，只有学会顺流而下的人，才能感受它的温柔",
+        "id": "1981697698685419520",
+        "location": "重庆 沙坪坝区",
+        "name": "黎木浅月🍥",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1993299149983563779/FnjblfVR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 112,
+          "following_count": 643,
+          "like_count": 6783,
+          "listed_count": 0,
+          "media_count": 71,
+          "tweet_count": 1756
+        },
+        "username": "yue_li63632",
+        "verified": false
+      }
+    ]
+  }
+}

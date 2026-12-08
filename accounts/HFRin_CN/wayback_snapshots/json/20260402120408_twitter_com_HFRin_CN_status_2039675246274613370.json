@@ -1,0 +1,232 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1723532985679704064",
+    "conversation_id": "2039653369284091938",
+    "created_at": "2026-04-02T12:04:08.000Z",
+    "edit_controls": {
+      "editable_until": "2026-04-02T13:04:08.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2039675246274613370"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1986719794075516928",
+          "start": 0,
+          "username": "chao_ching_i"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2039675246274613370",
+    "in_reply_to_user_id": "1986719794075516928",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2039653369284091938",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@chao_ching_i 什么雷霆眼镜镜框"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1080,
+        "media_key": "3_2039653366570299392",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HE5N7itaMAAmWBq.jpg",
+        "width": 1920
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1723532985679704064",
+        "conversation_id": "2039653369284091938",
+        "created_at": "2026-04-02T12:04:08.000Z",
+        "edit_controls": {
+          "editable_until": "2026-04-02T13:04:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2039675246274613370"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1986719794075516928",
+              "start": 0,
+              "username": "chao_ching_i"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2039675246274613370",
+        "in_reply_to_user_id": "1986719794075516928",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2039653369284091938",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@chao_ching_i 什么雷霆眼镜镜框"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2039653366570299392"
+          ]
+        },
+        "author_id": "1986719794075516928",
+        "conversation_id": "2039653369284091938",
+        "created_at": "2026-04-02T10:37:12.000Z",
+        "edit_controls": {
+          "editable_until": "2026-04-02T11:37:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2039653369284091938"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/9jc5yKlgtu",
+              "end": 29,
+              "expanded_url": "https://x.com/chao_ching_i/status/2039653369284091938/photo/1",
+              "media_key": "3_2039653366570299392",
+              "start": 6,
+              "url": "https://t.co/9jc5yKlgtu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2039653369284091938",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 10,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "和老婆一起 https://t.co/9jc5yKlgtu"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2023-11-12T02:47:55.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "BT",
+              "full_name": "Bhutan",
+              "geo": {
+                "coordinates": [
+                  90.5,
+                  27.5
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "2007.10/大一在读/165-46kg/已有对象/欢迎扩列",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "hfrin.com",
+                "end": 23,
+                "expanded_url": "https://www.hfrin.com/",
+                "start": 0,
+                "url": "https://t.co/N9WRdgdbbx"
+              }
+            ]
+          }
+        },
+        "id": "1723532985679704064",
+        "location": "不明",
+        "name": "HFRin🍼",
+        "pinned_tweet_id": "2033792619210514680",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2033783669253672963/8BATKIJH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2613,
+          "following_count": 210,
+          "like_count": 2340,
+          "listed_count": 4,
+          "media_count": 412,
+          "tweet_count": 2638
+        },
+        "url": "https://t.co/N9WRdgdbbx",
+        "username": "HFRin_CN",
+        "verified": false
+      },
+      {
+        "created_at": "2025-11-07T08:58:14.000Z",
+        "description": "本名如ID/166CM/目标160CM/双相情感障碍/精神分裂症/分离性（解离性）身份识别障碍/伴有精神病性的重度抑郁发作/🚪52",
+        "id": "1986719794075516928",
+        "location": "pr80星球",
+        "name": "赵静怡 Chao Ching i",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2023773271876067328/4AKxhg7K_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 51,
+          "following_count": 60,
+          "like_count": 69,
+          "listed_count": 0,
+          "media_count": 15,
+          "tweet_count": 57
+        },
+        "username": "chao_ching_i",
+        "verified": false
+      }
+    ]
+  }
+}

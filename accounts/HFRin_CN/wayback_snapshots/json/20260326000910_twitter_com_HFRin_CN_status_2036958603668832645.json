@@ -1,0 +1,199 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1723532985679704064",
+    "conversation_id": "1943643004004114913",
+    "created_at": "2026-03-26T00:09:10.000Z",
+    "edit_controls": {
+      "editable_until": "2026-03-26T01:09:10.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2036958603668832645"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1936726337575923712",
+          "start": 0,
+          "username": "Raining_die"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2036958603668832645",
+    "in_reply_to_user_id": "1936726337575923712",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "1966844655540330971",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Raining_die 其实就是我🤓"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1723532985679704064",
+        "conversation_id": "1943643004004114913",
+        "created_at": "2026-03-26T00:09:10.000Z",
+        "edit_controls": {
+          "editable_until": "2026-03-26T01:09:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2036958603668832645"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1936726337575923712",
+              "start": 0,
+              "username": "Raining_die"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2036958603668832645",
+        "in_reply_to_user_id": "1936726337575923712",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "1966844655540330971",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Raining_die 其实就是我🤓"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1936726337575923712",
+        "conversation_id": "1943643004004114913",
+        "created_at": "2025-09-13T12:41:22.000Z",
+        "edit_controls": {
+          "editable_until": "2025-09-13T13:41:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "1966844655540330971"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "1966844655540330971",
+        "in_reply_to_user_id": "1723532985679704064",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 30,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "1966835768644796543",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@HFLMTF 居然不是你，好可惜（x）"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2023-11-12T02:47:55.000Z",
+        "description": "2007.10/大一在读/165-46kg/已有对象/欢迎扩列",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "hfrin.com",
+                "end": 23,
+                "expanded_url": "https://www.hfrin.com/",
+                "start": 0,
+                "url": "https://t.co/N9WRdgdbbx"
+              }
+            ]
+          }
+        },
+        "id": "1723532985679704064",
+        "location": "不明",
+        "name": "HFRin🍼",
+        "pinned_tweet_id": "2033792619210514680",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2033783669253672963/8BATKIJH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2624,
+          "following_count": 208,
+          "like_count": 2285,
+          "listed_count": 4,
+          "media_count": 398,
+          "tweet_count": 2603
+        },
+        "url": "https://t.co/N9WRdgdbbx",
+        "username": "HFRin_CN",
+        "verified": false
+      },
+      {
+        "created_at": "2025-06-22T10:02:05.000Z",
+        "description": "",
+        "id": "1936726337575923712",
+        "location": "墓地",
+        "name": "雫",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2029909171156750336/4sp5vs1V_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 49,
+          "following_count": 55,
+          "like_count": 20,
+          "listed_count": 0,
+          "media_count": 10,
+          "tweet_count": 1036
+        },
+        "username": "Raining_die",
+        "verified": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,306 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2113394636756766720"
+      ]
+    },
+    "author_id": "1723532985679704064",
+    "conversation_id": "2113393375139561721",
+    "created_at": "2026-10-22T22:18:43.000Z",
+    "display_text_range": [
+      14,
+      14
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-22T23:18:43.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113394646839890107"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2110026710116950016",
+          "start": 0,
+          "username": "Emovooooo9178"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/MaSLtdtQKg",
+          "end": 38,
+          "expanded_url": "https://x.com/HFRin_CN/status/2113394646839890107/photo/1",
+          "media_key": "3_2113394636756766720",
+          "start": 15,
+          "url": "https://t.co/MaSLtdtQKg"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113394646839890107",
+    "in_reply_to_user_id": "2110026710116950016",
+    "lang": "qme",
+    "media_metadata": [
+      {
+        "media_key": "3_2113394636756766720"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113393375139561721",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Emovooooo9178 https://t.co/MaSLtdtQKg"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 185,
+        "media_key": "3_2113394636756766720",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVRJOZIaUAA5bbv.png",
+        "width": 675
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2113394636756766720"
+          ]
+        },
+        "author_id": "1723532985679704064",
+        "conversation_id": "2113393375139561721",
+        "created_at": "2026-10-22T22:18:43.000Z",
+        "display_text_range": [
+          14,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T23:18:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113394646839890107"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2110026710116950016",
+              "start": 0,
+              "username": "Emovooooo9178"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/MaSLtdtQKg",
+              "end": 38,
+              "expanded_url": "https://x.com/HFRin_CN/status/2113394646839890107/photo/1",
+              "media_key": "3_2113394636756766720",
+              "start": 15,
+              "url": "https://t.co/MaSLtdtQKg"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113394646839890107",
+        "in_reply_to_user_id": "2110026710116950016",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2113394636756766720"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113393375139561721",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Emovooooo9178 https://t.co/MaSLtdtQKg"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2110026710116950016",
+        "conversation_id": "2113393375139561721",
+        "created_at": "2026-10-22T22:13:40.000Z",
+        "display_text_range": [
+          0,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T23:13:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113393375139561721"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "Emo🏳️‍⚧️（互fo，我愛所有人❤️'s Space · Where live audio conversations happen",
+              "display_url": "x.com/i/spaces/1qGoN…",
+              "end": 23,
+              "expanded_url": "https://x.com/i/spaces/1qGoNYvaBayKv",
+              "images": [
+                {
+                  "height": 630,
+                  "url": "https://pbs.twimg.com/news_img/2113393376276213760/lcwYkbkB?format=jpg&name=orig",
+                  "width": 1200
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2113393376276213760/lcwYkbkB?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 0,
+              "status": 200,
+              "title": "Happening now: emo精分中 / X",
+              "unwound_url": "https://x.com/i/spaces/1qGoNYvaBayKv",
+              "url": "https://t.co/2Zfvt2p55e"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113393375139561721",
+        "lang": "zxx",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 7,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/2Zfvt2p55e"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-12T02:47:55.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "BT",
+              "full_name": "Bhutan",
+              "geo": {
+                "coordinates": [
+                  90.5,
+                  27.5
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "2007.10/准大二休学中/165-46kg/已有对象/欢迎扩列",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "hfrin.com",
+                "end": 23,
+                "expanded_url": "https://www.hfrin.com/",
+                "start": 0,
+                "url": "https://t.co/N9WRdgdbbx"
+              }
+            ]
+          }
+        },
+        "id": "1723532985679704064",
+        "is_identity_verified": false,
+        "location": "不明",
+        "most_recent_tweet_id": "2113394646839890107",
+        "name": "HFRin🍼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1723532985679704064/1773728873",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2052322043283259392/ncPV9icw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2597,
+          "following_count": 209,
+          "like_count": 2464,
+          "listed_count": 4,
+          "media_count": 487,
+          "tweet_count": 2858
+        },
+        "url": "https://t.co/N9WRdgdbbx",
+        "username": "HFRin_CN",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-13T15:18:07.000Z",
+        "description": "我愛你❤️，坐標北京，互fo飼料我",
+        "id": "2110026710116950016",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2113393375139561721",
+        "name": "Emo🏳️‍⚧️（互fo，我愛所有人❤️",
+        "pinned_tweet_id": "2110985464945811690",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2110026710116950016/1791904795",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111394840575619072/aWMhdyOK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 309,
+          "following_count": 442,
+          "like_count": 15,
+          "listed_count": 0,
+          "media_count": 37,
+          "tweet_count": 224
+        },
+        "url": "",
+        "username": "Emovooooo9178",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

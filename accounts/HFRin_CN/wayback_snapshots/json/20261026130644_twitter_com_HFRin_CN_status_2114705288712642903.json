@@ -1,0 +1,275 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2114705277278961665"
+      ]
+    },
+    "author_id": "1723532985679704064",
+    "conversation_id": "2114705288712642903",
+    "created_at": "2026-10-26T13:06:44.000Z",
+    "display_text_range": [
+      0,
+      37
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-26T14:06:44.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2114705288712642903"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 12,
+          "start": 9,
+          "tag": "男娘"
+        },
+        {
+          "end": 16,
+          "start": 13,
+          "tag": "药娘"
+        },
+        {
+          "end": 21,
+          "start": 17,
+          "tag": "mtf"
+        },
+        {
+          "end": 28,
+          "start": 22,
+          "tag": "trans"
+        },
+        {
+          "end": 32,
+          "start": 29,
+          "tag": "伪娘"
+        },
+        {
+          "end": 37,
+          "start": 33,
+          "tag": "二次元"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/I6KiJpGZUC",
+          "end": 61,
+          "expanded_url": "https://x.com/HFRin_CN/status/2114705288712642903/photo/1",
+          "media_key": "3_2114705277278961665",
+          "start": 38,
+          "url": "https://t.co/I6KiJpGZUC"
+        }
+      ]
+    },
+    "geo": {
+      "place_id": "c999e6a453e9ef72"
+    },
+    "id": "2114705288712642903",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2114705277278961665"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "人类怎么那么坏😭\n#男娘 #药娘 #mtf #trans #伪娘 #二次元 https://t.co/I6KiJpGZUC"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1672,
+        "media_key": "3_2114705277278961665",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVjxPtjbQAEgnNN.jpg",
+        "width": 941
+      }
+    ],
+    "places": [
+      {
+        "country": "North Korea",
+        "country_code": "KP",
+        "full_name": "North Korea",
+        "geo": {
+          "bbox": [
+            124.18079,
+            37.6036389,
+            130.6980295,
+            43.0115891
+          ],
+          "properties": {},
+          "type": "Feature"
+        },
+        "id": "c999e6a453e9ef72",
+        "name": "North Korea",
+        "place_type": "country"
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114705277278961665"
+          ]
+        },
+        "author_id": "1723532985679704064",
+        "conversation_id": "2114705288712642903",
+        "created_at": "2026-10-26T13:06:44.000Z",
+        "display_text_range": [
+          0,
+          37
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T14:06:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114705288712642903"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 12,
+              "start": 9,
+              "tag": "男娘"
+            },
+            {
+              "end": 16,
+              "start": 13,
+              "tag": "药娘"
+            },
+            {
+              "end": 21,
+              "start": 17,
+              "tag": "mtf"
+            },
+            {
+              "end": 28,
+              "start": 22,
+              "tag": "trans"
+            },
+            {
+              "end": 32,
+              "start": 29,
+              "tag": "伪娘"
+            },
+            {
+              "end": 37,
+              "start": 33,
+              "tag": "二次元"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/I6KiJpGZUC",
+              "end": 61,
+              "expanded_url": "https://x.com/HFRin_CN/status/2114705288712642903/photo/1",
+              "media_key": "3_2114705277278961665",
+              "start": 38,
+              "url": "https://t.co/I6KiJpGZUC"
+            }
+          ]
+        },
+        "geo": {
+          "place_id": "c999e6a453e9ef72"
+        },
+        "id": "2114705288712642903",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2114705277278961665"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "人类怎么那么坏😭\n#男娘 #药娘 #mtf #trans #伪娘 #二次元 https://t.co/I6KiJpGZUC"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-12T02:47:55.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "BT",
+              "full_name": "Bhutan",
+              "geo": {
+                "coordinates": [
+                  90.5,
+                  27.5
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "2007.10/准大二休学中/165-46kg/已有对象/欢迎扩列",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "hfrin.com",
+                "end": 23,
+                "expanded_url": "https://www.hfrin.com/",
+                "start": 0,
+                "url": "https://t.co/N9WRdgdbbx"
+              }
+            ]
+          }
+        },
+        "id": "1723532985679704064",
+        "is_identity_verified": false,
+        "location": "不明",
+        "most_recent_tweet_id": "2114705288712642903",
+        "name": "HFRin🍼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1723532985679704064/1773728873",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2052322043283259392/ncPV9icw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2598,
+          "following_count": 211,
+          "like_count": 2469,
+          "listed_count": 4,
+          "media_count": 488,
+          "tweet_count": 2869
+        },
+        "url": "https://t.co/N9WRdgdbbx",
+        "username": "HFRin_CN",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

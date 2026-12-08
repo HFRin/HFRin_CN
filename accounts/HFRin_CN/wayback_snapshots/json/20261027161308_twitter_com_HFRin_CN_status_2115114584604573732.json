@@ -1,0 +1,330 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1723532985679704064",
+    "conversation_id": "2115096089393352823",
+    "created_at": "2026-10-27T16:13:08.000Z",
+    "display_text_range": [
+      9,
+      14
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-27T17:13:08.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115114584604573732"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "1653587429150932993",
+          "start": 0,
+          "username": "qibai05"
+        }
+      ]
+    },
+    "geo": {
+      "place_id": "c999e6a453e9ef72"
+    },
+    "id": "2115114584604573732",
+    "in_reply_to_user_id": "1653587429150932993",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115096089393352823",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@qibai05 生日快乐哦"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1536,
+        "media_key": "3_2115096074709069824",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVpUrHbbcAAVRfT.jpg",
+        "width": 2048
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2115096074675527680",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVpUrHTboAARuwl.jpg",
+        "width": 1536
+      }
+    ],
+    "places": [
+      {
+        "country": "North Korea",
+        "country_code": "KP",
+        "full_name": "North Korea",
+        "geo": {
+          "bbox": [
+            124.18079,
+            37.6036389,
+            130.6980295,
+            43.0115891
+          ],
+          "properties": {},
+          "type": "Feature"
+        },
+        "id": "c999e6a453e9ef72",
+        "name": "North Korea",
+        "place_type": "country"
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1723532985679704064",
+        "conversation_id": "2115096089393352823",
+        "created_at": "2026-10-27T16:13:08.000Z",
+        "display_text_range": [
+          9,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T17:13:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115114584604573732"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1653587429150932993",
+              "start": 0,
+              "username": "qibai05"
+            }
+          ]
+        },
+        "geo": {
+          "place_id": "c999e6a453e9ef72"
+        },
+        "id": "2115114584604573732",
+        "in_reply_to_user_id": "1653587429150932993",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115096089393352823",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@qibai05 生日快乐哦"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2115096074709069824",
+            "3_2115096074675527680"
+          ]
+        },
+        "author_id": "1653587429150932993",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2115096089393352823",
+        "created_at": "2026-10-27T14:59:38.000Z",
+        "display_text_range": [
+          0,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T15:59:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115096089393352823"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/rNTZp6z2g4",
+              "end": 41,
+              "expanded_url": "https://x.com/qibai05/status/2115096089393352823/photo/1",
+              "media_key": "3_2115096074709069824",
+              "start": 18,
+              "url": "https://t.co/rNTZp6z2g4"
+            },
+            {
+              "display_url": "pic.x.com/rNTZp6z2g4",
+              "end": 41,
+              "expanded_url": "https://x.com/qibai05/status/2115096089393352823/photo/1",
+              "media_key": "3_2115096074675527680",
+              "start": 18,
+              "url": "https://t.co/rNTZp6z2g4"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115096089393352823",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2115096074709069824"
+          },
+          {
+            "media_key": "3_2115096074675527680"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 373,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "打扰一下啊啊啊啊 今天我生日！！！ https://t.co/rNTZp6z2g4"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-12T02:47:55.000Z",
+        "description": "2007.10/准大二休学中/165-46kg/已有对象/欢迎扩列",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "hfrin.com",
+                "end": 23,
+                "expanded_url": "https://www.hfrin.com/",
+                "start": 0,
+                "url": "https://t.co/N9WRdgdbbx"
+              }
+            ]
+          }
+        },
+        "id": "1723532985679704064",
+        "is_identity_verified": false,
+        "location": "不明",
+        "most_recent_tweet_id": "2115114584604573732",
+        "name": "HFRin🍼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1723532985679704064/1773728873",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114715648920371200/m9lZGIvV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2597,
+          "following_count": 211,
+          "like_count": 2478,
+          "listed_count": 4,
+          "media_count": 488,
+          "tweet_count": 2874
+        },
+        "url": "https://t.co/N9WRdgdbbx",
+        "username": "HFRin_CN",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-05-03T02:29:16.000Z",
+        "description": "168/50｜MTF.｜INFP｜无证含糖🍥｜飞飞不是人机！｜这里可以匿名问飞飞问题（回答在ins里面）：https://t.co/SQuOwcJxtH｜努力读书ing｜聊起来问题会很多｜好迷茫不知道以后要怎么过｜有个很好的宝宝是床上的鸭鸭｜想交朋友！好多好多朋友！",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/qibai05",
+                "end": 76,
+                "expanded_url": "https://ngl.link/qibai05",
+                "start": 53,
+                "url": "https://t.co/SQuOwcJxtH"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/Yufeifei",
+                "end": 23,
+                "expanded_url": "https://linktr.ee/Yufeifei",
+                "start": 0,
+                "url": "https://t.co/TQ7Z5NShqw"
+              }
+            ]
+          }
+        },
+        "id": "1653587429150932993",
+        "is_identity_verified": false,
+        "location": "一个不为人知的小角落",
+        "most_recent_tweet_id": "2115108753276330213",
+        "name": "于飞飞🍥",
+        "pinned_tweet_id": "2077050144823169234",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1653587429150932993/1777984384",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1892107563417862146/lOZvztDX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 394,
+          "following_count": 163,
+          "like_count": 169,
+          "listed_count": 2,
+          "media_count": 87,
+          "tweet_count": 299
+        },
+        "url": "https://t.co/TQ7Z5NShqw",
+        "username": "qibai05",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

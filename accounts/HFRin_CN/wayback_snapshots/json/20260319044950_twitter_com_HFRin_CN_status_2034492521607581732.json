@@ -1,0 +1,268 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1723532985679704064",
+    "conversation_id": "2034437079053279245",
+    "created_at": "2026-03-19T04:49:50.000Z",
+    "edit_controls": {
+      "editable_until": "2026-03-19T05:49:50.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2034492521607581732"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1934663702349017088",
+          "start": 0,
+          "username": "cline251425"
+        },
+        {
+          "end": 23,
+          "id": "1479696561302999042",
+          "start": 13,
+          "username": "quite8964"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2034492521607581732",
+    "in_reply_to_user_id": "1934663702349017088",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2034480691258495467",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@cline251425 @quite8964 笑了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1723532985679704064",
+        "conversation_id": "2034437079053279245",
+        "created_at": "2026-03-19T04:49:50.000Z",
+        "edit_controls": {
+          "editable_until": "2026-03-19T05:49:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2034492521607581732"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1934663702349017088",
+              "start": 0,
+              "username": "cline251425"
+            },
+            {
+              "end": 23,
+              "id": "1479696561302999042",
+              "start": 13,
+              "username": "quite8964"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2034492521607581732",
+        "in_reply_to_user_id": "1934663702349017088",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2034480691258495467",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@cline251425 @quite8964 笑了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1934663702349017088",
+        "conversation_id": "2034437079053279245",
+        "created_at": "2026-03-19T04:02:50.000Z",
+        "edit_controls": {
+          "editable_until": "2026-03-19T05:02:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2034480691258495467"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1723532985679704064",
+              "start": 0,
+              "username": "HFRin_CN"
+            },
+            {
+              "end": 20,
+              "id": "1479696561302999042",
+              "start": 10,
+              "username": "quite8964"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2034480691258495467",
+        "in_reply_to_user_id": "1723532985679704064",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 51,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2034475582235574637",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@HFRin_CN @quite8964 mtf找nomtf买糖。→_→"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2023-11-12T02:47:55.000Z",
+        "description": "2007.10/大一在读/165-46kg/已有对象/欢迎扩列",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "hfrin.com",
+                "end": 23,
+                "expanded_url": "https://www.hfrin.com/",
+                "start": 0,
+                "url": "https://t.co/N9WRdgdbbx"
+              }
+            ]
+          }
+        },
+        "id": "1723532985679704064",
+        "location": "不明",
+        "name": "HFRin🍼",
+        "pinned_tweet_id": "2033792619210514680",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2033783669253672963/8BATKIJH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2628,
+          "following_count": 207,
+          "like_count": 2198,
+          "listed_count": 4,
+          "media_count": 385,
+          "tweet_count": 2544
+        },
+        "url": "https://t.co/N9WRdgdbbx",
+        "username": "HFRin_CN",
+        "verified": false
+      },
+      {
+        "created_at": "2025-06-16T17:25:59.000Z",
+        "description": "06小男娘，cs在读ip天津，不含糖不见证不od无不良嗜好，喜欢可爱衣装/少女乐队番/水群聊天，清水推线下看眼缘，欢迎找我玩呀嘻嘻",
+        "id": "1934663702349017088",
+        "location": "Beijing&Tianjin",
+        "name": "4kDe.dai",
+        "pinned_tweet_id": "2030884234924302582",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2032483633286840320/qQtczhZq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 19,
+          "following_count": 29,
+          "like_count": 10,
+          "listed_count": 0,
+          "media_count": 4,
+          "tweet_count": 29
+        },
+        "username": "cline251425",
+        "verified": false
+      },
+      {
+        "created_at": "2022-01-08T06:09:08.000Z",
+        "description": "永远17岁的小傻瓜 想要得到更多的喜欢和爱 可爱橘喵 互fo喵 小宠物猫 @Shion_Glad @A5Tr41 @dominnicchina",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 48,
+                "start": 37,
+                "username": "Shion_Glad"
+              },
+              {
+                "end": 56,
+                "start": 49,
+                "username": "A5Tr41"
+              },
+              {
+                "end": 71,
+                "start": 57,
+                "username": "dominnicchina"
+              }
+            ]
+          }
+        },
+        "id": "1479696561302999042",
+        "location": "你的心里",
+        "name": "枫糖小橘🍊",
+        "pinned_tweet_id": "2026629032423325838",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1938519215071481856/RGyMr1ce_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10790,
+          "following_count": 3056,
+          "like_count": 33611,
+          "listed_count": 26,
+          "media_count": 636,
+          "tweet_count": 14693
+        },
+        "username": "quite8964",
+        "verified": false
+      }
+    ]
+  }
+}

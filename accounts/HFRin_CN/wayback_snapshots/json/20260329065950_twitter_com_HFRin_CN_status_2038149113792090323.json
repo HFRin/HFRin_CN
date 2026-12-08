@@ -1,0 +1,222 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1723532985679704064",
+    "conversation_id": "2038084862226432473",
+    "created_at": "2026-03-29T06:59:50.000Z",
+    "edit_controls": {
+      "editable_until": "2026-03-29T07:59:50.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2038149113792090323"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "1721917191795486720",
+          "start": 0,
+          "username": "waitegn"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2038149113792090323",
+    "in_reply_to_user_id": "1721917191795486720",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2038124850712387806",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@waitegn 万一考上中专了呢？"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1723532985679704064",
+        "conversation_id": "2038084862226432473",
+        "created_at": "2026-03-29T06:59:50.000Z",
+        "edit_controls": {
+          "editable_until": "2026-03-29T07:59:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2038149113792090323"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1721917191795486720",
+              "start": 0,
+              "username": "waitegn"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2038149113792090323",
+        "in_reply_to_user_id": "1721917191795486720",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2038124850712387806",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@waitegn 万一考上中专了呢？"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1721917191795486720",
+        "conversation_id": "2038084862226432473",
+        "created_at": "2026-03-29T05:23:25.000Z",
+        "edit_controls": {
+          "editable_until": "2026-03-29T06:23:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2038124850712387806"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1723532985679704064",
+              "start": 0,
+              "username": "HFRin_CN"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2038124850712387806",
+        "in_reply_to_user_id": "1723532985679704064",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 435,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2038084862226432473",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@HFRin_CN 还有大田町，硕田町，博田町"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2023-11-12T02:47:55.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "BT",
+              "full_name": "Bhutan",
+              "geo": {
+                "coordinates": [
+                  90.5,
+                  27.5
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "2007.10/大一在读/165-46kg/已有对象/欢迎扩列",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "hfrin.com",
+                "end": 23,
+                "expanded_url": "https://www.hfrin.com/",
+                "start": 0,
+                "url": "https://t.co/N9WRdgdbbx"
+              }
+            ]
+          }
+        },
+        "id": "1723532985679704064",
+        "location": "不明",
+        "name": "HFRin🍼",
+        "pinned_tweet_id": "2033792619210514680",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2033783669253672963/8BATKIJH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2618,
+          "following_count": 209,
+          "like_count": 2315,
+          "listed_count": 4,
+          "media_count": 404,
+          "tweet_count": 2623
+        },
+        "url": "https://t.co/N9WRdgdbbx",
+        "username": "HFRin_CN",
+        "verified": false
+      },
+      {
+        "created_at": "2023-11-07T15:47:57.000Z",
+        "description": "互联网冲浪，偶尔分享生活，喜欢可爱东西的男孩子/顺/INFP/不见证/不od                                                                             \n希望和大家交朋友owo",
+        "id": "1721917191795486720",
+        "name": "WAITEGN",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2038144250282737664/ncIXI8dk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1,
+          "following_count": 31,
+          "like_count": 24,
+          "listed_count": 0,
+          "media_count": 0,
+          "tweet_count": 12
+        },
+        "username": "waitegn",
+        "verified": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,245 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1723532985679704064",
+    "conversation_id": "2127487299898507588",
+    "created_at": "2026-12-01T08:24:46.000Z",
+    "display_text_range": [
+      11,
+      26
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-01T09:24:46.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127680290701373807"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1448310244967260163",
+          "start": 0,
+          "username": "ChronoakF"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127680290701373807",
+    "in_reply_to_user_id": "1448310244967260163",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127505582663807031",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ChronoakF 我问过达里奥了，达里奥说是真的"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1723532985679704064",
+        "conversation_id": "2127487299898507588",
+        "created_at": "2026-12-01T08:24:46.000Z",
+        "display_text_range": [
+          11,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T09:24:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127680290701373807"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1448310244967260163",
+              "start": 0,
+              "username": "ChronoakF"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127680290701373807",
+        "in_reply_to_user_id": "1448310244967260163",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127505582663807031",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ChronoakF 我问过达里奥了，达里奥说是真的"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1448310244967260163",
+        "conversation_id": "2127487299898507588",
+        "created_at": "2026-11-30T20:50:32.000Z",
+        "display_text_range": [
+          10,
+          28
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T21:50:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127505582663807031"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1723532985679704064",
+              "start": 0,
+              "username": "HFRin_CN"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127505582663807031",
+        "in_reply_to_user_id": "1723532985679704064",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 3083,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 6,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127487299898507588",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@HFRin_CN 兄弟，本人都认了，流程慢不代表消息假"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-12T02:47:55.000Z",
+        "description": "Oct 2007 | SCU | Computer Network major | 165cm/46kg | Network Operations | Huawei HCIE-Datacom | CISP certified (CNITSEC) \nHRT since 24.03.19✨\nOpen to friends",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "hfrin.com",
+                "end": 23,
+                "expanded_url": "https://www.hfrin.com/",
+                "start": 0,
+                "url": "https://t.co/N9WRdgcDlZ"
+              }
+            ]
+          }
+        },
+        "id": "1723532985679704064",
+        "is_identity_verified": false,
+        "location": "不明",
+        "most_recent_tweet_id": "2127680290701373807",
+        "name": "HFRin🍼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1723532985679704064/1795720558",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114715648920371200/m9lZGIvV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2589,
+          "following_count": 221,
+          "like_count": 2561,
+          "listed_count": 3,
+          "media_count": 513,
+          "tweet_count": 2984
+        },
+        "url": "https://t.co/N9WRdgcDlZ",
+        "username": "HFRin_CN",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-10-13T15:31:06.000Z",
+        "description": "AI工具怎么这么多！｜Muse / Hermes / Grok / Dots 都在用｜机器人大军饲养员｜好奇心外包公司CEO ｜ CS @UofT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 73,
+                "start": 68,
+                "username": "UofT"
+              }
+            ]
+          }
+        },
+        "id": "1448310244967260163",
+        "is_identity_verified": false,
+        "location": "多伦多",
+        "most_recent_tweet_id": "2127679558417518595",
+        "name": "Chronoak",
+        "pinned_tweet_id": "2124790838479733055",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1448310244967260163/1791758402",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105399671476658176/WTtrhpRR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 827,
+          "following_count": 945,
+          "like_count": 1219,
+          "listed_count": 0,
+          "media_count": 73,
+          "tweet_count": 3828
+        },
+        "url": "",
+        "username": "ChronoakF",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,162 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2047675898728722432"
+      ]
+    },
+    "author_id": "1723532985679704064",
+    "conversation_id": "2047675901861855699",
+    "created_at": "2026-04-24T13:55:53.000Z",
+    "edit_controls": {
+      "editable_until": "2026-04-24T14:55:53.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2047675901861855699"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/IrlHd9H8FA",
+          "end": 29,
+          "expanded_url": "https://x.com/HFRin_CN/status/2047675901861855699/photo/1",
+          "media_key": "3_2047675898728722432",
+          "start": 6,
+          "url": "https://t.co/IrlHd9H8FA"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2047675901861855699",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 1,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "可爱小猪🐖 https://t.co/IrlHd9H8FA"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1920,
+        "media_key": "3_2047675898728722432",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HGrOYX7asAAIgQA.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2047675898728722432"
+          ]
+        },
+        "author_id": "1723532985679704064",
+        "conversation_id": "2047675901861855699",
+        "created_at": "2026-04-24T13:55:53.000Z",
+        "edit_controls": {
+          "editable_until": "2026-04-24T14:55:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2047675901861855699"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/IrlHd9H8FA",
+              "end": 29,
+              "expanded_url": "https://x.com/HFRin_CN/status/2047675901861855699/photo/1",
+              "media_key": "3_2047675898728722432",
+              "start": 6,
+              "url": "https://t.co/IrlHd9H8FA"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2047675901861855699",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "可爱小猪🐖 https://t.co/IrlHd9H8FA"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2023-11-12T02:47:55.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "BT",
+              "full_name": "Bhutan",
+              "geo": {
+                "coordinates": [
+                  90.5,
+                  27.5
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "2007.10/大一在读/165-46kg/已有对象/欢迎扩列",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "hfrin.com",
+                "end": 23,
+                "expanded_url": "https://www.hfrin.com/",
+                "start": 0,
+                "url": "https://t.co/N9WRdgdbbx"
+              }
+            ]
+          }
+        },
+        "id": "1723532985679704064",
+        "location": "不明",
+        "name": "HFRin🍼",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2033783669253672963/8BATKIJH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2561,
+          "following_count": 209,
+          "like_count": 2390,
+          "listed_count": 4,
+          "media_count": 435,
+          "tweet_count": 2685
+        },
+        "url": "https://t.co/N9WRdgdbbx",
+        "username": "HFRin_CN",
+        "verified": false
+      }
+    ]
+  }
+}

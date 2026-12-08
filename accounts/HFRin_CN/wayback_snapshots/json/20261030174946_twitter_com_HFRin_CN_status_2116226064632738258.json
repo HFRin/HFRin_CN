@@ -1,0 +1,276 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1723532985679704064",
+    "conversation_id": "2116200483157393483",
+    "created_at": "2026-10-30T17:49:46.000Z",
+    "display_text_range": [
+      15,
+      27
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-30T18:49:46.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116226064632738258"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2110026710116950016",
+          "start": 0,
+          "username": "Emovooooo9178"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116226064632738258",
+    "in_reply_to_user_id": "2110026710116950016",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116200483157393483",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Emovooooo9178 已经抽象到这种地步了吗😅"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 7466,
+        "height": 1920,
+        "media_key": "13_2116200344732811266",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2116200344732811266/img/tn95pNUlUOxVv-g0.jpg",
+        "public_metrics": {
+          "view_count": 140
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2116200344732811266/vid/avc1/1080x1920/d5ciyWDUkio-pcmP.mp4"
+          },
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2116200344732811266/vid/avc1/320x568/BDvLZoGU_m2HKkcs.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2116200344732811266/vid/avc1/480x852/lARUS4EPZVeaatxm.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2116200344732811266/vid/avc1/720x1280/NQgv35Dw7wTthiFG.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2116200344732811266/pl/4vAEOjkPYUWZ6tZv.m3u8"
+          }
+        ],
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1723532985679704064",
+        "conversation_id": "2116200483157393483",
+        "created_at": "2026-10-30T17:49:46.000Z",
+        "display_text_range": [
+          15,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-30T18:49:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116226064632738258"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2110026710116950016",
+              "start": 0,
+              "username": "Emovooooo9178"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116226064632738258",
+        "in_reply_to_user_id": "2110026710116950016",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116200483157393483",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Emovooooo9178 已经抽象到这种地步了吗😅"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2116200344732811266"
+          ]
+        },
+        "author_id": "2110026710116950016",
+        "conversation_id": "2116200483157393483",
+        "created_at": "2026-10-30T16:08:06.000Z",
+        "display_text_range": [
+          0,
+          3
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-30T17:08:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116200483157393483"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/HO6DsvYnQK",
+              "end": 27,
+              "expanded_url": "https://x.com/Emovooooo9178/status/2116200483157393483/video/1",
+              "media_key": "13_2116200344732811266",
+              "start": 4,
+              "url": "https://t.co/HO6DsvYnQK"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116200483157393483",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2116200344732811266"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 239,
+          "like_count": 7,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "啊❤️ https://t.co/HO6DsvYnQK"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-12T02:47:55.000Z",
+        "description": "2007.10/准大二休学中/165-46kg/已有对象/欢迎扩列",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "hfrin.com",
+                "end": 23,
+                "expanded_url": "https://www.hfrin.com/",
+                "start": 0,
+                "url": "https://t.co/N9WRdgdbbx"
+              }
+            ]
+          }
+        },
+        "id": "1723532985679704064",
+        "is_identity_verified": false,
+        "location": "不明",
+        "most_recent_tweet_id": "2116226064632738258",
+        "name": "HFRin🍼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1723532985679704064/1773728873",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114715648920371200/m9lZGIvV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2603,
+          "following_count": 211,
+          "like_count": 2488,
+          "listed_count": 4,
+          "media_count": 489,
+          "tweet_count": 2881
+        },
+        "url": "https://t.co/N9WRdgdbbx",
+        "username": "HFRin_CN",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-13T15:18:07.000Z",
+        "description": "恋爱🚪520，正常🚪52，互fo私聊我，过门私信发口令红包，同类免费过门！",
+        "id": "2110026710116950016",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116201064668242203",
+        "name": "Emo🏳️‍⚧️🍥（跨圈黑产低手",
+        "pinned_tweet_id": "2110985464945811690",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2110026710116950016/1791904795",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111394840575619072/aWMhdyOK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 498,
+          "following_count": 513,
+          "like_count": 20,
+          "listed_count": 0,
+          "media_count": 61,
+          "tweet_count": 413
+        },
+        "url": "",
+        "username": "Emovooooo9178",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

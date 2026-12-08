@@ -1,0 +1,162 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2055123897193000960"
+      ]
+    },
+    "author_id": "1723532985679704064",
+    "conversation_id": "2055123900024127576",
+    "created_at": "2026-05-15T03:11:34.000Z",
+    "edit_controls": {
+      "editable_until": "2026-05-15T04:11:34.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2055123900024127576"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/A7zevfUKnk",
+          "end": 39,
+          "expanded_url": "https://x.com/HFRin_CN/status/2055123900024127576/photo/1",
+          "media_key": "3_2055123897193000960",
+          "start": 16,
+          "url": "https://t.co/A7zevfUKnk"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2055123900024127576",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "猪猪被我睡成大腊肠了，呜呜呜🥺 https://t.co/A7zevfUKnk"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1080,
+        "media_key": "3_2055123897193000960",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HIVES8Wa8AAF-RE.jpg",
+        "width": 1920
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2055123897193000960"
+          ]
+        },
+        "author_id": "1723532985679704064",
+        "conversation_id": "2055123900024127576",
+        "created_at": "2026-05-15T03:11:34.000Z",
+        "edit_controls": {
+          "editable_until": "2026-05-15T04:11:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2055123900024127576"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/A7zevfUKnk",
+              "end": 39,
+              "expanded_url": "https://x.com/HFRin_CN/status/2055123900024127576/photo/1",
+              "media_key": "3_2055123897193000960",
+              "start": 16,
+              "url": "https://t.co/A7zevfUKnk"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2055123900024127576",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "猪猪被我睡成大腊肠了，呜呜呜🥺 https://t.co/A7zevfUKnk"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2023-11-12T02:47:55.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "BT",
+              "full_name": "Bhutan",
+              "geo": {
+                "coordinates": [
+                  90.5,
+                  27.5
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "2007.10/大一在读/165-46kg/已有对象/欢迎扩列",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "hfrin.com",
+                "end": 23,
+                "expanded_url": "https://www.hfrin.com/",
+                "start": 0,
+                "url": "https://t.co/N9WRdgdbbx"
+              }
+            ]
+          }
+        },
+        "id": "1723532985679704064",
+        "location": "不明",
+        "name": "HFRin🍼",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2052322043283259392/ncPV9icw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2593,
+          "following_count": 210,
+          "like_count": 2405,
+          "listed_count": 3,
+          "media_count": 447,
+          "tweet_count": 2731
+        },
+        "url": "https://t.co/N9WRdgdbbx",
+        "username": "HFRin_CN",
+        "verified": false
+      }
+    ]
+  }
+}

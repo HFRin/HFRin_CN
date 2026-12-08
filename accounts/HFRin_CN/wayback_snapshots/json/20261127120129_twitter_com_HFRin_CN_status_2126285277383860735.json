@@ -1,0 +1,231 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1723532985679704064",
+    "conversation_id": "2125973929001132086",
+    "created_at": "2026-11-27T12:01:29.000Z",
+    "display_text_range": [
+      10,
+      34
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T13:01:29.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126285277383860735"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "2065049001528025088",
+          "start": 0,
+          "username": "ovocutey"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126285277383860735",
+    "in_reply_to_user_id": "2065049001528025088",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125973929001132086",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ovocutey 我将用我的一辈子来研究馒头逼和碳水胃这两个词语🤔"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1723532985679704064",
+        "conversation_id": "2125973929001132086",
+        "created_at": "2026-11-27T12:01:29.000Z",
+        "display_text_range": [
+          10,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T13:01:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126285277383860735"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2065049001528025088",
+              "start": 0,
+              "username": "ovocutey"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126285277383860735",
+        "in_reply_to_user_id": "2065049001528025088",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125973929001132086",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ovocutey 我将用我的一辈子来研究馒头逼和碳水胃这两个词语🤔"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2065049001528025088",
+        "conversation_id": "2125973929001132086",
+        "created_at": "2026-11-26T15:24:18.000Z",
+        "display_text_range": [
+          0,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T16:24:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125973929001132086"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2125973929001132086",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 50,
+          "impression_count": 111620,
+          "like_count": 2193,
+          "quote_count": 14,
+          "reply_count": 76,
+          "retweet_count": 52
+        },
+        "reply_settings": "everyone",
+        "text": "中国男男女女都这么执着于馒头逼 真的是刻在骨子里的碳水胃 喷了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-12T02:47:55.000Z",
+        "description": "Oct 2007 | SCU | Computer Network major | 165cm/46kg | Network Operations | Huawei HCIE-Datacom | CISP certified (CNITSEC) \nHRT since 24.03.19✨\nOpen to friends",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "hfrin.com",
+                "end": 23,
+                "expanded_url": "https://www.hfrin.com/",
+                "start": 0,
+                "url": "https://t.co/N9WRdgcDlZ"
+              }
+            ]
+          }
+        },
+        "id": "1723532985679704064",
+        "is_identity_verified": false,
+        "location": "不明",
+        "most_recent_tweet_id": "2126285277383860735",
+        "name": "HFRin🍼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1723532985679704064/1795720558",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114715648920371200/m9lZGIvV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2580,
+          "following_count": 219,
+          "like_count": 2539,
+          "listed_count": 4,
+          "media_count": 508,
+          "tweet_count": 2959
+        },
+        "url": "https://t.co/N9WRdgcDlZ",
+        "username": "HFRin_CN",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-11T12:31:14.000Z",
+        "description": "奶家萌妹 奶龙是我老公（热恋中💕）\n日常分享/碎碎念/段子手   蓝v卢关💍\n谢谢你的关注和喜欢 ♡\n恶意举报我的人这辈子不能发财💢\n祝你天天开心心想事成呀！",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "x.com/ovocutey/statu…",
+                "end": 23,
+                "expanded_url": "https://x.com/ovocutey/status/2125501144625746415?a=kfxh6iUraToKyilPZ0A&s=19",
+                "start": 0,
+                "url": "https://t.co/KUmIJOLFFb"
+              }
+            ]
+          }
+        },
+        "id": "2065049001528025088",
+        "is_identity_verified": false,
+        "location": "奶蛙帝国专享2rVPN→",
+        "most_recent_tweet_id": "2126285080096276594",
+        "name": "优乐美",
+        "pinned_tweet_id": "2125461958472438115",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2065049001528025088/1789467388",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119727993618829312/SPvWGaw2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4945,
+          "following_count": 1602,
+          "like_count": 12268,
+          "listed_count": 3,
+          "media_count": 1503,
+          "tweet_count": 9267
+        },
+        "url": "https://t.co/KUmIJOLFFb",
+        "username": "ovocutey",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

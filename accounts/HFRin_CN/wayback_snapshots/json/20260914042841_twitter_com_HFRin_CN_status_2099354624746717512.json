@@ -1,0 +1,245 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1723532985679704064",
+    "conversation_id": "2099354624746717512",
+    "created_at": "2026-09-14T04:28:41.000Z",
+    "display_text_range": [
+      0,
+      69
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-14T05:28:41.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2099354624746717512"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/xinxindu645/st…",
+          "end": 93,
+          "expanded_url": "https://twitter.com/xinxindu645/status/2099179202201448929",
+          "start": 70,
+          "url": "https://t.co/xicXau3hEa"
+        }
+      ]
+    },
+    "geo": {
+      "place_id": "c999e6a453e9ef72"
+    },
+    "id": "2099354624746717512",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2099179202201448929",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "做爱还是得跟纯把我当杯子用的做爽。男朋友每次操我喘的比我还骚还叫我妈妈主人。谁要当你主人啊，你现在最好赶紧拿你的jb摁着把我当母狗操就好了 https://t.co/xicXau3hEa"
+  },
+  "includes": {
+    "places": [
+      {
+        "country": "North Korea",
+        "country_code": "KP",
+        "full_name": "North Korea",
+        "id": "c999e6a453e9ef72",
+        "name": "North Korea",
+        "place_type": "country"
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1723532985679704064",
+        "conversation_id": "2099354624746717512",
+        "created_at": "2026-09-14T04:28:41.000Z",
+        "display_text_range": [
+          0,
+          69
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-14T05:28:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2099354624746717512"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/xinxindu645/st…",
+              "end": 93,
+              "expanded_url": "https://twitter.com/xinxindu645/status/2099179202201448929",
+              "start": 70,
+              "url": "https://t.co/xicXau3hEa"
+            }
+          ]
+        },
+        "geo": {
+          "place_id": "c999e6a453e9ef72"
+        },
+        "id": "2099354624746717512",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2099179202201448929",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "做爱还是得跟纯把我当杯子用的做爽。男朋友每次操我喘的比我还骚还叫我妈妈主人。谁要当你主人啊，你现在最好赶紧拿你的jb摁着把我当母狗操就好了 https://t.co/xicXau3hEa"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2000970369394716672",
+        "conversation_id": "2099179202201448929",
+        "created_at": "2026-09-13T16:51:37.000Z",
+        "display_text_range": [
+          0,
+          69
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-13T17:51:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2099179202201448929"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2099179202201448929",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 82,
+          "impression_count": 90784,
+          "like_count": 827,
+          "quote_count": 5,
+          "reply_count": 62,
+          "retweet_count": 20
+        },
+        "reply_settings": "everyone",
+        "text": "做爱还是得跟纯把我当杯子用的做爽。男朋友每次操我喘的比我还骚还叫我妈妈主人。谁要当你主人啊，你现在最好赶紧拿你的jb摁着把我当母狗操就好了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-12T02:47:55.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "BT",
+              "full_name": "Bhutan",
+              "geo": {
+                "coordinates": [
+                  90.5,
+                  27.5
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "2007.10/大一在读/165-46kg/已有对象/欢迎扩列",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "hfrin.com",
+                "end": 23,
+                "expanded_url": "https://www.hfrin.com/",
+                "start": 0,
+                "url": "https://t.co/N9WRdgdbbx"
+              }
+            ]
+          }
+        },
+        "id": "1723532985679704064",
+        "is_identity_verified": false,
+        "location": "不明",
+        "most_recent_tweet_id": "2099354624746717512",
+        "name": "HFRin🍼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1723532985679704064/1773728873",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2052322043283259392/ncPV9icw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2565,
+          "following_count": 211,
+          "like_count": 2462,
+          "listed_count": 4,
+          "media_count": 480,
+          "tweet_count": 2825
+        },
+        "url": "https://t.co/N9WRdgdbbx",
+        "username": "HFRin_CN",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-12-16T16:44:57.000Z",
+        "description": "165 109",
+        "id": "2000970369394716672",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2099306331253727621",
+        "name": "yuany",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2000970369394716672/1788761336",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2096843090673979392/QevQ5zjw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 282,
+          "following_count": 17,
+          "like_count": 19,
+          "listed_count": 0,
+          "media_count": 0,
+          "tweet_count": 12
+        },
+        "url": "",
+        "username": "xinxindu645",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

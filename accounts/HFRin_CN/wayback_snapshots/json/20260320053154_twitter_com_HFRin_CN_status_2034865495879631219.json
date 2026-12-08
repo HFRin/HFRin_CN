@@ -1,0 +1,148 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2034865297719795712"
+      ]
+    },
+    "author_id": "1723532985679704064",
+    "conversation_id": "2034865495879631219",
+    "created_at": "2026-03-20T05:31:54.000Z",
+    "edit_controls": {
+      "editable_until": "2026-03-20T06:31:54.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2034865495879631219"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/aIjmkkppXW",
+          "end": 42,
+          "expanded_url": "https://x.com/HFRin_CN/status/2034865495879631219/photo/1",
+          "media_key": "3_2034865297719795712",
+          "start": 19,
+          "url": "https://t.co/aIjmkkppXW"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2034865495879631219",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "也是好起来了，背个电脑去茶馆写项目😋 https://t.co/aIjmkkppXW"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3512,
+        "media_key": "3_2034865297719795712",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HD1LNQRboAAnZxd.jpg",
+        "width": 4096
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2034865297719795712"
+          ]
+        },
+        "author_id": "1723532985679704064",
+        "conversation_id": "2034865495879631219",
+        "created_at": "2026-03-20T05:31:54.000Z",
+        "edit_controls": {
+          "editable_until": "2026-03-20T06:31:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2034865495879631219"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/aIjmkkppXW",
+              "end": 42,
+              "expanded_url": "https://x.com/HFRin_CN/status/2034865495879631219/photo/1",
+              "media_key": "3_2034865297719795712",
+              "start": 19,
+              "url": "https://t.co/aIjmkkppXW"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2034865495879631219",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "也是好起来了，背个电脑去茶馆写项目😋 https://t.co/aIjmkkppXW"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2023-11-12T02:47:55.000Z",
+        "description": "2007.10/大一在读/165-46kg/已有对象/欢迎扩列",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "hfrin.com",
+                "end": 23,
+                "expanded_url": "https://www.hfrin.com/",
+                "start": 0,
+                "url": "https://t.co/N9WRdgdbbx"
+              }
+            ]
+          }
+        },
+        "id": "1723532985679704064",
+        "location": "不明",
+        "name": "HFRin🍼",
+        "pinned_tweet_id": "2033792619210514680",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2033783669253672963/8BATKIJH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2626,
+          "following_count": 207,
+          "like_count": 2232,
+          "listed_count": 4,
+          "media_count": 389,
+          "tweet_count": 2568
+        },
+        "url": "https://t.co/N9WRdgdbbx",
+        "username": "HFRin_CN",
+        "verified": false
+      }
+    ]
+  }
+}

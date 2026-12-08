@@ -1,0 +1,210 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2088598769508261888"
+      ]
+    },
+    "author_id": "1723532985679704064",
+    "conversation_id": "2088598799048679593",
+    "created_at": "2026-08-15T12:08:52.000Z",
+    "display_text_range": [
+      0,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-08-15T13:08:52.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2088598799048679593"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/3GWu6fYlto",
+          "end": 44,
+          "expanded_url": "https://x.com/HFRin_CN/status/2088598799048679593/video/1",
+          "media_key": "13_2088598769508261888",
+          "start": 21,
+          "url": "https://t.co/3GWu6fYlto"
+        }
+      ]
+    },
+    "geo": {
+      "place_id": "c999e6a453e9ef72"
+    },
+    "id": "2088598799048679593",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2088598769508261888"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "你一次性交这么多朋友，一定吃了很多打击吧 https://t.co/3GWu6fYlto"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 18647,
+        "height": 1024,
+        "media_key": "13_2088598769508261888",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2088598769508261888/img/yckt17QA67scT08E.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2088598769508261888/vid/avc1/320x568/I-GlFJhhWMEXDNJp.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2088598769508261888/vid/avc1/480x852/6G3DCsApKfFc9uk6.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2088598769508261888/vid/avc1/576x1024/BPbZb-ccIHNcnyXl.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2088598769508261888/pl/qWzKUxufL-6H6q6L.m3u8"
+          }
+        ],
+        "width": 576
+      }
+    ],
+    "places": [
+      {
+        "country": "North Korea",
+        "country_code": "KP",
+        "full_name": "North Korea",
+        "id": "c999e6a453e9ef72",
+        "name": "North Korea",
+        "place_type": "country"
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2088598769508261888"
+          ]
+        },
+        "author_id": "1723532985679704064",
+        "conversation_id": "2088598799048679593",
+        "created_at": "2026-08-15T12:08:52.000Z",
+        "display_text_range": [
+          0,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-08-15T13:08:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2088598799048679593"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/3GWu6fYlto",
+              "end": 44,
+              "expanded_url": "https://x.com/HFRin_CN/status/2088598799048679593/video/1",
+              "media_key": "13_2088598769508261888",
+              "start": 21,
+              "url": "https://t.co/3GWu6fYlto"
+            }
+          ]
+        },
+        "geo": {
+          "place_id": "c999e6a453e9ef72"
+        },
+        "id": "2088598799048679593",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2088598769508261888"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "你一次性交这么多朋友，一定吃了很多打击吧 https://t.co/3GWu6fYlto"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-12T02:47:55.000Z",
+        "description": "2007.10/大一在读/165-46kg/已有对象/欢迎扩列",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "hfrin.com",
+                "end": 23,
+                "expanded_url": "https://www.hfrin.com/",
+                "start": 0,
+                "url": "https://t.co/N9WRdgdbbx"
+              }
+            ]
+          }
+        },
+        "id": "1723532985679704064",
+        "is_identity_verified": false,
+        "location": "不明",
+        "most_recent_tweet_id": "2088598799048679593",
+        "name": "HFRin🍼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1723532985679704064/1773728873",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2052322043283259392/ncPV9icw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2565,
+          "following_count": 213,
+          "like_count": 2454,
+          "listed_count": 3,
+          "media_count": 474,
+          "tweet_count": 2799
+        },
+        "url": "https://t.co/N9WRdgdbbx",
+        "username": "HFRin_CN",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

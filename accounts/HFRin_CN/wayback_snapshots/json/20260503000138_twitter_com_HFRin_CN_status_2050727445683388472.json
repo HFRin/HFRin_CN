@@ -1,0 +1,186 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "7_2050727409956356096"
+      ]
+    },
+    "author_id": "1723532985679704064",
+    "conversation_id": "2050727445683388472",
+    "created_at": "2026-05-03T00:01:38.000Z",
+    "edit_controls": {
+      "editable_until": "2026-05-03T01:01:38.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2050727445683388472"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/NSzA7u8pEH",
+          "end": 32,
+          "expanded_url": "https://x.com/HFRin_CN/status/2050727445683388472/video/1",
+          "media_key": "7_2050727409956356096",
+          "start": 9,
+          "url": "https://t.co/NSzA7u8pEH"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2050727445683388472",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "老兵女仆绷不住了 https://t.co/NSzA7u8pEH"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 32965,
+        "height": 1280,
+        "media_key": "7_2050727409956356096",
+        "preview_image_url": "https://pbs.twimg.com/ext_tw_video_thumb/2050727409956356096/pu/img/6-pbhwijYz0Wv-lQ.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/2050727409956356096/pu/vid/avc1/320x710/cGLGd_ZKddOtLXKb.mp4?tag=12"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/2050727409956356096/pu/vid/avc1/480x1066/NJDoYUqn6bUQzoTe.mp4?tag=12"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/2050727409956356096/pu/vid/avc1/576x1280/16erLR1yMxDiNvep.mp4?tag=12"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/ext_tw_video/2050727409956356096/pu/pl/2KGGkXYlJNfeoeix.m3u8?tag=12"
+          }
+        ],
+        "width": 576
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "7_2050727409956356096"
+          ]
+        },
+        "author_id": "1723532985679704064",
+        "conversation_id": "2050727445683388472",
+        "created_at": "2026-05-03T00:01:38.000Z",
+        "edit_controls": {
+          "editable_until": "2026-05-03T01:01:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2050727445683388472"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/NSzA7u8pEH",
+              "end": 32,
+              "expanded_url": "https://x.com/HFRin_CN/status/2050727445683388472/video/1",
+              "media_key": "7_2050727409956356096",
+              "start": 9,
+              "url": "https://t.co/NSzA7u8pEH"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2050727445683388472",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "老兵女仆绷不住了 https://t.co/NSzA7u8pEH"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2023-11-12T02:47:55.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "BT",
+              "full_name": "Bhutan",
+              "geo": {
+                "coordinates": [
+                  90.5,
+                  27.5
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "2007.10/大一在读/165-46kg/已有对象/欢迎扩列",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "hfrin.com",
+                "end": 23,
+                "expanded_url": "https://www.hfrin.com/",
+                "start": 0,
+                "url": "https://t.co/N9WRdgdbbx"
+              }
+            ]
+          }
+        },
+        "id": "1723532985679704064",
+        "location": "不明",
+        "name": "HFRin🍼",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2033783669253672963/8BATKIJH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2600,
+          "following_count": 208,
+          "like_count": 2390,
+          "listed_count": 4,
+          "media_count": 441,
+          "tweet_count": 2706
+        },
+        "url": "https://t.co/N9WRdgdbbx",
+        "username": "HFRin_CN",
+        "verified": false
+      }
+    ]
+  }
+}

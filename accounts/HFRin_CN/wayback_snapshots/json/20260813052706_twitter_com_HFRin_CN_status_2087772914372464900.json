@@ -1,0 +1,206 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2087772888246140928"
+      ]
+    },
+    "author_id": "1723532985679704064",
+    "conversation_id": "2087772914372464900",
+    "created_at": "2026-08-13T05:27:06.000Z",
+    "display_text_range": [
+      0,
+      0
+    ],
+    "edit_controls": {
+      "editable_until": "2026-08-13T06:27:06.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2087772914372464900"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/tYFcskda0n",
+          "end": 23,
+          "expanded_url": "https://x.com/HFRin_CN/status/2087772914372464900/video/1",
+          "media_key": "13_2087772888246140928",
+          "start": 0,
+          "url": "https://t.co/tYFcskda0n"
+        }
+      ]
+    },
+    "geo": {
+      "place_id": "c999e6a453e9ef72"
+    },
+    "id": "2087772914372464900",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "13_2087772888246140928"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "https://t.co/tYFcskda0n"
+  },
+  "errors": [
+    {
+      "detail": "Could not find place with geo.place_id: [c999e6a453e9ef72].",
+      "parameter": "geo.place_id",
+      "resource_id": "c999e6a453e9ef72",
+      "resource_type": "place",
+      "title": "Not Found Error",
+      "type": "https://api.twitter.com/2/problems/resource-not-found",
+      "value": "c999e6a453e9ef72"
+    }
+  ],
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 15138,
+        "height": 640,
+        "media_key": "13_2087772888246140928",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2087772888246140928/img/Q2ZaSABrV_SsRMRx.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2087772888246140928/vid/avc1/320x568/HTthpavOQq2ckaKx.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2087772888246140928/vid/avc1/360x640/lUCBSK2kFR72UCeT.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2087772888246140928/pl/Wfh-5zs96jSHx7iH.m3u8"
+          }
+        ],
+        "width": 360
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2087772888246140928"
+          ]
+        },
+        "author_id": "1723532985679704064",
+        "conversation_id": "2087772914372464900",
+        "created_at": "2026-08-13T05:27:06.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-08-13T06:27:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2087772914372464900"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/tYFcskda0n",
+              "end": 23,
+              "expanded_url": "https://x.com/HFRin_CN/status/2087772914372464900/video/1",
+              "media_key": "13_2087772888246140928",
+              "start": 0,
+              "url": "https://t.co/tYFcskda0n"
+            }
+          ]
+        },
+        "geo": {
+          "place_id": "c999e6a453e9ef72"
+        },
+        "id": "2087772914372464900",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2087772888246140928"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/tYFcskda0n"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-12T02:47:55.000Z",
+        "description": "2007.10/大一在读/165-46kg/已有对象/欢迎扩列",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "hfrin.com",
+                "end": 23,
+                "expanded_url": "https://www.hfrin.com/",
+                "start": 0,
+                "url": "https://t.co/N9WRdgdbbx"
+              }
+            ]
+          }
+        },
+        "id": "1723532985679704064",
+        "is_identity_verified": false,
+        "location": "不明",
+        "most_recent_tweet_id": "2087772914372464900",
+        "name": "HFRin🍼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1723532985679704064/1773728873",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2052322043283259392/ncPV9icw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2564,
+          "following_count": 213,
+          "like_count": 2453,
+          "listed_count": 3,
+          "media_count": 473,
+          "tweet_count": 2798
+        },
+        "url": "https://t.co/N9WRdgdbbx",
+        "username": "HFRin_CN",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

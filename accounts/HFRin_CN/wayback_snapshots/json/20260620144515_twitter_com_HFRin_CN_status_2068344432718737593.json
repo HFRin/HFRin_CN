@@ -1,0 +1,273 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1723532985679704064",
+    "conversation_id": "2068344292767416622",
+    "created_at": "2026-06-20T14:45:15.000Z",
+    "edit_controls": {
+      "editable_until": "2026-06-20T15:45:15.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2068344432718737593"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1120911007629529091",
+          "start": 0,
+          "username": "Li2CO3ICU"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2068344432718737593",
+    "in_reply_to_user_id": "1120911007629529091",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2068344292767416622",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Li2CO3ICU 烧🔥🔥🔥"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 14521,
+        "height": 720,
+        "media_key": "7_2068344244297981952",
+        "preview_image_url": "https://pbs.twimg.com/ext_tw_video_thumb/2068344244297981952/pu/img/cVf4_RN8C-RcT_hV.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/2068344244297981952/pu/vid/avc1/360x270/PzfJJofr3ZXh4ruh.mp4?tag=12"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/2068344244297981952/pu/vid/avc1/480x360/S-e5rpo7V-SJ-RU4.mp4?tag=12"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/2068344244297981952/pu/vid/avc1/960x720/XUlMdfw81crPEPql.mp4?tag=12"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/ext_tw_video/2068344244297981952/pu/pl/wnsFN1wGw312B61o.m3u8?tag=12"
+          }
+        ],
+        "width": 960
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1723532985679704064",
+        "conversation_id": "2068344292767416622",
+        "created_at": "2026-06-20T14:45:15.000Z",
+        "edit_controls": {
+          "editable_until": "2026-06-20T15:45:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2068344432718737593"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1120911007629529091",
+              "start": 0,
+              "username": "Li2CO3ICU"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2068344432718737593",
+        "in_reply_to_user_id": "1120911007629529091",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2068344292767416622",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Li2CO3ICU 烧🔥🔥🔥"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "7_2068344244297981952"
+          ]
+        },
+        "author_id": "1120911007629529091",
+        "conversation_id": "2068344292767416622",
+        "created_at": "2026-06-20T14:44:42.000Z",
+        "edit_controls": {
+          "editable_until": "2026-06-20T15:44:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2068344292767416622"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 9,
+              "start": 6,
+              "tag": "男娘"
+            },
+            {
+              "end": 13,
+              "start": 10,
+              "tag": "药娘"
+            },
+            {
+              "end": 20,
+              "start": 14,
+              "tag": "trans"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/AxAbfZ6E27",
+              "end": 44,
+              "expanded_url": "https://x.com/Li2CO3ICU/status/2068344292767416622/video/1",
+              "media_key": "7_2068344244297981952",
+              "start": 21,
+              "url": "https://t.co/AxAbfZ6E27"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2068344292767416622",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 7,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "随便发发。 #男娘 #药娘 #trans https://t.co/AxAbfZ6E27"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2023-11-12T02:47:55.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "BT",
+              "full_name": "Bhutan",
+              "geo": {
+                "coordinates": [
+                  90.5,
+                  27.5
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "2007.10/大一在读/165-46kg/已有对象/欢迎扩列",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "hfrin.com",
+                "end": 23,
+                "expanded_url": "https://www.hfrin.com/",
+                "start": 0,
+                "url": "https://t.co/N9WRdgdbbx"
+              }
+            ]
+          }
+        },
+        "id": "1723532985679704064",
+        "location": "不明",
+        "name": "HFRin🍼",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2052322043283259392/ncPV9icw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2594,
+          "following_count": 210,
+          "like_count": 2446,
+          "listed_count": 3,
+          "media_count": 463,
+          "tweet_count": 2772
+        },
+        "url": "https://t.co/N9WRdgdbbx",
+        "username": "HFRin_CN",
+        "verified": false
+      },
+      {
+        "created_at": "2019-04-24T04:43:04.000Z",
+        "description": "a arch user & rust programmer\n:wq",
+        "id": "1120911007629529091",
+        "location": "pacman",
+        "name": "Li2CO3FUN",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1947125574415126528/loYfVti-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 635,
+          "following_count": 232,
+          "like_count": 1339,
+          "listed_count": 3,
+          "media_count": 129,
+          "tweet_count": 335
+        },
+        "url": "",
+        "username": "Li2CO3ICU",
+        "verified": false
+      }
+    ]
+  }
+}

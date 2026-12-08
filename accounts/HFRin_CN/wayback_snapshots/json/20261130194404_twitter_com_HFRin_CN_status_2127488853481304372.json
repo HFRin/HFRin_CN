@@ -1,0 +1,250 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1723532985679704064",
+    "conversation_id": "2127389522723787171",
+    "created_at": "2026-11-30T19:44:04.000Z",
+    "display_text_range": [
+      13,
+      48
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-30T20:44:04.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127488853481304372"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "3190591392",
+          "start": 0,
+          "username": "seimei_arab"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127488853481304372",
+    "in_reply_to_user_id": "3190591392",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127389522723787171",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@seimei_arab 所以我觉得目前并没有确切的官方消息出来之前全部当成个人言论看看就行❤️"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1723532985679704064",
+        "conversation_id": "2127389522723787171",
+        "created_at": "2026-11-30T19:44:04.000Z",
+        "display_text_range": [
+          13,
+          48
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T20:44:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127488853481304372"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "3190591392",
+              "start": 0,
+              "username": "seimei_arab"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127488853481304372",
+        "in_reply_to_user_id": "3190591392",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127389522723787171",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@seimei_arab 所以我觉得目前并没有确切的官方消息出来之前全部当成个人言论看看就行❤️"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "3190591392",
+        "conversation_id": "2127389522723787171",
+        "created_at": "2026-11-30T13:09:21.000Z",
+        "display_text_range": [
+          0,
+          94
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T14:09:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127389522723787171"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/NFT_Chen/statu…",
+              "end": 118,
+              "expanded_url": "https://twitter.com/NFT_Chen/status/2127335112853598679",
+              "start": 95,
+              "url": "https://t.co/0qXz1vV8bl"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127389522723787171",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 11,
+          "impression_count": 17591,
+          "like_count": 89,
+          "quote_count": 4,
+          "reply_count": 11,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127335112853598679",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "你们知不知道岛只有高中学历，海外的工作签证基本办不下来？\n不要和我说谁谁本科退学了牛牛逼逼——因为你有没有发现，这些人都是去创业的？基本没有大厂上班的？因为上班入职要背调，要上传学历证书。 https://t.co/0qXz1vV8bl"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-12T02:47:55.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "BT",
+              "full_name": "Bhutan",
+              "geo": {
+                "coordinates": [
+                  90.5,
+                  27.5
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "Oct 2007 | SCU | Computer Network major | 165cm/46kg | Network Operations | Huawei HCIE-Datacom | CISP certified (CNITSEC) \nHRT since 24.03.19✨\nOpen to friends",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "hfrin.com",
+                "end": 23,
+                "expanded_url": "https://www.hfrin.com/",
+                "start": 0,
+                "url": "https://t.co/N9WRdgcDlZ"
+              }
+            ]
+          }
+        },
+        "id": "1723532985679704064",
+        "is_identity_verified": false,
+        "location": "不明",
+        "most_recent_tweet_id": "2127488853481304372",
+        "name": "HFRin🍼",
+        "pinned_tweet_id": "2126005938478084211",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1723532985679704064/1795720558",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114715648920371200/m9lZGIvV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2581,
+          "following_count": 220,
+          "like_count": 2554,
+          "listed_count": 3,
+          "media_count": 513,
+          "tweet_count": 2982
+        },
+        "url": "https://t.co/N9WRdgcDlZ",
+        "username": "HFRin_CN",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2015-05-10T09:38:43.000Z",
+        "description": "炫压抑保守老登 理想车主 川粉 上世纪的残党 🚪192",
+        "id": "3190591392",
+        "is_identity_verified": false,
+        "location": "Kansas",
+        "most_recent_tweet_id": "2127480042036813860",
+        "name": "阿拉伯晴明",
+        "pinned_tweet_id": "2120881473385365752",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/3190591392/1759430219",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1973819509313294336/n7zcXwmj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6093,
+          "following_count": 817,
+          "like_count": 33084,
+          "listed_count": 27,
+          "media_count": 661,
+          "tweet_count": 18598
+        },
+        "url": "",
+        "username": "seimei_arab",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

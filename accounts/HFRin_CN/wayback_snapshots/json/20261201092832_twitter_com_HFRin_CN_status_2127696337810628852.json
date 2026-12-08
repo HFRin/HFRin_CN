@@ -1,0 +1,201 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2127696299256655873"
+      ]
+    },
+    "author_id": "1723532985679704064",
+    "conversation_id": "2127696337810628852",
+    "created_at": "2026-12-01T09:28:32.000Z",
+    "display_text_range": [
+      0,
+      11
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-01T10:28:32.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2127696337810628852"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/Bba89jjNCT",
+          "end": 35,
+          "expanded_url": "https://x.com/HFRin_CN/status/2127696337810628852/video/1",
+          "media_key": "13_2127696299256655873",
+          "start": 12,
+          "url": "https://t.co/Bba89jjNCT"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127696337810628852",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2127696299256655873"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "全宇宙最冤枉的一只老虎 https://t.co/Bba89jjNCT"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 14166,
+        "height": 1468,
+        "media_key": "13_2127696299256655873",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2127696299256655873/img/BBu1SOrjJDCDRD5e.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2127696299256655873/vid/avc1/720x978/NxWuCQu4kjdb3h9T.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2127696299256655873/vid/avc1/1080x1468/D9_GMJDPCOpmE8xy.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2127696299256655873/pl/NkffxTvJU3swlAPy.m3u8"
+          },
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2127696299256655873/vid/avc1/320x434/F-pL54qY_APjFcXq.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2127696299256655873/vid/avc1/480x652/3b_PO6aJC3xI5xBd.mp4"
+          }
+        ],
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2127696299256655873"
+          ]
+        },
+        "author_id": "1723532985679704064",
+        "conversation_id": "2127696337810628852",
+        "created_at": "2026-12-01T09:28:32.000Z",
+        "display_text_range": [
+          0,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T10:28:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127696337810628852"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Bba89jjNCT",
+              "end": 35,
+              "expanded_url": "https://x.com/HFRin_CN/status/2127696337810628852/video/1",
+              "media_key": "13_2127696299256655873",
+              "start": 12,
+              "url": "https://t.co/Bba89jjNCT"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127696337810628852",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2127696299256655873"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "全宇宙最冤枉的一只老虎 https://t.co/Bba89jjNCT"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-12T02:47:55.000Z",
+        "description": "Oct 2007 | SCU | Computer Network major | 165cm/46kg | Network Operations | Huawei HCIE-Datacom | CISP certified (CNITSEC) \nHRT since 24.03.19✨\nOpen to friends",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "hfrin.com",
+                "end": 23,
+                "expanded_url": "https://www.hfrin.com/",
+                "start": 0,
+                "url": "https://t.co/N9WRdgcDlZ"
+              }
+            ]
+          }
+        },
+        "id": "1723532985679704064",
+        "is_identity_verified": false,
+        "location": "不明",
+        "most_recent_tweet_id": "2127696337810628852",
+        "name": "HFRin🍼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1723532985679704064/1795720558",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114715648920371200/m9lZGIvV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2589,
+          "following_count": 221,
+          "like_count": 2575,
+          "listed_count": 3,
+          "media_count": 514,
+          "tweet_count": 2991
+        },
+        "url": "https://t.co/N9WRdgcDlZ",
+        "username": "HFRin_CN",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

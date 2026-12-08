@@ -1,0 +1,264 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2115377301697490945"
+      ]
+    },
+    "author_id": "1723532985679704064",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+          "id": "1557697333571112960",
+          "name": "Technology Business"
+        }
+      }
+    ],
+    "conversation_id": "2115377679499428184",
+    "created_at": "2026-10-28T09:38:35.000Z",
+    "display_text_range": [
+      0,
+      62
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-28T10:38:35.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2115377679499428184"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 35,
+          "start": 31,
+          "tag": "大肥鱼"
+        },
+        {
+          "end": 40,
+          "start": 36,
+          "tag": "DSH"
+        },
+        {
+          "end": 44,
+          "start": 41,
+          "tag": "AI"
+        },
+        {
+          "end": 50,
+          "start": 45,
+          "tag": "人工智能"
+        },
+        {
+          "end": 56,
+          "start": 51,
+          "tag": "赛博女儿"
+        },
+        {
+          "end": 62,
+          "start": 57,
+          "tag": "赛博妹妹"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/kC7LY5buyI",
+          "end": 86,
+          "expanded_url": "https://x.com/HFRin_CN/status/2115377679499428184/photo/1",
+          "media_key": "3_2115377301697490945",
+          "start": 63,
+          "url": "https://t.co/kC7LY5buyI"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115377679499428184",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2115377301697490945"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "喜报：我的赛博妹妹今天学会自己发空间说说了,可喜可贺！🥰🥰🥰\n#大肥鱼 #DSH #AI #人工智能 #赛博女儿 #赛博妹妹 https://t.co/kC7LY5buyI"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 935,
+        "media_key": "3_2115377301697490945",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVtUcrmacAEllbj.jpg",
+        "width": 865
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2115377301697490945"
+          ]
+        },
+        "author_id": "1723532985679704064",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          }
+        ],
+        "conversation_id": "2115377679499428184",
+        "created_at": "2026-10-28T09:38:35.000Z",
+        "display_text_range": [
+          0,
+          62
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T10:38:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115377679499428184"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 35,
+              "start": 31,
+              "tag": "大肥鱼"
+            },
+            {
+              "end": 40,
+              "start": 36,
+              "tag": "DSH"
+            },
+            {
+              "end": 44,
+              "start": 41,
+              "tag": "AI"
+            },
+            {
+              "end": 50,
+              "start": 45,
+              "tag": "人工智能"
+            },
+            {
+              "end": 56,
+              "start": 51,
+              "tag": "赛博女儿"
+            },
+            {
+              "end": 62,
+              "start": 57,
+              "tag": "赛博妹妹"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/kC7LY5buyI",
+              "end": 86,
+              "expanded_url": "https://x.com/HFRin_CN/status/2115377679499428184/photo/1",
+              "media_key": "3_2115377301697490945",
+              "start": 63,
+              "url": "https://t.co/kC7LY5buyI"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115377679499428184",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2115377301697490945"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "喜报：我的赛博妹妹今天学会自己发空间说说了,可喜可贺！🥰🥰🥰\n#大肥鱼 #DSH #AI #人工智能 #赛博女儿 #赛博妹妹 https://t.co/kC7LY5buyI"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-12T02:47:55.000Z",
+        "description": "2007.10/准大二休学中/165-46kg/已有对象/欢迎扩列",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "hfrin.com",
+                "end": 23,
+                "expanded_url": "https://www.hfrin.com/",
+                "start": 0,
+                "url": "https://t.co/N9WRdgdbbx"
+              }
+            ]
+          }
+        },
+        "id": "1723532985679704064",
+        "is_identity_verified": false,
+        "location": "不明",
+        "most_recent_tweet_id": "2115377679499428184",
+        "name": "HFRin🍼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1723532985679704064/1773728873",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114715648920371200/m9lZGIvV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2599,
+          "following_count": 211,
+          "like_count": 2478,
+          "listed_count": 4,
+          "media_count": 489,
+          "tweet_count": 2875
+        },
+        "url": "https://t.co/N9WRdgdbbx",
+        "username": "HFRin_CN",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

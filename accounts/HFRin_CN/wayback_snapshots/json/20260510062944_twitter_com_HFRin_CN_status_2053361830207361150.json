@@ -1,0 +1,162 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2053361827812433920"
+      ]
+    },
+    "author_id": "1723532985679704064",
+    "conversation_id": "2053361830207361150",
+    "created_at": "2026-05-10T06:29:44.000Z",
+    "edit_controls": {
+      "editable_until": "2026-05-10T07:29:44.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2053361830207361150"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/ZHwxOsDjSZ",
+          "end": 64,
+          "expanded_url": "https://x.com/HFRin_CN/status/2053361830207361150/photo/1",
+          "media_key": "3_2053361827812433920",
+          "start": 41,
+          "url": "https://t.co/ZHwxOsDjSZ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2053361830207361150",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "奉劝大家还是别吃大果了，拿我举例，口腔纤维化越来越严重了，已经开始嚼不动大果了😭 https://t.co/ZHwxOsDjSZ"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 612,
+        "media_key": "3_2053361827812433920",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HH8BtAYbYAA2EN0.jpg",
+        "width": 395
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2053361827812433920"
+          ]
+        },
+        "author_id": "1723532985679704064",
+        "conversation_id": "2053361830207361150",
+        "created_at": "2026-05-10T06:29:44.000Z",
+        "edit_controls": {
+          "editable_until": "2026-05-10T07:29:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2053361830207361150"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/ZHwxOsDjSZ",
+              "end": 64,
+              "expanded_url": "https://x.com/HFRin_CN/status/2053361830207361150/photo/1",
+              "media_key": "3_2053361827812433920",
+              "start": 41,
+              "url": "https://t.co/ZHwxOsDjSZ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2053361830207361150",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "奉劝大家还是别吃大果了，拿我举例，口腔纤维化越来越严重了，已经开始嚼不动大果了😭 https://t.co/ZHwxOsDjSZ"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2023-11-12T02:47:55.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "BT",
+              "full_name": "Bhutan",
+              "geo": {
+                "coordinates": [
+                  90.5,
+                  27.5
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "2007.10/大一在读/165-46kg/已有对象/欢迎扩列",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "hfrin.com",
+                "end": 23,
+                "expanded_url": "https://www.hfrin.com/",
+                "start": 0,
+                "url": "https://t.co/N9WRdgdbbx"
+              }
+            ]
+          }
+        },
+        "id": "1723532985679704064",
+        "location": "不明",
+        "name": "HFRin🍼",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2052322043283259392/ncPV9icw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2598,
+          "following_count": 208,
+          "like_count": 2395,
+          "listed_count": 4,
+          "media_count": 443,
+          "tweet_count": 2712
+        },
+        "url": "https://t.co/N9WRdgdbbx",
+        "username": "HFRin_CN",
+        "verified": false
+      }
+    ]
+  }
+}

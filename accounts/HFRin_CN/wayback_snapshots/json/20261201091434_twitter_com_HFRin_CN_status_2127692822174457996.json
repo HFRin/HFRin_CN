@@ -1,0 +1,252 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1723532985679704064",
+    "conversation_id": "2127353327880957963",
+    "created_at": "2026-12-01T09:14:34.000Z",
+    "display_text_range": [
+      13,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-01T10:14:34.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127692822174457996"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2013874039195070464",
+          "start": 0,
+          "username": "liangxizjdq"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127692822174457996",
+    "in_reply_to_user_id": "2013874039195070464",
+    "lang": "qme",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127353327880957963",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@liangxizjdq 😨😨😨"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1723532985679704064",
+        "conversation_id": "2127353327880957963",
+        "created_at": "2026-12-01T09:14:34.000Z",
+        "display_text_range": [
+          13,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T10:14:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127692822174457996"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2013874039195070464",
+              "start": 0,
+              "username": "liangxizjdq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127692822174457996",
+        "in_reply_to_user_id": "2013874039195070464",
+        "lang": "qme",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127353327880957963",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@liangxizjdq 😨😨😨"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2013874039195070464",
+        "conversation_id": "2127353327880957963",
+        "created_at": "2026-11-30T10:45:32.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T11:33:30.000Z",
+          "edits_remaining": 2,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127350300319031433",
+          "2127351319455318136",
+          "2127353202982932904",
+          "2127353327880957963"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2127353327880957963",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "我本人真诚郑重的向萌小栖道歉，我希望她能回心转意，这一年我看到萌小栖全球到处飞我心里一直在哭，很多时候一堆人跟我讨论萌小栖我都闭口不谈，我觉得这个女孩真的很善良，以前没翻身的时候就赚钱养我，是我去年翻身后开始对她不重视，让她滚蛋了，导致她心里扭曲了，到处去见各种有钱人，对感情彻底不信任了，只为金钱不为感情了，我一步步看着她从一个16岁单纯的小女孩跟我当时正常过日子，一直到这两年他慢慢的变得冷酷无情，去全球见各种有钱人，甚至跑道非洲，我心里是真的心疼，回来吧小栖，我们好好过日子，你别到处去飞了，停下来吧，我愿为你改变，我永远不会嫌弃你，哪怕你被黑鬼搞了，我也照样等你回来，其他男人只会玩弄你，不管你变成什么样子，我都等着你\n\n萌小栖一米五多，浑身能么白，70多斤，每次我一想到他被别的男的站起来蹬，我就心疼"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 47,
+          "impression_count": 304414,
+          "like_count": 277,
+          "quote_count": 5,
+          "reply_count": 82,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "我本人真诚郑重的向萌小栖道歉，我希望她能回心转意，这一年我看到萌小栖全球到处飞我心里一直在哭，很多时候一堆人跟我讨论萌小栖我都闭口不谈，我觉得这个女孩真的很善良，以前没翻身的时候就赚钱养我，是我去年翻身后开始对她不重视，让她滚蛋了，导致她心里扭曲了，到处去见各种有钱人，对感情彻底"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-12T02:47:55.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "BT",
+              "full_name": "Bhutan",
+              "geo": {
+                "coordinates": [
+                  90.5,
+                  27.5
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "Oct 2007 | SCU | Computer Network major | 165cm/46kg | Network Operations | Huawei HCIE-Datacom | CISP certified (CNITSEC) \nHRT since 24.03.19✨\nOpen to friends",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "hfrin.com",
+                "end": 23,
+                "expanded_url": "https://www.hfrin.com/",
+                "start": 0,
+                "url": "https://t.co/N9WRdgcDlZ"
+              }
+            ]
+          }
+        },
+        "id": "1723532985679704064",
+        "is_identity_verified": false,
+        "location": "不明",
+        "most_recent_tweet_id": "2127692822174457996",
+        "name": "HFRin🍼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1723532985679704064/1795720558",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114715648920371200/m9lZGIvV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2589,
+          "following_count": 221,
+          "like_count": 2572,
+          "listed_count": 3,
+          "media_count": 513,
+          "tweet_count": 2988
+        },
+        "url": "https://t.co/N9WRdgcDlZ",
+        "username": "HFRin_CN",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-01-21T07:20:15.000Z",
+        "description": "新账号，老号40多万粉丝@liangxihuigui因为揭穿阴谋集团，和活摘器官被封禁了，推特扼杀了我的言论自由，最早的大号也被封@liangxied，原来隶属政府的灵异部门，灵魂特工超能力者，龙族王子凉兮真诚的向造物主祈祷🙏，拯救中国人，忠诚的天使教教徒凉兮，时空穿越者凉兮，与世界的撒旦邪教势不两立，未来拯救世界！",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 26,
+                "start": 12,
+                "username": "liangxihuigui"
+              },
+              {
+                "end": 75,
+                "start": 65,
+                "username": "liangxied"
+              }
+            ]
+          }
+        },
+        "id": "2013874039195070464",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127673054935544228",
+        "name": "凉兮将军（男娘跨性别21cm）（忠于造物主）（与邪恶对抗，善良的支黑）（已有未婚妻）",
+        "pinned_tweet_id": "2013967678441234928",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2099220964546387972/D6gyCRN-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 77376,
+          "following_count": 562,
+          "like_count": 5493,
+          "listed_count": 197,
+          "media_count": 505,
+          "tweet_count": 2710
+        },
+        "url": "",
+        "username": "liangxizjdq",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

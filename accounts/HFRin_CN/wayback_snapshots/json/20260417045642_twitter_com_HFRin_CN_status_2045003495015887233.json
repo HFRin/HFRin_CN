@@ -1,0 +1,186 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "7_2045003293181747200"
+      ]
+    },
+    "author_id": "1723532985679704064",
+    "conversation_id": "2045003495015887233",
+    "created_at": "2026-04-17T04:56:42.000Z",
+    "edit_controls": {
+      "editable_until": "2026-04-17T05:56:42.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2045003495015887233"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/VUGw1IStzt",
+          "end": 30,
+          "expanded_url": "https://x.com/HFRin_CN/status/2045003495015887233/video/1",
+          "media_key": "7_2045003293181747200",
+          "start": 7,
+          "url": "https://t.co/VUGw1IStzt"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2045003495015887233",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "学姐可爱捏😋 https://t.co/VUGw1IStzt"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 11669,
+        "height": 720,
+        "media_key": "7_2045003293181747200",
+        "preview_image_url": "https://pbs.twimg.com/ext_tw_video_thumb/2045003293181747200/pu/img/SnMo6CTe_8v9sm8r.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/2045003293181747200/pu/vid/avc1/480x270/mKPDt4Wzd7zxuLCa.mp4?tag=12"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/2045003293181747200/pu/vid/avc1/640x360/jJKBv9GDsVDpFwaZ.mp4?tag=12"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/2045003293181747200/pu/vid/avc1/1280x720/dN4jSCZiyvdAPa27.mp4?tag=12"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/ext_tw_video/2045003293181747200/pu/pl/7eG8eK_I8XrVm6du.m3u8?tag=12"
+          }
+        ],
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "7_2045003293181747200"
+          ]
+        },
+        "author_id": "1723532985679704064",
+        "conversation_id": "2045003495015887233",
+        "created_at": "2026-04-17T04:56:42.000Z",
+        "edit_controls": {
+          "editable_until": "2026-04-17T05:56:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2045003495015887233"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/VUGw1IStzt",
+              "end": 30,
+              "expanded_url": "https://x.com/HFRin_CN/status/2045003495015887233/video/1",
+              "media_key": "7_2045003293181747200",
+              "start": 7,
+              "url": "https://t.co/VUGw1IStzt"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2045003495015887233",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "学姐可爱捏😋 https://t.co/VUGw1IStzt"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2023-11-12T02:47:55.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "BT",
+              "full_name": "Bhutan",
+              "geo": {
+                "coordinates": [
+                  90.5,
+                  27.5
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "2007.10/大一在读/165-46kg/已有对象/欢迎扩列",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "hfrin.com",
+                "end": 23,
+                "expanded_url": "https://www.hfrin.com/",
+                "start": 0,
+                "url": "https://t.co/N9WRdgdbbx"
+              }
+            ]
+          }
+        },
+        "id": "1723532985679704064",
+        "location": "不明",
+        "name": "HFRin🍼",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2033783669253672963/8BATKIJH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2551,
+          "following_count": 207,
+          "like_count": 2376,
+          "listed_count": 4,
+          "media_count": 430,
+          "tweet_count": 2676
+        },
+        "url": "https://t.co/N9WRdgdbbx",
+        "username": "HFRin_CN",
+        "verified": false
+      }
+    ]
+  }
+}

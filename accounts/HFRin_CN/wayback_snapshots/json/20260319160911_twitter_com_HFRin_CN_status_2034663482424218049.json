@@ -1,0 +1,236 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1723532985679704064",
+    "conversation_id": "2034431291320684578",
+    "created_at": "2026-03-19T16:09:11.000Z",
+    "edit_controls": {
+      "editable_until": "2026-03-19T17:09:11.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2034663482424218049"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1475658535753199617",
+          "start": 0,
+          "username": "kwiiii10"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2034663482424218049",
+    "in_reply_to_user_id": "1475658535753199617",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2034622703114830078",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@kwiiii10 有品味😋"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1723532985679704064",
+        "conversation_id": "2034431291320684578",
+        "created_at": "2026-03-19T16:09:11.000Z",
+        "edit_controls": {
+          "editable_until": "2026-03-19T17:09:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2034663482424218049"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1475658535753199617",
+              "start": 0,
+              "username": "kwiiii10"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2034663482424218049",
+        "in_reply_to_user_id": "1475658535753199617",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2034622703114830078",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@kwiiii10 有品味😋"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1475658535753199617",
+        "conversation_id": "2034431291320684578",
+        "created_at": "2026-03-19T13:27:08.000Z",
+        "edit_controls": {
+          "editable_until": "2026-03-19T14:27:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2034622703114830078"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1723532985679704064",
+              "start": 0,
+              "username": "HFRin_CN"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2034622703114830078",
+        "in_reply_to_user_id": "1723532985679704064",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 6,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2034431291320684578",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@HFRin_CN 我的天好漂亮 我特别喜欢这种身上有颜色但是下巴肚子和爪爪是白色的小猫咪"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2023-11-12T02:47:55.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "BT",
+              "full_name": "Bhutan",
+              "geo": {
+                "coordinates": [
+                  90.5,
+                  27.5
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "2007.10/大一在读/165-46kg/已有对象/欢迎扩列",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "hfrin.com",
+                "end": 23,
+                "expanded_url": "https://www.hfrin.com/",
+                "start": 0,
+                "url": "https://t.co/N9WRdgdbbx"
+              }
+            ]
+          }
+        },
+        "id": "1723532985679704064",
+        "location": "不明",
+        "name": "HFRin🍼",
+        "pinned_tweet_id": "2033792619210514680",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2033783669253672963/8BATKIJH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2628,
+          "following_count": 206,
+          "like_count": 2219,
+          "listed_count": 4,
+          "media_count": 388,
+          "tweet_count": 2561
+        },
+        "url": "https://t.co/N9WRdgdbbx",
+        "username": "HFRin_CN",
+        "verified": false
+      },
+      {
+        "created_at": "2021-12-28T02:43:13.000Z",
+        "description": "喜欢胸肌练得比我奶大的肌肉男",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/kiwi77059",
+                "end": 23,
+                "expanded_url": "https://ngl.link/kiwi77059",
+                "start": 0,
+                "url": "https://t.co/aXO4gDe17q"
+              }
+            ]
+          }
+        },
+        "id": "1475658535753199617",
+        "name": "kiwi",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2033226076676296704/HdF7SJyS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10,
+          "following_count": 45,
+          "like_count": 4951,
+          "listed_count": 0,
+          "media_count": 3,
+          "tweet_count": 169
+        },
+        "url": "https://t.co/aXO4gDe17q",
+        "username": "kwiiii10",
+        "verified": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,239 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1723532985679704064",
+    "conversation_id": "2034446876544798881",
+    "created_at": "2026-03-19T05:48:22.000Z",
+    "edit_controls": {
+      "editable_until": "2026-03-19T06:48:22.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2034507249025184189"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2030131697212346370",
+          "start": 0,
+          "username": "nekostar114"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2034507249025184189",
+    "in_reply_to_user_id": "2030131697212346370",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2034505291195424882",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@nekostar114 还好吧，村里人都能看懂"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1723532985679704064",
+        "conversation_id": "2034446876544798881",
+        "created_at": "2026-03-19T05:48:22.000Z",
+        "edit_controls": {
+          "editable_until": "2026-03-19T06:48:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2034507249025184189"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2030131697212346370",
+              "start": 0,
+              "username": "nekostar114"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2034507249025184189",
+        "in_reply_to_user_id": "2030131697212346370",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2034505291195424882",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@nekostar114 还好吧，村里人都能看懂"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2030131697212346370",
+        "conversation_id": "2034446876544798881",
+        "created_at": "2026-03-19T05:40:35.000Z",
+        "edit_controls": {
+          "editable_until": "2026-03-19T06:40:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2034505291195424882"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1723532985679704064",
+              "start": 0,
+              "username": "HFRin_CN"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2034505291195424882",
+        "in_reply_to_user_id": "1723532985679704064",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 3,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2034446876544798881",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@HFRin_CN 好抽象"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2023-11-12T02:47:55.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "BT",
+              "full_name": "Bhutan",
+              "geo": {
+                "coordinates": [
+                  90.5,
+                  27.5
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "2007.10/大一在读/165-46kg/已有对象/欢迎扩列",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "hfrin.com",
+                "end": 23,
+                "expanded_url": "https://www.hfrin.com/",
+                "start": 0,
+                "url": "https://t.co/N9WRdgdbbx"
+              }
+            ]
+          }
+        },
+        "id": "1723532985679704064",
+        "location": "不明",
+        "name": "HFRin🍼",
+        "pinned_tweet_id": "2033792619210514680",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2033783669253672963/8BATKIJH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2628,
+          "following_count": 206,
+          "like_count": 2201,
+          "listed_count": 4,
+          "media_count": 388,
+          "tweet_count": 2549
+        },
+        "url": "https://t.co/N9WRdgdbbx",
+        "username": "HFRin_CN",
+        "verified": false
+      },
+      {
+        "created_at": "2026-03-07T04:01:39.000Z",
+        "description": "男娘/已成年/🚪52/喜欢玩galgame/坐标福建/可以线下哦/母后@NakaharaBulbel/国王@REYORIu",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 35,
+                "username": "NakaharaBulbel"
+              },
+              {
+                "end": 61,
+                "start": 53,
+                "username": "REYORIu"
+              }
+            ]
+          }
+        },
+        "id": "2030131697212346370",
+        "name": "nekostar（求转贴咪",
+        "pinned_tweet_id": "2032371294147424731",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2030131798064386051/LzhzxGAn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 114,
+          "following_count": 112,
+          "like_count": 1276,
+          "listed_count": 0,
+          "media_count": 27,
+          "tweet_count": 299
+        },
+        "username": "nekostar114",
+        "verified": true
+      }
+    ]
+  }
+}

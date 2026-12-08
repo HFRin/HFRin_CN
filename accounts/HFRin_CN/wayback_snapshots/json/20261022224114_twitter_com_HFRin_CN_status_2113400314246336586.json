@@ -1,0 +1,321 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1723532985679704064",
+    "conversation_id": "2111500577620611451",
+    "created_at": "2026-10-22T22:41:14.000Z",
+    "display_text_range": [
+      24,
+      39
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-22T23:41:14.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113400314246336586"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2019787701432532992",
+          "start": 0,
+          "username": "cx330_xyn2"
+        },
+        {
+          "end": 23,
+          "id": "2034604809354137600",
+          "start": 12,
+          "username": "EmoVoooooo"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113400314246336586",
+    "in_reply_to_user_id": "2019787701432532992",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111500577620611451",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@cx330_xyn2 @EmoVoooooo 你应该支付我看到这个图片的费用"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4080,
+        "media_key": "3_2111500562525282304",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU2OkwxbYAAPDqr.jpg",
+        "width": 3072
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1723532985679704064",
+        "conversation_id": "2111500577620611451",
+        "created_at": "2026-10-22T22:41:14.000Z",
+        "display_text_range": [
+          24,
+          39
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T23:41:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113400314246336586"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2019787701432532992",
+              "start": 0,
+              "username": "cx330_xyn2"
+            },
+            {
+              "end": 23,
+              "id": "2034604809354137600",
+              "start": 12,
+              "username": "EmoVoooooo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113400314246336586",
+        "in_reply_to_user_id": "2019787701432532992",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111500577620611451",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@cx330_xyn2 @EmoVoooooo 你应该支付我看到这个图片的费用"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111500562525282304"
+          ]
+        },
+        "author_id": "2019787701432532992",
+        "conversation_id": "2111500577620611451",
+        "created_at": "2026-10-17T16:52:22.000Z",
+        "display_text_range": [
+          0,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T17:52:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111500577620611451"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2034604809354137600",
+              "start": 0,
+              "username": "EmoVoooooo"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/iEfZr236Hx",
+              "end": 45,
+              "expanded_url": "https://x.com/cx330_xyn2/status/2111500577620611451/photo/1",
+              "media_key": "3_2111500562525282304",
+              "start": 22,
+              "url": "https://t.co/iEfZr236Hx"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111500577620611451",
+        "in_reply_to_user_id": "2034604809354137600",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2111500562525282304"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1442,
+          "like_count": 12,
+          "quote_count": 0,
+          "reply_count": 6,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "@EmoVoooooo 他妈的肠液流了一床 https://t.co/iEfZr236Hx"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-12T02:47:55.000Z",
+        "description": "2007.10/准大二休学中/165-46kg/已有对象/欢迎扩列",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "hfrin.com",
+                "end": 23,
+                "expanded_url": "https://www.hfrin.com/",
+                "start": 0,
+                "url": "https://t.co/N9WRdgdbbx"
+              }
+            ]
+          }
+        },
+        "id": "1723532985679704064",
+        "is_identity_verified": false,
+        "location": "不明",
+        "most_recent_tweet_id": "2113400314246336586",
+        "name": "HFRin🍼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1723532985679704064/1773728873",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2052322043283259392/ncPV9icw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2597,
+          "following_count": 210,
+          "like_count": 2464,
+          "listed_count": 4,
+          "media_count": 487,
+          "tweet_count": 2860
+        },
+        "url": "https://t.co/N9WRdgdbbx",
+        "username": "HFRin_CN",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-02-06T14:58:22.000Z",
+        "description": "mtf | 跨性别女同 | 闲聊推 | 生产日期2012.8.10 | 168cm70kg东北小药娘 | 现居北京 | 重度抑郁 | 无证含糖 | hrt开始时间2025.6.25 | 炸柜转家长党 | kiger | 同类互fo | 最爱的宝宝@Storine_V | 最喜欢的妈妈@EmoVooooo9178",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 133,
+                "start": 123,
+                "username": "Storine_V"
+              },
+              {
+                "end": 156,
+                "start": 142,
+                "username": "EmoVooooo9178"
+              }
+            ]
+          }
+        },
+        "id": "2019787701432532992",
+        "is_identity_verified": false,
+        "location": "北京",
+        "most_recent_tweet_id": "2113372904247476251",
+        "name": "cx330🍥🏳️‍⚧️",
+        "pinned_tweet_id": "2038348080182186181",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2019787701432532992/1773308331",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2032028385405530113/r9jQ0gP5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 856,
+          "following_count": 379,
+          "like_count": 238,
+          "listed_count": 0,
+          "media_count": 70,
+          "tweet_count": 257
+        },
+        "url": "",
+        "username": "cx330_xyn2",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-19T12:16:33.000Z",
+        "description": "跨圈新晋神/出厂日期8.29.2011/hrt9.3.2022/自杀干预者/可以回fo私信就行/友亚文化/友lgbt/反神人/药物请转接@Noverdose_DBD",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 82,
+                "start": 68,
+                "username": "Noverdose_DBD"
+              }
+            ]
+          }
+        },
+        "id": "2034604809354137600",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2038227832766402692",
+        "name": "Emo🏳️‍⚧️（二代目（黄推版",
+        "pinned_tweet_id": "2034606923224609012",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2034604809354137600/1773922709",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2034605077659602944/cbFqxSrQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 184,
+          "following_count": 17,
+          "like_count": 11,
+          "listed_count": 0,
+          "media_count": 10,
+          "tweet_count": 56
+        },
+        "url": "",
+        "username": "EmoVoooooo",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

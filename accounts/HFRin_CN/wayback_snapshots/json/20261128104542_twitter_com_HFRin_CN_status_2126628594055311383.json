@@ -1,0 +1,369 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1723532985679704064",
+    "conversation_id": "2126620364830900575",
+    "created_at": "2026-11-28T10:45:42.000Z",
+    "display_text_range": [
+      43,
+      58
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-28T11:45:42.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126628594055311383"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1692168065650462720",
+          "start": 0,
+          "username": "EveningCity"
+        },
+        {
+          "end": 27,
+          "id": "1694835877418258435",
+          "start": 13,
+          "username": "Paranoia23334"
+        },
+        {
+          "end": 42,
+          "id": "1756227963870474240",
+          "start": 28,
+          "username": "ShengRen54867"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126628594055311383",
+    "in_reply_to_user_id": "1692168065650462720",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126624689284120657",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@EveningCity @Paranoia23334 @ShengRen54867 其实高中束缚感更强🤓好好享受吧"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1723532985679704064",
+        "conversation_id": "2126620364830900575",
+        "created_at": "2026-11-28T10:45:42.000Z",
+        "display_text_range": [
+          43,
+          58
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T11:45:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126628594055311383"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1692168065650462720",
+              "start": 0,
+              "username": "EveningCity"
+            },
+            {
+              "end": 27,
+              "id": "1694835877418258435",
+              "start": 13,
+              "username": "Paranoia23334"
+            },
+            {
+              "end": 42,
+              "id": "1756227963870474240",
+              "start": 28,
+              "username": "ShengRen54867"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126628594055311383",
+        "in_reply_to_user_id": "1692168065650462720",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126624689284120657",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@EveningCity @Paranoia23334 @ShengRen54867 其实高中束缚感更强🤓好好享受吧"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1692168065650462720",
+        "conversation_id": "2126620364830900575",
+        "created_at": "2026-11-28T10:30:11.000Z",
+        "display_text_range": [
+          30,
+          47
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T11:30:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126624689284120657"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1694835877418258435",
+              "start": 0,
+              "username": "Paranoia23334"
+            },
+            {
+              "end": 29,
+              "id": "1756227963870474240",
+              "start": 15,
+              "username": "ShengRen54867"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126624689284120657",
+        "in_reply_to_user_id": "1694835877418258435",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 11,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126620364830900575",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Paranoia23334 @ShengRen54867 我也想被关笼子，而不是高中的笼子🥺"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-12T02:47:55.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "BT",
+              "full_name": "Bhutan",
+              "geo": {
+                "coordinates": [
+                  90.5,
+                  27.5
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "Oct 2007 | SCU | Computer Network major | 165cm/46kg | Network Operations | Huawei HCIE-Datacom | CISP certified (CNITSEC) \nHRT since 24.03.19✨\nOpen to friends",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "hfrin.com",
+                "end": 23,
+                "expanded_url": "https://www.hfrin.com/",
+                "start": 0,
+                "url": "https://t.co/N9WRdgcDlZ"
+              }
+            ]
+          }
+        },
+        "id": "1723532985679704064",
+        "is_identity_verified": false,
+        "location": "不明",
+        "most_recent_tweet_id": "2126628594055311383",
+        "name": "HFRin🍼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1723532985679704064/1795720558",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114715648920371200/m9lZGIvV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2583,
+          "following_count": 219,
+          "like_count": 2543,
+          "listed_count": 4,
+          "media_count": 509,
+          "tweet_count": 2968
+        },
+        "url": "https://t.co/N9WRdgcDlZ",
+        "username": "HFRin_CN",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-08-17T13:34:52.000Z",
+        "description": "07年 高三在读📖丨坐标成都 欢迎贴贴🐱丨HRT 2024.3.7🌸丨永远怀念 @eve_city 😭丨 喜欢音游和轨交🚇丨一直爱 @Dymoons_tis🥰",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 49,
+                "start": 40,
+                "username": "eve_city"
+              },
+              {
+                "end": 78,
+                "start": 66,
+                "username": "Dymoons_tis"
+              }
+            ]
+          }
+        },
+        "id": "1692168065650462720",
+        "is_identity_verified": false,
+        "location": "Estradiol Planet",
+        "most_recent_tweet_id": "2126624887297249718",
+        "name": "雨城EveCity🍥",
+        "pinned_tweet_id": "2037492746257322133",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1692168065650462720/1781796232",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2126188363619422208/0E7pv88f_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 367,
+          "following_count": 292,
+          "like_count": 3872,
+          "listed_count": 1,
+          "media_count": 114,
+          "tweet_count": 864
+        },
+        "url": "",
+        "username": "EveningCity",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-08-24T22:15:44.000Z",
+        "description": "03/车万/FPS疯狂整活人/弱智绕道别找骂谢谢/见习绳师/坐标0871/随时自爆(?)/随时欢迎找咱来扩列/直通车：傻逼牢洛-@chishengyu628",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 78,
+                "start": 64,
+                "username": "chishengyu628"
+              }
+            ]
+          }
+        },
+        "id": "1694835877418258435",
+        "is_identity_verified": false,
+        "location": "喵喵小镇",
+        "most_recent_tweet_id": "2126624880305311956",
+        "name": "黑猫哒哒哒",
+        "pinned_tweet_id": "1837245940488622180",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1694835877418258435/1792334227",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111828927861952512/hBS2lu8z_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5498,
+          "following_count": 2465,
+          "like_count": 529,
+          "listed_count": 15,
+          "media_count": 289,
+          "tweet_count": 2239
+        },
+        "url": "",
+        "username": "Paranoia23334",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-02-10T08:06:11.000Z",
+        "description": "萌新 思考中 \n小猪：@Zhuangsisi",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 22,
+                "start": 11,
+                "username": "Zhuangsisi"
+              }
+            ]
+          }
+        },
+        "id": "1756227963870474240",
+        "is_identity_verified": false,
+        "location": "长安",
+        "most_recent_tweet_id": "2126624736205816033",
+        "name": "Anzu",
+        "pinned_tweet_id": "2104959484645023873",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1756227963870474240/1790517517",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104210256280866816/JZNWo87S_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 982,
+          "following_count": 486,
+          "like_count": 964,
+          "listed_count": 1,
+          "media_count": 25,
+          "tweet_count": 69
+        },
+        "url": "",
+        "username": "ShengRen54867",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

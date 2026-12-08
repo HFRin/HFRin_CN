@@ -1,0 +1,278 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2069349077800910848"
+      ]
+    },
+    "author_id": "1723532985679704064",
+    "conversation_id": "2069349080967549193",
+    "created_at": "2026-06-23T09:17:22.000Z",
+    "edit_controls": {
+      "editable_until": "2026-06-23T10:17:22.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2069349080967549193"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/dp7Xg2JSJh",
+          "end": 29,
+          "expanded_url": "https://x.com/HFRin_CN/status/2069349080967549193/photo/1",
+          "media_key": "3_2069349077800910848",
+          "start": 6,
+          "url": "https://t.co/dp7Xg2JSJh"
+        },
+        {
+          "display_url": "x.com/satireorcry1/s…",
+          "end": 53,
+          "expanded_url": "https://twitter.com/satireorcry1/status/2069223920042139722",
+          "start": 30,
+          "url": "https://t.co/uhf1LUoNQG"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2069349080967549193",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2069223920042139722",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "原图是这个 https://t.co/dp7Xg2JSJh https://t.co/uhf1LUoNQG"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1937,
+        "media_key": "3_2069349077800910848",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HLfOBbqbAAAUWTb.jpg",
+        "width": 1280
+      },
+      {
+        "height": 628,
+        "media_key": "3_2069166428255571968",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HLcn51FWUAAqgQ8.png",
+        "width": 421
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2069349077800910848"
+          ]
+        },
+        "author_id": "1723532985679704064",
+        "conversation_id": "2069349080967549193",
+        "created_at": "2026-06-23T09:17:22.000Z",
+        "edit_controls": {
+          "editable_until": "2026-06-23T10:17:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2069349080967549193"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/dp7Xg2JSJh",
+              "end": 29,
+              "expanded_url": "https://x.com/HFRin_CN/status/2069349080967549193/photo/1",
+              "media_key": "3_2069349077800910848",
+              "start": 6,
+              "url": "https://t.co/dp7Xg2JSJh"
+            },
+            {
+              "display_url": "x.com/satireorcry1/s…",
+              "end": 53,
+              "expanded_url": "https://twitter.com/satireorcry1/status/2069223920042139722",
+              "start": 30,
+              "url": "https://t.co/uhf1LUoNQG"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2069349080967549193",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2069223920042139722",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "原图是这个 https://t.co/dp7Xg2JSJh https://t.co/uhf1LUoNQG"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2069166428255571968"
+          ]
+        },
+        "author_id": "1993455710274043905",
+        "conversation_id": "2069223920042139722",
+        "created_at": "2026-06-23T01:00:01.000Z",
+        "edit_controls": {
+          "editable_until": "2026-06-23T02:00:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2069223920042139722"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/ryLnDUwqvx",
+              "end": 33,
+              "expanded_url": "https://x.com/satireorcry1/status/2069223920042139722/photo/1",
+              "media_key": "3_2069166428255571968",
+              "start": 10,
+              "url": "https://t.co/ryLnDUwqvx"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2069223920042139722",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 35,
+          "impression_count": 83883,
+          "like_count": 348,
+          "quote_count": 1,
+          "reply_count": 35,
+          "retweet_count": 6
+        },
+        "reply_settings": "everyone",
+        "text": "完了，皇上生气了！ https://t.co/ryLnDUwqvx"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2023-11-12T02:47:55.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "BT",
+              "full_name": "Bhutan",
+              "geo": {
+                "coordinates": [
+                  90.5,
+                  27.5
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "2007.10/大一在读/165-46kg/已有对象/欢迎扩列",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "hfrin.com",
+                "end": 23,
+                "expanded_url": "https://www.hfrin.com/",
+                "start": 0,
+                "url": "https://t.co/N9WRdgdbbx"
+              }
+            ]
+          }
+        },
+        "id": "1723532985679704064",
+        "location": "不明",
+        "name": "HFRin🍼",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2052322043283259392/ncPV9icw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2593,
+          "following_count": 209,
+          "like_count": 2448,
+          "listed_count": 3,
+          "media_count": 465,
+          "tweet_count": 2779
+        },
+        "url": "https://t.co/N9WRdgdbbx",
+        "username": "HFRin_CN",
+        "verified": false
+      },
+      {
+        "created_at": "2025-11-25T23:04:21.000Z",
+        "description": "专注梗图制作20年。 Professional meme maker for 20 years.\n\n欢迎商业洽谈，请用邮箱联系：furinana.x.com@gmail.com",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/furinanaX",
+                "end": 23,
+                "expanded_url": "https://t.me/furinanaX",
+                "start": 0,
+                "url": "https://t.co/EYxWvog37z"
+              }
+            ]
+          }
+        },
+        "id": "1993455710274043905",
+        "location": "12 Millbank, London, SW1P 4QE",
+        "name": "芙宁娜娜💙Furinana (王者归来版）",
+        "pinned_tweet_id": "2038163914714660961",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2005923449881972736/kaKnegOz_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 37767,
+          "following_count": 1721,
+          "like_count": 23186,
+          "listed_count": 98,
+          "media_count": 5580,
+          "tweet_count": 7503
+        },
+        "url": "https://t.co/EYxWvog37z",
+        "username": "satireorcry1",
+        "verified": true
+      }
+    ]
+  }
+}

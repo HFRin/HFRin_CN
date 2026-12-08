@@ -1,0 +1,305 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2123413960145915905"
+      ]
+    },
+    "author_id": "1723532985679704064",
+    "conversation_id": "2123413968689709349",
+    "created_at": "2026-11-19T13:51:55.000Z",
+    "display_text_range": [
+      0,
+      2
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-19T14:51:55.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2123413968689709349"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/X9Co3Ud7ts",
+          "end": 26,
+          "expanded_url": "https://x.com/HFRin_CN/status/2123413968689709349/photo/1",
+          "media_key": "3_2123413960145915905",
+          "start": 3,
+          "url": "https://t.co/X9Co3Ud7ts"
+        },
+        {
+          "display_url": "x.com/puddings00/sta…",
+          "end": 50,
+          "expanded_url": "https://twitter.com/puddings00/status/2123046848986587337",
+          "start": 27,
+          "url": "https://t.co/4batsvzROI"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123413968689709349",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2123413960145915905"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123046848986587337",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我↓ https://t.co/X9Co3Ud7ts https://t.co/4batsvzROI"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1271,
+        "media_key": "3_2123413960145915905",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXfhvxWaUAELsUj.jpg",
+        "width": 1260
+      },
+      {
+        "height": 1078,
+        "media_key": "3_2123046838265958401",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXaT2dxb0AEwZ2F.jpg",
+        "width": 1320
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123413960145915905"
+          ]
+        },
+        "author_id": "1723532985679704064",
+        "conversation_id": "2123413968689709349",
+        "created_at": "2026-11-19T13:51:55.000Z",
+        "display_text_range": [
+          0,
+          2
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T14:51:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123413968689709349"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/X9Co3Ud7ts",
+              "end": 26,
+              "expanded_url": "https://x.com/HFRin_CN/status/2123413968689709349/photo/1",
+              "media_key": "3_2123413960145915905",
+              "start": 3,
+              "url": "https://t.co/X9Co3Ud7ts"
+            },
+            {
+              "display_url": "x.com/puddings00/sta…",
+              "end": 50,
+              "expanded_url": "https://twitter.com/puddings00/status/2123046848986587337",
+              "start": 27,
+              "url": "https://t.co/4batsvzROI"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123413968689709349",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2123413960145915905"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123046848986587337",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我↓ https://t.co/X9Co3Ud7ts https://t.co/4batsvzROI"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123046838265958401"
+          ]
+        },
+        "author_id": "1760890372585037824",
+        "conversation_id": "2123046848986587337",
+        "created_at": "2026-11-18T13:33:07.000Z",
+        "display_text_range": [
+          0,
+          2
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T14:33:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123046848986587337"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/3VmHMaXc2S",
+              "end": 26,
+              "expanded_url": "https://x.com/puddings00/status/2123046848986587337/photo/1",
+              "media_key": "3_2123046838265958401",
+              "start": 3,
+              "url": "https://t.co/3VmHMaXc2S"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123046848986587337",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2123046838265958401"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 877,
+          "like_count": 15,
+          "quote_count": 2,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我↓ https://t.co/3VmHMaXc2S"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-12T02:47:55.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "BT",
+              "full_name": "Bhutan",
+              "geo": {
+                "coordinates": [
+                  90.5,
+                  27.5
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "2007.10/准大二休学中/165-46kg/已有对象/欢迎扩列",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "hfrin.com",
+                "end": 23,
+                "expanded_url": "https://www.hfrin.com/",
+                "start": 0,
+                "url": "https://t.co/N9WRdgdbbx"
+              }
+            ]
+          }
+        },
+        "id": "1723532985679704064",
+        "is_identity_verified": false,
+        "location": "不明",
+        "most_recent_tweet_id": "2123413968689709349",
+        "name": "HFRin🍼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1723532985679704064/1773728873",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114715648920371200/m9lZGIvV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2566,
+          "following_count": 212,
+          "like_count": 2500,
+          "listed_count": 4,
+          "media_count": 500,
+          "tweet_count": 2907
+        },
+        "url": "https://t.co/N9WRdgdbbx",
+        "username": "HFRin_CN",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-02-23T04:52:48.000Z",
+        "description": "｜希望你可以喜欢我哦🍬｜永远18(⁠≧⁠▽⁠≦)｜infp-t｜\n｜好友位🚪88/198/256/512/1024 可线下详见置顶｜",
+        "id": "1760890372585037824",
+        "is_identity_verified": false,
+        "location": "In your heart♥️",
+        "most_recent_tweet_id": "2123314843092725808",
+        "name": "†布丁喵呜🍮†",
+        "pinned_tweet_id": "2115091419979522272",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1760890372585037824/1794150755",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2122481837037719553/rr0YKJp3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5370,
+          "following_count": 500,
+          "like_count": 9605,
+          "listed_count": 13,
+          "media_count": 886,
+          "tweet_count": 6601
+        },
+        "url": "",
+        "username": "puddings00",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

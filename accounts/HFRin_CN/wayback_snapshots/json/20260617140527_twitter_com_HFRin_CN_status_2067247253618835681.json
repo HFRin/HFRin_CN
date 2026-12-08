@@ -1,0 +1,208 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1723532985679704064",
+    "conversation_id": "2067073282558611780",
+    "created_at": "2026-06-17T14:05:27.000Z",
+    "edit_controls": {
+      "editable_until": "2026-06-17T15:05:27.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2067247253618835681"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1936726337575923712",
+          "start": 0,
+          "username": "Raining_die"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2067247253618835681",
+    "in_reply_to_user_id": "1936726337575923712",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2067212622211211447",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Raining_die 参考上一条帖子，就是有点迷茫了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1723532985679704064",
+        "conversation_id": "2067073282558611780",
+        "created_at": "2026-06-17T14:05:27.000Z",
+        "edit_controls": {
+          "editable_until": "2026-06-17T15:05:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2067247253618835681"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1936726337575923712",
+              "start": 0,
+              "username": "Raining_die"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2067247253618835681",
+        "in_reply_to_user_id": "1936726337575923712",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2067212622211211447",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Raining_die 参考上一条帖子，就是有点迷茫了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1936726337575923712",
+        "conversation_id": "2067073282558611780",
+        "created_at": "2026-06-17T11:47:50.000Z",
+        "edit_controls": {
+          "editable_until": "2026-06-17T12:47:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2067212622211211447"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1723532985679704064",
+              "start": 0,
+              "username": "HFRin_CN"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2067212622211211447",
+        "in_reply_to_user_id": "1723532985679704064",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2067073282558611780",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@HFRin_CN 抱抱🥺怎么了嘛"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2023-11-12T02:47:55.000Z",
+        "description": "2007.10/大一在读/165-46kg/已有对象/欢迎扩列",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "hfrin.com",
+                "end": 23,
+                "expanded_url": "https://www.hfrin.com/",
+                "start": 0,
+                "url": "https://t.co/N9WRdgdbbx"
+              }
+            ]
+          }
+        },
+        "id": "1723532985679704064",
+        "location": "不明",
+        "name": "HFRin🍼",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2052322043283259392/ncPV9icw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2595,
+          "following_count": 210,
+          "like_count": 2444,
+          "listed_count": 3,
+          "media_count": 462,
+          "tweet_count": 2767
+        },
+        "url": "https://t.co/N9WRdgdbbx",
+        "username": "HFRin_CN",
+        "verified": false
+      },
+      {
+        "created_at": "2025-06-22T10:02:05.000Z",
+        "description": "谁的附庸",
+        "id": "1936726337575923712",
+        "location": "墓地",
+        "name": "雫",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2029909171156750336/4sp5vs1V_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 54,
+          "following_count": 60,
+          "like_count": 23,
+          "listed_count": 0,
+          "media_count": 10,
+          "tweet_count": 1107
+        },
+        "url": "",
+        "username": "Raining_die",
+        "verified": false
+      }
+    ]
+  }
+}

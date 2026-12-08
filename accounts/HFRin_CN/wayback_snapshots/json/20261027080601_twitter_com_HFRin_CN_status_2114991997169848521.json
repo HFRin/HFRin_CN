@@ -1,0 +1,302 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1723532985679704064",
+    "conversation_id": "2096103646039626105",
+    "created_at": "2026-10-27T08:06:01.000Z",
+    "display_text_range": [
+      15,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-27T09:06:01.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114991997169848521"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "943439286287851520",
+          "start": 0,
+          "username": "SaigyoujiHane"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114991997169848521",
+    "in_reply_to_user_id": "943439286287851520",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2096521876894056659",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@SaigyoujiHane 破崩了"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2096521874486505474",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HRhXiXiasAIm_82.jpg",
+        "width": 946
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1723532985679704064",
+        "conversation_id": "2096103646039626105",
+        "created_at": "2026-10-27T08:06:01.000Z",
+        "display_text_range": [
+          15,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T09:06:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114991997169848521"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "943439286287851520",
+              "start": 0,
+              "username": "SaigyoujiHane"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114991997169848521",
+        "in_reply_to_user_id": "943439286287851520",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2096521876894056659",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@SaigyoujiHane 破崩了"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2096521874486505474"
+          ]
+        },
+        "author_id": "943439286287851520",
+        "conversation_id": "2096103646039626105",
+        "created_at": "2026-09-06T08:52:21.000Z",
+        "display_text_range": [
+          9,
+          9
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-06T09:52:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2096521876894056659"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1723532985679704064",
+              "start": 0,
+              "username": "HFRin_CN"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/3gczcnSlEd",
+              "end": 33,
+              "expanded_url": "https://x.com/SaigyoujiHane/status/2096521876894056659/photo/1",
+              "media_key": "3_2096521874486505474",
+              "start": 10,
+              "url": "https://t.co/3gczcnSlEd"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2096521876894056659",
+        "in_reply_to_user_id": "1723532985679704064",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2096521874486505474"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 137,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2096103646039626105",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@HFRin_CN https://t.co/3gczcnSlEd"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-12T02:47:55.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "BT",
+              "full_name": "Bhutan",
+              "geo": {
+                "coordinates": [
+                  90.5,
+                  27.5
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "2007.10/准大二休学中/165-46kg/已有对象/欢迎扩列",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "hfrin.com",
+                "end": 23,
+                "expanded_url": "https://www.hfrin.com/",
+                "start": 0,
+                "url": "https://t.co/N9WRdgdbbx"
+              }
+            ]
+          }
+        },
+        "id": "1723532985679704064",
+        "is_identity_verified": false,
+        "location": "不明",
+        "most_recent_tweet_id": "2114991997169848521",
+        "name": "HFRin🍼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1723532985679704064/1773728873",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114715648920371200/m9lZGIvV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2597,
+          "following_count": 211,
+          "like_count": 2473,
+          "listed_count": 4,
+          "media_count": 488,
+          "tweet_count": 2872
+        },
+        "url": "https://t.co/N9WRdgdbbx",
+        "username": "HFRin_CN",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2017-12-20T11:13:48.000Z",
+        "description": "大四停学 • 国家认证职业网络工程师 • Debian • OpenWrt开发定制与移植 • 企业网络规划设计 • 华为华三锐捷企业级设备配置与应用 • 欢迎来到 https://t.co/1V6Dtsfzli",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "blog.kagurazakasenba.com",
+                "end": 105,
+                "expanded_url": "https://blog.kagurazakasenba.com",
+                "start": 82,
+                "url": "https://t.co/1V6Dtsfzli"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "blog.kagurazakasenba.com",
+                "end": 23,
+                "expanded_url": "https://blog.kagurazakasenba.com",
+                "start": 0,
+                "url": "https://t.co/1V6Dtsg7aQ"
+              }
+            ]
+          }
+        },
+        "id": "943439286287851520",
+        "is_identity_verified": false,
+        "location": "Citadel, Insomnia",
+        "most_recent_tweet_id": "2114979478921531495",
+        "name": "🌸❀神楽坂　千羽✿💮",
+        "pinned_tweet_id": "2113583917777535369",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/943439286287851520/1781669075",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109956355042013184/ioiJ1jSp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3810,
+          "following_count": 6553,
+          "like_count": 127533,
+          "listed_count": 8,
+          "media_count": 2568,
+          "tweet_count": 39364
+        },
+        "url": "https://t.co/1V6Dtsg7aQ",
+        "username": "SaigyoujiHane",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

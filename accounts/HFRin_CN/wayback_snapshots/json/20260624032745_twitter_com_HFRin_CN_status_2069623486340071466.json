@@ -1,0 +1,306 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2069623483810902017"
+      ]
+    },
+    "author_id": "1723532985679704064",
+    "conversation_id": "2069623486340071466",
+    "created_at": "2026-06-24T03:27:45.000Z",
+    "edit_controls": {
+      "editable_until": "2026-06-24T04:27:45.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2069623486340071466"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/5PiFXs4tJM",
+          "end": 61,
+          "expanded_url": "https://x.com/HFRin_CN/status/2069623486340071466/photo/1",
+          "media_key": "3_2069623483810902017",
+          "start": 38,
+          "url": "https://t.co/5PiFXs4tJM"
+        },
+        {
+          "display_url": "x.com/elonmusk/statu…",
+          "end": 85,
+          "expanded_url": "https://twitter.com/elonmusk/status/1055653541317042177",
+          "start": 62,
+          "url": "https://t.co/bWROKRIHpC"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2069623486340071466",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "1055653541317042177",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "im actually cat girl here’s selfie rn https://t.co/5PiFXs4tJM https://t.co/bWROKRIHpC"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1728,
+        "media_key": "3_2069623483810902017",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HLjHl9ta8AEklt2.jpg",
+        "width": 1080
+      },
+      {
+        "height": 1300,
+        "media_key": "3_1055653537567232001",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/DqZvTKCUUAEKNMA.jpg",
+        "width": 1000
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2069623483810902017"
+          ]
+        },
+        "author_id": "1723532985679704064",
+        "conversation_id": "2069623486340071466",
+        "created_at": "2026-06-24T03:27:45.000Z",
+        "edit_controls": {
+          "editable_until": "2026-06-24T04:27:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2069623486340071466"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/5PiFXs4tJM",
+              "end": 61,
+              "expanded_url": "https://x.com/HFRin_CN/status/2069623486340071466/photo/1",
+              "media_key": "3_2069623483810902017",
+              "start": 38,
+              "url": "https://t.co/5PiFXs4tJM"
+            },
+            {
+              "display_url": "x.com/elonmusk/statu…",
+              "end": 85,
+              "expanded_url": "https://twitter.com/elonmusk/status/1055653541317042177",
+              "start": 62,
+              "url": "https://t.co/bWROKRIHpC"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2069623486340071466",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "1055653541317042177",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "im actually cat girl here’s selfie rn https://t.co/5PiFXs4tJM https://t.co/bWROKRIHpC"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_1055653537567232001"
+          ]
+        },
+        "author_id": "44196397",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "description": "Elon Musk",
+              "id": "808713037230157824",
+              "name": "Elon Musk"
+            }
+          }
+        ],
+        "conversation_id": "1055633894739857414",
+        "created_at": "2018-10-26T02:53:12.000Z",
+        "edit_controls": {
+          "editable_until": "2018-10-26T03:23:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "1055653541317042177"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1292056170",
+              "start": 0,
+              "username": "JamesLandino"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/2h4WeuwepE",
+              "end": 75,
+              "expanded_url": "https://x.com/elonmusk/status/1055653541317042177/photo/1",
+              "media_key": "3_1055653537567232001",
+              "start": 52,
+              "url": "https://t.co/2h4WeuwepE"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1055653541317042177",
+        "in_reply_to_user_id": "1292056170",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1959,
+          "impression_count": 0,
+          "like_count": 64676,
+          "quote_count": 5984,
+          "reply_count": 3336,
+          "retweet_count": 18708
+        },
+        "referenced_tweets": [
+          {
+            "id": "1055633894739857414",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@JamesLandino im actually cat girl here’s selfie rn https://t.co/2h4WeuwepE"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2023-11-12T02:47:55.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "BT",
+              "full_name": "Bhutan",
+              "geo": {
+                "coordinates": [
+                  90.5,
+                  27.5
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "2007.10/大一在读/165-46kg/已有对象/欢迎扩列",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "hfrin.com",
+                "end": 23,
+                "expanded_url": "https://www.hfrin.com/",
+                "start": 0,
+                "url": "https://t.co/N9WRdgdbbx"
+              }
+            ]
+          }
+        },
+        "id": "1723532985679704064",
+        "location": "不明",
+        "name": "HFRin🍼",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2052322043283259392/ncPV9icw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2593,
+          "following_count": 210,
+          "like_count": 2449,
+          "listed_count": 3,
+          "media_count": 466,
+          "tweet_count": 2780
+        },
+        "url": "https://t.co/N9WRdgdbbx",
+        "username": "HFRin_CN",
+        "verified": false
+      },
+      {
+        "created_at": "2009-06-02T20:12:29.000Z",
+        "description": "https://t.co/dDtDyVssfm",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "Terafab.ai",
+                "end": 23,
+                "expanded_url": "http://Terafab.ai",
+                "start": 0,
+                "url": "https://t.co/dDtDyVssfm"
+              }
+            ]
+          }
+        },
+        "id": "44196397",
+        "name": "Elon Musk",
+        "pinned_tweet_id": "2069445014787129590",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 240442312,
+          "following_count": 1357,
+          "like_count": 235847,
+          "listed_count": 169705,
+          "media_count": 4562,
+          "tweet_count": 104699
+        },
+        "url": "",
+        "username": "elonmusk",
+        "verified": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,211 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2117599960044879872"
+      ]
+    },
+    "author_id": "1723532985679704064",
+    "conversation_id": "2117599978759803007",
+    "created_at": "2026-11-03T12:49:12.000Z",
+    "display_text_range": [
+      0,
+      41
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-03T13:49:12.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2117599978759803007"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/GfjII5565d",
+          "end": 65,
+          "expanded_url": "https://x.com/HFRin_CN/status/2117599978759803007/photo/1",
+          "media_key": "3_2117599960044879872",
+          "start": 42,
+          "url": "https://t.co/GfjII5565d"
+        }
+      ]
+    },
+    "geo": {
+      "place_id": "c999e6a453e9ef72"
+    },
+    "id": "2117599978759803007",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2117599960044879872"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "当年冯诺依曼看到了头顶反光以为是光头，图灵看到了女仆装，大师拼尽全力看到了一个锅🤓 https://t.co/GfjII5565d"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1232,
+        "media_key": "3_2117599960044879872",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWM58bLbQAAAkl-.jpg",
+        "width": 1258
+      }
+    ],
+    "places": [
+      {
+        "country": "North Korea",
+        "country_code": "KP",
+        "full_name": "North Korea",
+        "geo": {
+          "bbox": [
+            124.18079,
+            37.6036389,
+            130.6980295,
+            43.0115891
+          ],
+          "properties": {},
+          "type": "Feature"
+        },
+        "id": "c999e6a453e9ef72",
+        "name": "North Korea",
+        "place_type": "country"
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117599960044879872"
+          ]
+        },
+        "author_id": "1723532985679704064",
+        "conversation_id": "2117599978759803007",
+        "created_at": "2026-11-03T12:49:12.000Z",
+        "display_text_range": [
+          0,
+          41
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T13:49:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117599978759803007"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/GfjII5565d",
+              "end": 65,
+              "expanded_url": "https://x.com/HFRin_CN/status/2117599978759803007/photo/1",
+              "media_key": "3_2117599960044879872",
+              "start": 42,
+              "url": "https://t.co/GfjII5565d"
+            }
+          ]
+        },
+        "geo": {
+          "place_id": "c999e6a453e9ef72"
+        },
+        "id": "2117599978759803007",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2117599960044879872"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "当年冯诺依曼看到了头顶反光以为是光头，图灵看到了女仆装，大师拼尽全力看到了一个锅🤓 https://t.co/GfjII5565d"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-12T02:47:55.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "BT",
+              "full_name": "Bhutan",
+              "geo": {
+                "coordinates": [
+                  90.5,
+                  27.5
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "2007.10/准大二休学中/165-46kg/已有对象/欢迎扩列",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "hfrin.com",
+                "end": 23,
+                "expanded_url": "https://www.hfrin.com/",
+                "start": 0,
+                "url": "https://t.co/N9WRdgdbbx"
+              }
+            ]
+          }
+        },
+        "id": "1723532985679704064",
+        "is_identity_verified": false,
+        "location": "不明",
+        "most_recent_tweet_id": "2117599978759803007",
+        "name": "HFRin🍼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1723532985679704064/1773728873",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114715648920371200/m9lZGIvV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2582,
+          "following_count": 212,
+          "like_count": 2490,
+          "listed_count": 4,
+          "media_count": 496,
+          "tweet_count": 2892
+        },
+        "url": "https://t.co/N9WRdgdbbx",
+        "username": "HFRin_CN",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

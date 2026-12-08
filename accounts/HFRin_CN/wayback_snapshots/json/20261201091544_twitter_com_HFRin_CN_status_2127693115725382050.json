@@ -1,0 +1,303 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1723532985679704064",
+    "conversation_id": "2127487299898507588",
+    "created_at": "2026-12-01T09:15:44.000Z",
+    "display_text_range": [
+      27,
+      61
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-01T10:15:44.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127693115725382050"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2630254217",
+          "start": 0,
+          "username": "monoumaru"
+        },
+        {
+          "end": 26,
+          "id": "2086335326965174272",
+          "start": 11,
+          "username": "LeslieCheuczqu"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127693115725382050",
+    "in_reply_to_user_id": "2630254217",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127692505919688777",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@monoumaru @LeslieCheuczqu 其实纯炒作的概率大一点，之前在网上被网暴以后，感觉精神就有点不正常了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1723532985679704064",
+        "conversation_id": "2127487299898507588",
+        "created_at": "2026-12-01T09:15:44.000Z",
+        "display_text_range": [
+          27,
+          61
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T10:15:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127693115725382050"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2630254217",
+              "start": 0,
+              "username": "monoumaru"
+            },
+            {
+              "end": 26,
+              "id": "2086335326965174272",
+              "start": 11,
+              "username": "LeslieCheuczqu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127693115725382050",
+        "in_reply_to_user_id": "2630254217",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127692505919688777",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@monoumaru @LeslieCheuczqu 其实纯炒作的概率大一点，之前在网上被网暴以后，感觉精神就有点不正常了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2630254217",
+        "conversation_id": "2127487299898507588",
+        "created_at": "2026-12-01T09:13:18.000Z",
+        "display_text_range": [
+          26,
+          51
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T10:13:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127692505919688777"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2086335326965174272",
+              "start": 0,
+              "username": "LeslieCheuczqu"
+            },
+            {
+              "end": 25,
+              "id": "1723532985679704064",
+              "start": 16,
+              "username": "HFRin_CN"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127692505919688777",
+        "in_reply_to_user_id": "2086335326965174272",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 3,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127691847808262611",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@LeslieCheuczqu @HFRin_CN 这个事情第一次听说，我去学习一下，串字确实用的不对"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-12T02:47:55.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "BT",
+              "full_name": "Bhutan",
+              "geo": {
+                "coordinates": [
+                  90.5,
+                  27.5
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "Oct 2007 | SCU | Computer Network major | 165cm/46kg | Network Operations | Huawei HCIE-Datacom | CISP certified (CNITSEC) \nHRT since 24.03.19✨\nOpen to friends",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "hfrin.com",
+                "end": 23,
+                "expanded_url": "https://www.hfrin.com/",
+                "start": 0,
+                "url": "https://t.co/N9WRdgcDlZ"
+              }
+            ]
+          }
+        },
+        "id": "1723532985679704064",
+        "is_identity_verified": false,
+        "location": "不明",
+        "most_recent_tweet_id": "2127693115725382050",
+        "name": "HFRin🍼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1723532985679704064/1795720558",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114715648920371200/m9lZGIvV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2589,
+          "following_count": 221,
+          "like_count": 2573,
+          "listed_count": 3,
+          "media_count": 513,
+          "tweet_count": 2989
+        },
+        "url": "https://t.co/N9WRdgcDlZ",
+        "username": "HFRin_CN",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2014-06-22T03:15:49.000Z",
+        "description": "搞抽象的,瞎几把扯的,Byplayers\n如果出现观点错误请指出！欢迎多语言讨论!",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "monouma.com",
+                "end": 23,
+                "expanded_url": "https://monouma.com/",
+                "start": 0,
+                "url": "https://t.co/uNIaczT9NT"
+              }
+            ]
+          }
+        },
+        "id": "2630254217",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127692505919688777",
+        "name": "Zebro",
+        "pinned_tweet_id": "2121151472238993705",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2630254217/1421652601",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/736086060992585730/mQVaak69_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 348,
+          "following_count": 154,
+          "like_count": 3161,
+          "listed_count": 5,
+          "media_count": 395,
+          "tweet_count": 4044
+        },
+        "url": "https://t.co/uNIaczT9NT",
+        "username": "monoumaru",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-09T06:14:54.000Z",
+        "description": "",
+        "id": "2086335326965174272",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127692682264969509",
+        "name": "Leslie Cheung",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2086335479407075328/bxWkzXBT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 15,
+          "following_count": 580,
+          "like_count": 2183,
+          "listed_count": 0,
+          "media_count": 0,
+          "tweet_count": 104
+        },
+        "url": "",
+        "username": "LeslieCheuczqu",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

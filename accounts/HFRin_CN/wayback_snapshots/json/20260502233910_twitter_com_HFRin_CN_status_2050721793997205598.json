@@ -1,0 +1,216 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2050721790788501504"
+      ]
+    },
+    "author_id": "1723532985679704064",
+    "conversation_id": "2050721793997205598",
+    "created_at": "2026-05-02T23:39:10.000Z",
+    "edit_controls": {
+      "editable_until": "2026-05-03T00:39:10.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2050721793997205598"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 125,
+          "start": 122,
+          "tag": "禁烟"
+        },
+        {
+          "end": 129,
+          "start": 126,
+          "tag": "四川"
+        },
+        {
+          "end": 135,
+          "start": 130,
+          "tag": "四川禁烟"
+        },
+        {
+          "end": 139,
+          "start": 136,
+          "tag": "反差"
+        },
+        {
+          "end": 143,
+          "start": 140,
+          "tag": "街头"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/g2mp7yewlo",
+          "end": 167,
+          "expanded_url": "https://x.com/HFRin_CN/status/2050721793997205598/photo/1",
+          "media_key": "3_2050721790788501504",
+          "start": 144,
+          "url": "https://t.co/g2mp7yewlo"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2050721793997205598",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "四川禁烟: 《我不晓得》 《我认不到字的嘛》《你哪只眼睛看到我吃烟得嘛》《别个烧嘞喊我给他拿起嘞哎呀》《老子吃根烟又啷闷了嘛》《你态度好生点得不得行》《来嘛把我逮进切嘛来嘛》《我就抽一杆》《我抽都抽了》《你能把我爪子》《你喊派出所拿枪来打嘛》\n#禁烟 #四川 #四川禁烟 #反差 #街头 https://t.co/g2mp7yewlo"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1568,
+        "media_key": "3_2050721790788501504",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HHWgmoEaAAApJEW.jpg",
+        "width": 1256
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2050721790788501504"
+          ]
+        },
+        "author_id": "1723532985679704064",
+        "conversation_id": "2050721793997205598",
+        "created_at": "2026-05-02T23:39:10.000Z",
+        "edit_controls": {
+          "editable_until": "2026-05-03T00:39:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2050721793997205598"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 125,
+              "start": 122,
+              "tag": "禁烟"
+            },
+            {
+              "end": 129,
+              "start": 126,
+              "tag": "四川"
+            },
+            {
+              "end": 135,
+              "start": 130,
+              "tag": "四川禁烟"
+            },
+            {
+              "end": 139,
+              "start": 136,
+              "tag": "反差"
+            },
+            {
+              "end": 143,
+              "start": 140,
+              "tag": "街头"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/g2mp7yewlo",
+              "end": 167,
+              "expanded_url": "https://x.com/HFRin_CN/status/2050721793997205598/photo/1",
+              "media_key": "3_2050721790788501504",
+              "start": 144,
+              "url": "https://t.co/g2mp7yewlo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2050721793997205598",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "四川禁烟: 《我不晓得》 《我认不到字的嘛》《你哪只眼睛看到我吃烟得嘛》《别个烧嘞喊我给他拿起嘞哎呀》《老子吃根烟又啷闷了嘛》《你态度好生点得不得行》《来嘛把我逮进切嘛来嘛》《我就抽一杆》《我抽都抽了》《你能把我爪子》《你喊派出所拿枪来打嘛》\n#禁烟 #四川 #四川禁烟 #反差 #街头 https://t.co/g2mp7yewlo"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2023-11-12T02:47:55.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "BT",
+              "full_name": "Bhutan",
+              "geo": {
+                "coordinates": [
+                  90.5,
+                  27.5
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "2007.10/大一在读/165-46kg/已有对象/欢迎扩列",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "hfrin.com",
+                "end": 23,
+                "expanded_url": "https://www.hfrin.com/",
+                "start": 0,
+                "url": "https://t.co/N9WRdgdbbx"
+              }
+            ]
+          }
+        },
+        "id": "1723532985679704064",
+        "location": "不明",
+        "name": "HFRin🍼",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2033783669253672963/8BATKIJH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2600,
+          "following_count": 208,
+          "like_count": 2390,
+          "listed_count": 4,
+          "media_count": 440,
+          "tweet_count": 2705
+        },
+        "url": "https://t.co/N9WRdgdbbx",
+        "username": "HFRin_CN",
+        "verified": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,281 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2117556866549252096"
+      ]
+    },
+    "author_id": "1723532985679704064",
+    "conversation_id": "2117556985038307489",
+    "created_at": "2026-11-03T09:58:22.000Z",
+    "display_text_range": [
+      0,
+      17
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-03T10:58:22.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2117556985038307489"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/iQdYH1RUgU",
+          "end": 41,
+          "expanded_url": "https://x.com/HFRin_CN/status/2117556985038307489/photo/1",
+          "media_key": "3_2117556866549252096",
+          "start": 18,
+          "url": "https://t.co/iQdYH1RUgU"
+        },
+        {
+          "display_url": "x.com/HFRin_CN/statu…",
+          "end": 65,
+          "expanded_url": "https://twitter.com/HFRin_CN/status/2117550827451650464",
+          "start": 42,
+          "url": "https://t.co/IDeeN4kUFZ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117556985038307489",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2117556866549252096"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117550827451650464",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "还有第二关 短暂恢复后又性能下降了 https://t.co/iQdYH1RUgU https://t.co/IDeeN4kUFZ"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1244,
+        "media_key": "3_2117556866549252096",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWMSwDZbgAAnOY9.jpg",
+        "width": 719
+      },
+      {
+        "height": 1250,
+        "media_key": "3_2117550820669706240",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWMNQIva0AAoK8-.jpg",
+        "width": 723
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117556866549252096"
+          ]
+        },
+        "author_id": "1723532985679704064",
+        "conversation_id": "2117556985038307489",
+        "created_at": "2026-11-03T09:58:22.000Z",
+        "display_text_range": [
+          0,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T10:58:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117556985038307489"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/iQdYH1RUgU",
+              "end": 41,
+              "expanded_url": "https://x.com/HFRin_CN/status/2117556985038307489/photo/1",
+              "media_key": "3_2117556866549252096",
+              "start": 18,
+              "url": "https://t.co/iQdYH1RUgU"
+            },
+            {
+              "display_url": "x.com/HFRin_CN/statu…",
+              "end": 65,
+              "expanded_url": "https://twitter.com/HFRin_CN/status/2117550827451650464",
+              "start": 42,
+              "url": "https://t.co/IDeeN4kUFZ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117556985038307489",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2117556866549252096"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117550827451650464",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "还有第二关 短暂恢复后又性能下降了 https://t.co/iQdYH1RUgU https://t.co/IDeeN4kUFZ"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117550820669706240"
+          ]
+        },
+        "author_id": "1723532985679704064",
+        "conversation_id": "2117550827451650464",
+        "created_at": "2026-11-03T09:33:54.000Z",
+        "display_text_range": [
+          0,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T10:33:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117550827451650464"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/hxIeV12961",
+              "end": 59,
+              "expanded_url": "https://x.com/HFRin_CN/status/2117550827451650464/photo/1",
+              "media_key": "3_2117550820669706240",
+              "start": 36,
+              "url": "https://t.co/hxIeV12961"
+            }
+          ]
+        },
+        "geo": {
+          "place_id": "c999e6a453e9ef72"
+        },
+        "id": "2117550827451650464",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2117550820669706240"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 58,
+          "like_count": 2,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "今天下午17点整，Deepseek服务出现网页/API部分中断，已修复 https://t.co/hxIeV12961"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-12T02:47:55.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "BT",
+              "full_name": "Bhutan",
+              "geo": {
+                "coordinates": [
+                  90.5,
+                  27.5
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "2007.10/准大二休学中/165-46kg/已有对象/欢迎扩列",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "hfrin.com",
+                "end": 23,
+                "expanded_url": "https://www.hfrin.com/",
+                "start": 0,
+                "url": "https://t.co/N9WRdgdbbx"
+              }
+            ]
+          }
+        },
+        "id": "1723532985679704064",
+        "is_identity_verified": false,
+        "location": "不明",
+        "most_recent_tweet_id": "2117556985038307489",
+        "name": "HFRin🍼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1723532985679704064/1773728873",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114715648920371200/m9lZGIvV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2581,
+          "following_count": 212,
+          "like_count": 2490,
+          "listed_count": 4,
+          "media_count": 495,
+          "tweet_count": 2891
+        },
+        "url": "https://t.co/N9WRdgdbbx",
+        "username": "HFRin_CN",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

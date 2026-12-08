@@ -1,0 +1,170 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "16_2038206036298153984"
+      ]
+    },
+    "author_id": "1723532985679704064",
+    "conversation_id": "2038206048058929591",
+    "created_at": "2026-03-29T10:46:04.000Z",
+    "edit_controls": {
+      "editable_until": "2026-03-29T11:46:04.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2038206048058929591"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/3nQ67Qwe6X",
+          "end": 150,
+          "expanded_url": "https://x.com/HFRin_CN/status/2038206048058929591/photo/1",
+          "media_key": "16_2038206036298153984",
+          "start": 127,
+          "url": "https://t.co/3nQ67Qwe6X"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2038206048058929591",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "你们不觉得摇摇车很逆天吗?就是它一块钱随便让你骑，还会叫爸爸什么的。只要一块钱，他就可以让你随便骑，一直让你骑到爽然后它就一直在那摇啊摇的，真的没有人记得吗?等他停下来的时候，你再往那个洞里面塞一块钱，又能再战一轮。只要给它一块钱就能一直骑，骑到爽耶🥵 https://t.co/3nQ67Qwe6X"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 512,
+        "media_key": "16_2038206036298153984",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HEkpl1SbwAAzYP2.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HEkpl1SbwAAzYP2.mp4"
+          }
+        ],
+        "width": 512
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2038206036298153984"
+          ]
+        },
+        "author_id": "1723532985679704064",
+        "conversation_id": "2038206048058929591",
+        "created_at": "2026-03-29T10:46:04.000Z",
+        "edit_controls": {
+          "editable_until": "2026-03-29T11:46:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2038206048058929591"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/3nQ67Qwe6X",
+              "end": 150,
+              "expanded_url": "https://x.com/HFRin_CN/status/2038206048058929591/photo/1",
+              "media_key": "16_2038206036298153984",
+              "start": 127,
+              "url": "https://t.co/3nQ67Qwe6X"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2038206048058929591",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "你们不觉得摇摇车很逆天吗?就是它一块钱随便让你骑，还会叫爸爸什么的。只要一块钱，他就可以让你随便骑，一直让你骑到爽然后它就一直在那摇啊摇的，真的没有人记得吗?等他停下来的时候，你再往那个洞里面塞一块钱，又能再战一轮。只要给它一块钱就能一直骑，骑到爽耶🥵 https://t.co/3nQ67Qwe6X"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2023-11-12T02:47:55.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "BT",
+              "full_name": "Bhutan",
+              "geo": {
+                "coordinates": [
+                  90.5,
+                  27.5
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "2007.10/大一在读/165-46kg/已有对象/欢迎扩列",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "hfrin.com",
+                "end": 23,
+                "expanded_url": "https://www.hfrin.com/",
+                "start": 0,
+                "url": "https://t.co/N9WRdgdbbx"
+              }
+            ]
+          }
+        },
+        "id": "1723532985679704064",
+        "location": "不明",
+        "name": "HFRin🍼",
+        "pinned_tweet_id": "2033792619210514680",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2033783669253672963/8BATKIJH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2617,
+          "following_count": 209,
+          "like_count": 2316,
+          "listed_count": 4,
+          "media_count": 405,
+          "tweet_count": 2624
+        },
+        "url": "https://t.co/N9WRdgdbbx",
+        "username": "HFRin_CN",
+        "verified": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,323 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1723532985679704064",
+    "conversation_id": "2098769020900237539",
+    "created_at": "2026-09-13T05:06:00.000Z",
+    "display_text_range": [
+      10,
+      12
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-13T06:06:00.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2099001627416125567"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1934663702349017088",
+          "start": 0,
+          "username": "ally37to"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2099001627416125567",
+    "in_reply_to_user_id": "1934663702349017088",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2098769020900237539",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ally37to 妈妈"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4096,
+        "media_key": "3_2098768591030239232",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HSBS6e4awAAmz9Z.jpg",
+        "width": 3072
+      },
+      {
+        "height": 3072,
+        "media_key": "3_2098768782554722305",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HSBTFoXacAETX2g.jpg",
+        "width": 4096
+      },
+      {
+        "height": 3072,
+        "media_key": "3_2098768929028231168",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HSBTOKBa0AA6hNZ.jpg",
+        "width": 4096
+      },
+      {
+        "height": 1920,
+        "media_key": "3_2098768998523625472",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HSBTSM6aYAAHEGi.jpg",
+        "width": 1440
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1723532985679704064",
+        "conversation_id": "2098769020900237539",
+        "created_at": "2026-09-13T05:06:00.000Z",
+        "display_text_range": [
+          10,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-13T06:06:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2099001627416125567"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1934663702349017088",
+              "start": 0,
+              "username": "ally37to"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2099001627416125567",
+        "in_reply_to_user_id": "1934663702349017088",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2098769020900237539",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ally37to 妈妈"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2098768591030239232",
+            "3_2098768782554722305",
+            "3_2098768929028231168",
+            "3_2098768998523625472"
+          ]
+        },
+        "author_id": "1934663702349017088",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2098769020900237539",
+        "created_at": "2026-09-12T13:41:42.000Z",
+        "display_text_range": [
+          0,
+          110
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-12T14:41:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2098769020900237539"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/CmrrQs4BRJ",
+              "end": 134,
+              "expanded_url": "https://x.com/ally37to/status/2098769020900237539/photo/1",
+              "media_key": "3_2098768591030239232",
+              "start": 111,
+              "url": "https://t.co/CmrrQs4BRJ"
+            },
+            {
+              "display_url": "pic.x.com/CmrrQs4BRJ",
+              "end": 134,
+              "expanded_url": "https://x.com/ally37to/status/2098769020900237539/photo/1",
+              "media_key": "3_2098768782554722305",
+              "start": 111,
+              "url": "https://t.co/CmrrQs4BRJ"
+            },
+            {
+              "display_url": "pic.x.com/CmrrQs4BRJ",
+              "end": 134,
+              "expanded_url": "https://x.com/ally37to/status/2098769020900237539/photo/1",
+              "media_key": "3_2098768929028231168",
+              "start": 111,
+              "url": "https://t.co/CmrrQs4BRJ"
+            },
+            {
+              "display_url": "pic.x.com/CmrrQs4BRJ",
+              "end": 134,
+              "expanded_url": "https://x.com/ally37to/status/2098769020900237539/photo/1",
+              "media_key": "3_2098768998523625472",
+              "start": 111,
+              "url": "https://t.co/CmrrQs4BRJ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2098769020900237539",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2098768591030239232"
+          },
+          {
+            "media_key": "3_2098768782554722305"
+          },
+          {
+            "media_key": "3_2098768929028231168"
+          },
+          {
+            "media_key": "3_2098768998523625472"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "一则自我介绍：\n这里是Ally，可以叫我小戴，跨性别女性，常驻天津，不定期刷新在北京，168，CS在读。\n关于性格：比较温和，人多会很社恐变成杂鱼，人少比较放得开。\n关于兴趣：动漫/游戏/二次元/衣装打扮，一生信奉百合。\n喜欢聊什么：都行呀！我很乐意陪你从日常聊到宇宙，又从宇宙聊回日常（除了键政）。\n关于禁忌：没有特别讨厌的内容，除了键政！请不要试探我的立场或底线。\n最后说一句：谢谢你看到这里！希望这个小小的账号，可以成为一个温暖的角落*^_^* 。\n（照片超级化妆找角度高p，线下查无此人见光死喵）"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 15,
+          "impression_count": 3377,
+          "like_count": 72,
+          "quote_count": 0,
+          "reply_count": 7,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "一则自我介绍：\n这里是Ally，可以叫我小戴，跨性别女性，常驻天津，不定期刷新在北京，168，CS在读。\n关于性格：比较温和，人多会很社恐变成杂鱼，人少比较放得开。\n关于兴趣：动漫/游戏/二次元/衣装打扮，一生信奉百合。 https://t.co/CmrrQs4BRJ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-12T02:47:55.000Z",
+        "description": "2007.10/大一在读/165-46kg/已有对象/欢迎扩列",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "hfrin.com",
+                "end": 23,
+                "expanded_url": "https://www.hfrin.com/",
+                "start": 0,
+                "url": "https://t.co/N9WRdgdbbx"
+              }
+            ]
+          }
+        },
+        "id": "1723532985679704064",
+        "is_identity_verified": false,
+        "location": "不明",
+        "most_recent_tweet_id": "2099001627416125567",
+        "name": "HFRin🍼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1723532985679704064/1773728873",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2052322043283259392/ncPV9icw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2563,
+          "following_count": 211,
+          "like_count": 2456,
+          "listed_count": 4,
+          "media_count": 478,
+          "tweet_count": 2817
+        },
+        "url": "https://t.co/N9WRdgdbbx",
+        "username": "HFRin_CN",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-06-16T17:25:59.000Z",
+        "description": "因你而在的故事。",
+        "id": "1934663702349017088",
+        "is_identity_verified": false,
+        "location": "Beijing&Tianjin",
+        "most_recent_tweet_id": "2098959920226062440",
+        "name": "Ally",
+        "pinned_tweet_id": "2098769020900237539",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1934663702349017088/1787260514",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2074762557500633088/Vs0HWhgm_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 243,
+          "following_count": 79,
+          "like_count": 558,
+          "listed_count": 2,
+          "media_count": 31,
+          "tweet_count": 386
+        },
+        "url": "",
+        "username": "ally37to",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

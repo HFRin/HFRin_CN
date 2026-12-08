@@ -1,0 +1,257 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1723532985679704064",
+    "conversation_id": "2034646676598915429",
+    "created_at": "2026-06-19T02:24:15.000Z",
+    "edit_controls": {
+      "editable_until": "2026-06-19T03:24:15.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2067795565346422999"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1933203967703724038",
+          "start": 0,
+          "username": "nina02880521506"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2067795565346422999",
+    "in_reply_to_user_id": "1933203967703724038",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2034646676598915429",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@nina02880521506 还有回归环节"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 2040,
+        "height": 1280,
+        "media_key": "13_2034646567911936000",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2034646567911936000/img/jggYksZcQk40tjn1.jpg",
+        "public_metrics": {
+          "view_count": 212
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2034646567911936000/vid/avc1/320x730/qxCQUEHeWbr6uPVw.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2034646567911936000/vid/avc1/480x1096/NLtAkng0xPRoWYzJ.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2034646567911936000/vid/avc1/560x1280/N8hJWv75O6QW7wEW.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2034646567911936000/pl/lXLKhyY_lYb1xbx_.m3u8"
+          }
+        ],
+        "width": 560
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1723532985679704064",
+        "conversation_id": "2034646676598915429",
+        "created_at": "2026-06-19T02:24:15.000Z",
+        "edit_controls": {
+          "editable_until": "2026-06-19T03:24:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2067795565346422999"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1933203967703724038",
+              "start": 0,
+              "username": "nina02880521506"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2067795565346422999",
+        "in_reply_to_user_id": "1933203967703724038",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2034646676598915429",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@nina02880521506 还有回归环节"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2034646567911936000"
+          ]
+        },
+        "author_id": "1933203967703724038",
+        "conversation_id": "2034646676598915429",
+        "created_at": "2026-03-19T15:02:24.000Z",
+        "edit_controls": {
+          "editable_until": "2026-03-19T16:02:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2034646676598915429"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/ideKCX2hy2",
+              "end": 39,
+              "expanded_url": "https://x.com/nina02880521506/status/2034646676598915429/video/1",
+              "media_key": "13_2034646567911936000",
+              "start": 16,
+              "url": "https://t.co/ideKCX2hy2"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2034646676598915429",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 1029,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "本少又回来了！！！孩子们快夸我 https://t.co/ideKCX2hy2"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2023-11-12T02:47:55.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "BT",
+              "full_name": "Bhutan",
+              "geo": {
+                "coordinates": [
+                  90.5,
+                  27.5
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "2007.10/大一在读/165-46kg/已有对象/欢迎扩列",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "hfrin.com",
+                "end": 23,
+                "expanded_url": "https://www.hfrin.com/",
+                "start": 0,
+                "url": "https://t.co/N9WRdgdbbx"
+              }
+            ]
+          }
+        },
+        "id": "1723532985679704064",
+        "location": "不明",
+        "name": "HFRin🍼",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2052322043283259392/ncPV9icw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2594,
+          "following_count": 211,
+          "like_count": 2445,
+          "listed_count": 3,
+          "media_count": 463,
+          "tweet_count": 2770
+        },
+        "url": "https://t.co/N9WRdgdbbx",
+        "username": "HFRin_CN",
+        "verified": false
+      },
+      {
+        "created_at": "2025-06-12T16:46:08.000Z",
+        "description": "08年正太药娘含糖。25年遭天道镇压，同king的待遇刚出道就被镇压，被送去湘潭市青少年专门教育学校。QQ：2275833392\n 温柔的对待我….谢谢..",
+        "id": "1933203967703724038",
+        "location": "广州",
+        "name": "池咲恋厌孤.柠檬冰.泪千🍥（互推且扩列）",
+        "pinned_tweet_id": "1949136617006100811",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2034650391535816704/P4Ymf7_O_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 943,
+          "following_count": 203,
+          "like_count": 65,
+          "listed_count": 2,
+          "media_count": 23,
+          "tweet_count": 172
+        },
+        "url": "",
+        "username": "nina02880521506",
+        "verified": false
+      }
+    ]
+  }
+}

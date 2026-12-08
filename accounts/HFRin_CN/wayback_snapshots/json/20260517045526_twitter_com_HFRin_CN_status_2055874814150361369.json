@@ -1,0 +1,314 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2055874811348586496"
+      ]
+    },
+    "author_id": "1723532985679704064",
+    "conversation_id": "2055851717158449605",
+    "created_at": "2026-05-17T04:55:26.000Z",
+    "edit_controls": {
+      "editable_until": "2026-05-17T05:55:26.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2055874814150361369"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1850747541257916416",
+          "start": 0,
+          "username": "A_Fake_Menma"
+        },
+        {
+          "end": 30,
+          "id": "1843201902550634496",
+          "start": 14,
+          "username": "LwrDHYyuxR22499"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/J2IVaW1fFw",
+          "end": 76,
+          "expanded_url": "https://x.com/HFRin_CN/status/2055874814150361369/photo/1",
+          "media_key": "3_2055874811348586496",
+          "start": 53,
+          "url": "https://t.co/J2IVaW1fFw"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2055874814150361369",
+    "in_reply_to_user_id": "1850747541257916416",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2055864476294173108",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@A_Fake_Menma @LwrDHYyuxR22499 官方文书中说的，给定了相关矫正措施这种限制 https://t.co/J2IVaW1fFw"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2055874811348586496",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HIfvP5kbEAAQTJR.jpg",
+        "width": 922
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2055874811348586496"
+          ]
+        },
+        "author_id": "1723532985679704064",
+        "conversation_id": "2055851717158449605",
+        "created_at": "2026-05-17T04:55:26.000Z",
+        "edit_controls": {
+          "editable_until": "2026-05-17T05:55:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2055874814150361369"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1850747541257916416",
+              "start": 0,
+              "username": "A_Fake_Menma"
+            },
+            {
+              "end": 30,
+              "id": "1843201902550634496",
+              "start": 14,
+              "username": "LwrDHYyuxR22499"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/J2IVaW1fFw",
+              "end": 76,
+              "expanded_url": "https://x.com/HFRin_CN/status/2055874814150361369/photo/1",
+              "media_key": "3_2055874811348586496",
+              "start": 53,
+              "url": "https://t.co/J2IVaW1fFw"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2055874814150361369",
+        "in_reply_to_user_id": "1850747541257916416",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2055864476294173108",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@A_Fake_Menma @LwrDHYyuxR22499 官方文书中说的，给定了相关矫正措施这种限制 https://t.co/J2IVaW1fFw"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1850747541257916416",
+        "conversation_id": "2055851717158449605",
+        "created_at": "2026-05-17T04:14:21.000Z",
+        "edit_controls": {
+          "editable_until": "2026-05-17T05:14:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2055864476294173108"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1723532985679704064",
+              "start": 0,
+              "username": "HFRin_CN"
+            },
+            {
+              "end": 26,
+              "id": "1843201902550634496",
+              "start": 10,
+              "username": "LwrDHYyuxR22499"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2055864476294173108",
+        "in_reply_to_user_id": "1723532985679704064",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 239,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2055851717158449605",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@HFRin_CN @LwrDHYyuxR22499 希望是真的"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2023-11-12T02:47:55.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "BT",
+              "full_name": "Bhutan",
+              "geo": {
+                "coordinates": [
+                  90.5,
+                  27.5
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "2007.10/大一在读/165-46kg/已有对象/欢迎扩列",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "hfrin.com",
+                "end": 23,
+                "expanded_url": "https://www.hfrin.com/",
+                "start": 0,
+                "url": "https://t.co/N9WRdgdbbx"
+              }
+            ]
+          }
+        },
+        "id": "1723532985679704064",
+        "location": "不明",
+        "name": "HFRin🍼",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2052322043283259392/ncPV9icw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2591,
+          "following_count": 210,
+          "like_count": 2416,
+          "listed_count": 3,
+          "media_count": 450,
+          "tweet_count": 2738
+        },
+        "url": "https://t.co/N9WRdgdbbx",
+        "username": "HFRin_CN",
+        "verified": false
+      },
+      {
+        "created_at": "2024-10-28T03:53:08.000Z",
+        "description": "🇨🇳From PRC/2005.11./大学专科生/ISFP/友跨顺男（大抵不会翻🏳️‍⚧）中🇨🇳日🇯🇵友好/中文/Eng ok/日本語が分かりません/头像带旭日旗的滚开谢谢\n（@TianqiChen666 & @LCG_Akiball愿你在另一个世界安好）",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 103,
+                "start": 89,
+                "username": "TianqiChen666"
+              },
+              {
+                "end": 118,
+                "start": 106,
+                "username": "LCG_Akiball"
+              }
+            ]
+          }
+        },
+        "id": "1850747541257916416",
+        "location": "未知之地",
+        "name": "Nikaido🌺Hiro (Witched)",
+        "pinned_tweet_id": "1904476676651888797",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2019084950730113024/G01nE7HX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 364,
+          "following_count": 352,
+          "like_count": 4959,
+          "listed_count": 0,
+          "media_count": 223,
+          "tweet_count": 5322
+        },
+        "username": "A_Fake_Menma",
+        "verified": false
+      },
+      {
+        "created_at": "2024-10-07T08:09:22.000Z",
+        "description": "一名独立调查人\n因个人能力突出\n曾受邀与BBC Eye对扭转机构进行曝光",
+        "id": "1843201902550634496",
+        "name": "牧鸢",
+        "pinned_tweet_id": "1999309621845254386",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2033978135059062784/y7sj8Gmi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5104,
+          "following_count": 2817,
+          "like_count": 2801,
+          "listed_count": 18,
+          "media_count": 415,
+          "tweet_count": 2763
+        },
+        "username": "LwrDHYyuxR22499",
+        "verified": false
+      }
+    ]
+  }
+}

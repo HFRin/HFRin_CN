@@ -1,0 +1,274 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1723532985679704064",
+    "conversation_id": "2122209213124592061",
+    "created_at": "2026-11-16T06:04:39.000Z",
+    "display_text_range": [
+      0,
+      148
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-16T07:04:39.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2122209213124592061"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/Andy_Zaychilk/…",
+          "end": 172,
+          "expanded_url": "https://twitter.com/Andy_Zaychilk/status/2121506226400080029",
+          "start": 149,
+          "url": "https://t.co/GYk4ZHj0SQ"
+        }
+      ]
+    },
+    "geo": {
+      "place_id": "c999e6a453e9ef72"
+    },
+    "id": "2122209213124592061",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121506226400080029",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "其实ID后面加🏳️‍⚧️没什么喵\n其实ID后面加🍥没什么喵\n其实买糖当摆件没什么喵\n其实好奇糖是什么味道是人之常情喵\n其实偶尔吃一次糖没什么喵\n其实不吃抗雄就不算翻车喵\n其实开小证不算翻车喵\n其实开大证不算翻车喵\n其实未术也不算翻车喵\n术后我的基因还是xy型这根本不算翻车嘛喵\n总之就是友跨顺男喵 https://t.co/GYk4ZHj0SQ"
+  },
+  "includes": {
+    "places": [
+      {
+        "country": "North Korea",
+        "country_code": "KP",
+        "full_name": "North Korea",
+        "geo": {
+          "bbox": [
+            124.18079,
+            37.6036389,
+            130.6980295,
+            43.0115891
+          ],
+          "properties": {},
+          "type": "Feature"
+        },
+        "id": "c999e6a453e9ef72",
+        "name": "North Korea",
+        "place_type": "country"
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1723532985679704064",
+        "conversation_id": "2122209213124592061",
+        "created_at": "2026-11-16T06:04:39.000Z",
+        "display_text_range": [
+          0,
+          148
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T07:04:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122209213124592061"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Andy_Zaychilk/…",
+              "end": 172,
+              "expanded_url": "https://twitter.com/Andy_Zaychilk/status/2121506226400080029",
+              "start": 149,
+              "url": "https://t.co/GYk4ZHj0SQ"
+            }
+          ]
+        },
+        "geo": {
+          "place_id": "c999e6a453e9ef72"
+        },
+        "id": "2122209213124592061",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121506226400080029",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "其实ID后面加🏳️‍⚧️没什么喵\n其实ID后面加🍥没什么喵\n其实买糖当摆件没什么喵\n其实好奇糖是什么味道是人之常情喵\n其实偶尔吃一次糖没什么喵\n其实不吃抗雄就不算翻车喵\n其实开小证不算翻车喵\n其实开大证不算翻车喵\n其实未术也不算翻车喵\n术后我的基因还是xy型这根本不算翻车嘛喵\n总之就是友跨顺男喵 https://t.co/GYk4ZHj0SQ"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1545736499597307904",
+        "conversation_id": "2121506226400080029",
+        "created_at": "2026-11-14T07:31:14.000Z",
+        "display_text_range": [
+          0,
+          148
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T08:31:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121506226400080029"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Akuma_3yo/stat…",
+              "end": 172,
+              "expanded_url": "https://twitter.com/Akuma_3yo/status/2121168201283223599",
+              "start": 149,
+              "url": "https://t.co/GhKffOhkUI"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121506226400080029",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 356,
+          "like_count": 12,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121168201283223599",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "其实ID后面加🏳️‍⚧️没什么喵\n其实ID后面加🍥没什么喵\n其实买糖当摆件没什么喵\n其实好奇糖是什么味道是人之常情喵\n其实偶尔吃一次糖没什么喵\n其实不吃抗雄就不算翻车喵\n其实开小证不算翻车喵\n其实开大证不算翻车喵\n其实未术也不算翻车喵\n术后我的基因还是xy型这根本不算翻车嘛喵\n总之就是友跨顺男喵 https://t.co/GhKffOhkUI"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-12T02:47:55.000Z",
+        "description": "2007.10/准大二休学中/165-46kg/已有对象/欢迎扩列",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "hfrin.com",
+                "end": 23,
+                "expanded_url": "https://www.hfrin.com/",
+                "start": 0,
+                "url": "https://t.co/N9WRdgdbbx"
+              }
+            ]
+          }
+        },
+        "id": "1723532985679704064",
+        "is_identity_verified": false,
+        "location": "不明",
+        "most_recent_tweet_id": "2122209213124592061",
+        "name": "HFRin🍼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1723532985679704064/1773728873",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114715648920371200/m9lZGIvV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2572,
+          "following_count": 211,
+          "like_count": 2498,
+          "listed_count": 4,
+          "media_count": 499,
+          "tweet_count": 2904
+        },
+        "url": "https://t.co/N9WRdgdbbx",
+        "username": "HFRin_CN",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-07-09T11:48:14.000Z",
+        "description": "欢迎您访问“苏乐达·年份原浆”冠名的品牌账号\n与你的日常，就是奇迹！\n上海市某中学ENTP准高二牲喵（2010.06）\nHAM | Callsign BI4BJJ | 73！\n闺蜜 @Rain_Antar1121\n碎碎念@Andy_Kaslana",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 106,
+                "start": 91,
+                "username": "Rain_Antar1121"
+              },
+              {
+                "end": 123,
+                "start": 110,
+                "username": "Andy_Kaslana"
+              }
+            ]
+          }
+        },
+        "id": "1545736499597307904",
+        "is_identity_verified": false,
+        "location": "永恒之地-翁法罗斯 AMPHOREUS",
+        "most_recent_tweet_id": "2121916962343387228",
+        "name": "Andy Zaychilk（Andy今天吃什么）",
+        "pinned_tweet_id": "1941881650650165609",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1545736499597307904/1736861702",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1870824253593194496/Xhiu7ZRW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2303,
+          "following_count": 4570,
+          "like_count": 13820,
+          "listed_count": 5,
+          "media_count": 144,
+          "tweet_count": 1538
+        },
+        "url": "",
+        "username": "Andy_Zaychilk",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,261 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1723532985679704064",
+    "conversation_id": "1976548145975951361",
+    "created_at": "2026-11-24T15:31:47.000Z",
+    "display_text_range": [
+      11,
+      14
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-24T16:31:47.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125251039314202679"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1934833379872296960",
+          "start": 0,
+          "username": "Marioxdsh"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125251039314202679",
+    "in_reply_to_user_id": "1934833379872296960",
+    "lang": "qme",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "1976548145975951361",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Marioxdsh 🥵🥵🥵"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1920,
+        "media_key": "3_1976548138887544835",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/G24cD2PaAAM4NId.jpg",
+        "width": 909
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1723532985679704064",
+        "conversation_id": "1976548145975951361",
+        "created_at": "2026-11-24T15:31:47.000Z",
+        "display_text_range": [
+          11,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T16:31:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125251039314202679"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1934833379872296960",
+              "start": 0,
+              "username": "Marioxdsh"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125251039314202679",
+        "in_reply_to_user_id": "1934833379872296960",
+        "lang": "qme",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "1976548145975951361",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Marioxdsh 🥵🥵🥵"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_1976548138887544835"
+          ]
+        },
+        "author_id": "1934833379872296960",
+        "conversation_id": "1976548145975951361",
+        "created_at": "2025-10-10T07:19:35.000Z",
+        "display_text_range": [
+          0,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2025-10-10T08:19:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "1976548145975951361"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Ea06IZLC3x",
+              "end": 48,
+              "expanded_url": "https://x.com/Marioxdsh/status/1976548145975951361/photo/1",
+              "media_key": "3_1976548138887544835",
+              "start": 25,
+              "url": "https://t.co/Ea06IZLC3x"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1976548145975951361",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_1976548138887544835"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 66,
+          "like_count": 4,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "拍的有点模糊，不过已经是最好看的一张了QAQ。。 https://t.co/Ea06IZLC3x"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-12T02:47:55.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "BT",
+              "full_name": "Bhutan",
+              "geo": {
+                "coordinates": [
+                  90.5,
+                  27.5
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "2007.10/准大二休学中/165-46kg/已有对象/欢迎扩列",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "hfrin.com",
+                "end": 23,
+                "expanded_url": "https://www.hfrin.com/",
+                "start": 0,
+                "url": "https://t.co/N9WRdgdbbx"
+              }
+            ]
+          }
+        },
+        "id": "1723532985679704064",
+        "is_identity_verified": false,
+        "location": "不明",
+        "most_recent_tweet_id": "2125251039314202679",
+        "name": "HFRin🍼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1723532985679704064/1773728873",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114715648920371200/m9lZGIvV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2566,
+          "following_count": 217,
+          "like_count": 2511,
+          "listed_count": 4,
+          "media_count": 501,
+          "tweet_count": 2918
+        },
+        "url": "https://t.co/N9WRdgdbbx",
+        "username": "HFRin_CN",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-06-17T04:40:13.000Z",
+        "description": "重庆小楠娘一枚~q1227846500",
+        "id": "1934833379872296960",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122329619894608163",
+        "name": "动感果果",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1934833379872296960/1760078990",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1976542265083584512/X8eJKvAr_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 11,
+          "following_count": 56,
+          "like_count": 6,
+          "listed_count": 0,
+          "media_count": 5,
+          "tweet_count": 8
+        },
+        "url": "",
+        "username": "Marioxdsh",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

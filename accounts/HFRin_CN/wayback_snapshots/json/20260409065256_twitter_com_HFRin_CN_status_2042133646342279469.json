@@ -1,0 +1,250 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2042133642001182728",
+        "3_2042133642299015168"
+      ]
+    },
+    "author_id": "1723532985679704064",
+    "conversation_id": "2041923383915638899",
+    "created_at": "2026-04-09T06:52:56.000Z",
+    "edit_controls": {
+      "editable_until": "2026-04-09T07:52:56.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2042133646342279469"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1823835476366692352",
+          "start": 0,
+          "username": "naonao_927050"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/gDxBGGLIKQ",
+          "end": 58,
+          "expanded_url": "https://x.com/HFRin_CN/status/2042133646342279469/photo/1",
+          "media_key": "3_2042133642001182728",
+          "start": 35,
+          "url": "https://t.co/gDxBGGLIKQ"
+        },
+        {
+          "display_url": "pic.x.com/gDxBGGLIKQ",
+          "end": 58,
+          "expanded_url": "https://x.com/HFRin_CN/status/2042133646342279469/photo/1",
+          "media_key": "3_2042133642299015168",
+          "start": 35,
+          "url": "https://t.co/gDxBGGLIKQ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2042133646342279469",
+    "in_reply_to_user_id": "1823835476366692352",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2042094354979078146",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@naonao_927050 其实老己笨笨的，有时候像傻子一样哈哈哈 https://t.co/gDxBGGLIKQ"
+  },
+  "errors": [
+    {
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [2042094354979078146].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "2042094354979078146",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "type": "https://api.twitter.com/2/problems/not-authorized-for-resource",
+      "value": "2042094354979078146"
+    }
+  ],
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2042133642001182728",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HFcdukta8AggF7A.jpg",
+        "width": 554
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2042133642299015168",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HFcdul0bgAACYqY.jpg",
+        "width": 922
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2042133642001182728",
+            "3_2042133642299015168"
+          ]
+        },
+        "author_id": "1723532985679704064",
+        "conversation_id": "2041923383915638899",
+        "created_at": "2026-04-09T06:52:56.000Z",
+        "edit_controls": {
+          "editable_until": "2026-04-09T07:52:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2042133646342279469"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1823835476366692352",
+              "start": 0,
+              "username": "naonao_927050"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/gDxBGGLIKQ",
+              "end": 58,
+              "expanded_url": "https://x.com/HFRin_CN/status/2042133646342279469/photo/1",
+              "media_key": "3_2042133642001182728",
+              "start": 35,
+              "url": "https://t.co/gDxBGGLIKQ"
+            },
+            {
+              "display_url": "pic.x.com/gDxBGGLIKQ",
+              "end": 58,
+              "expanded_url": "https://x.com/HFRin_CN/status/2042133646342279469/photo/1",
+              "media_key": "3_2042133642299015168",
+              "start": 35,
+              "url": "https://t.co/gDxBGGLIKQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2042133646342279469",
+        "in_reply_to_user_id": "1823835476366692352",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2042094354979078146",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@naonao_927050 其实老己笨笨的，有时候像傻子一样哈哈哈 https://t.co/gDxBGGLIKQ"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2023-11-12T02:47:55.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "BT",
+              "full_name": "Bhutan",
+              "geo": {
+                "coordinates": [
+                  90.5,
+                  27.5
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "2007.10/大一在读/165-46kg/已有对象/欢迎扩列",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "hfrin.com",
+                "end": 23,
+                "expanded_url": "https://www.hfrin.com/",
+                "start": 0,
+                "url": "https://t.co/N9WRdgdbbx"
+              }
+            ]
+          }
+        },
+        "id": "1723532985679704064",
+        "location": "不明",
+        "name": "HFRin🍼",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2033783669253672963/8BATKIJH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2581,
+          "following_count": 211,
+          "like_count": 2354,
+          "listed_count": 4,
+          "media_count": 423,
+          "tweet_count": 2658
+        },
+        "url": "https://t.co/N9WRdgdbbx",
+        "username": "HFRin_CN",
+        "verified": false
+      },
+      {
+        "created_at": "2024-08-14T21:34:24.000Z",
+        "description": "憤世嫉俗",
+        "id": "1823835476366692352",
+        "location": "Shibuya-ku, Tokyo",
+        "name": "丢了城的城主",
+        "pinned_tweet_id": "2029680770110083126",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2015904964959211520/VqppOzSi_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 737,
+          "following_count": 957,
+          "like_count": 74874,
+          "listed_count": 3,
+          "media_count": 1206,
+          "tweet_count": 16947
+        },
+        "username": "naonao_927050",
+        "verified": false
+      }
+    ]
+  }
+}

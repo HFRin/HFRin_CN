@@ -1,0 +1,350 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1723532985679704064",
+    "conversation_id": "2113324114366861427",
+    "created_at": "2026-10-23T09:22:39.000Z",
+    "display_text_range": [
+      28,
+      33
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-23T10:22:39.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113561729850650723"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1563061220588277761",
+          "start": 0,
+          "username": "littlejohnkehan"
+        },
+        {
+          "end": 27,
+          "id": "1500264356638261251",
+          "start": 17,
+          "username": "X77291975"
+        }
+      ]
+    },
+    "geo": {
+      "place_id": "c999e6a453e9ef72"
+    },
+    "id": "2113561729850650723",
+    "in_reply_to_user_id": "1563061220588277761",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113492250571505842",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@littlejohnkehan @X77291975 这谁不想🥵"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 366,
+        "media_key": "16_2113492214726922240",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HVSh-LZaEAAeV0V.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HVSh-LZaEAAeV0V.mp4"
+          }
+        ],
+        "width": 330
+      }
+    ],
+    "places": [
+      {
+        "country": "North Korea",
+        "country_code": "KP",
+        "full_name": "North Korea",
+        "geo": {
+          "bbox": [
+            124.18079,
+            37.6036389,
+            130.6980295,
+            43.0115891
+          ],
+          "properties": {},
+          "type": "Feature"
+        },
+        "id": "c999e6a453e9ef72",
+        "name": "North Korea",
+        "place_type": "country"
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1723532985679704064",
+        "conversation_id": "2113324114366861427",
+        "created_at": "2026-10-23T09:22:39.000Z",
+        "display_text_range": [
+          28,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T10:22:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113561729850650723"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1563061220588277761",
+              "start": 0,
+              "username": "littlejohnkehan"
+            },
+            {
+              "end": 27,
+              "id": "1500264356638261251",
+              "start": 17,
+              "username": "X77291975"
+            }
+          ]
+        },
+        "geo": {
+          "place_id": "c999e6a453e9ef72"
+        },
+        "id": "2113561729850650723",
+        "in_reply_to_user_id": "1563061220588277761",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113492250571505842",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@littlejohnkehan @X77291975 这谁不想🥵"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2113492214726922240"
+          ]
+        },
+        "author_id": "1563061220588277761",
+        "conversation_id": "2113324114366861427",
+        "created_at": "2026-10-23T04:46:33.000Z",
+        "display_text_range": [
+          21,
+          61
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T05:46:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113492250571505842"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1500264356638261251",
+              "start": 0,
+              "username": "X77291975"
+            },
+            {
+              "end": 20,
+              "id": "1723532985679704064",
+              "start": 11,
+              "username": "HFRin_CN"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/90ie98tFwu",
+              "end": 85,
+              "expanded_url": "https://x.com/littlejohnkehan/status/2113492250571505842/photo/1",
+              "media_key": "16_2113492214726922240",
+              "start": 62,
+              "url": "https://t.co/90ie98tFwu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113492250571505842",
+        "in_reply_to_user_id": "1500264356638261251",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "16_2113492214726922240"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 19,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113451128369381683",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@X77291975 @HFRin_CN 你只是想被一个身高一米八六块腹肌，肱二头肌比你的腰都粗长得比彭于晏帅的大猛一草你 https://t.co/90ie98tFwu"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-12T02:47:55.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "BT",
+              "full_name": "Bhutan",
+              "geo": {
+                "coordinates": [
+                  90.5,
+                  27.5
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "2007.10/准大二休学中/165-46kg/已有对象/欢迎扩列",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "hfrin.com",
+                "end": 23,
+                "expanded_url": "https://www.hfrin.com/",
+                "start": 0,
+                "url": "https://t.co/N9WRdgdbbx"
+              }
+            ]
+          }
+        },
+        "id": "1723532985679704064",
+        "is_identity_verified": false,
+        "location": "不明",
+        "most_recent_tweet_id": "2113561729850650723",
+        "name": "HFRin🍼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1723532985679704064/1773728873",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2052322043283259392/ncPV9icw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2598,
+          "following_count": 211,
+          "like_count": 2467,
+          "listed_count": 4,
+          "media_count": 487,
+          "tweet_count": 2866
+        },
+        "url": "https://t.co/N9WRdgdbbx",
+        "username": "HFRin_CN",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-08-26T07:10:26.000Z",
+        "description": "老子要成为男娘药娘集散中心店长！！",
+        "id": "1563061220588277761",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2113548966730301865",
+        "name": "爱吃爱喝爱扯皮",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1630590708196478976/JpyloNVn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 20,
+          "following_count": 1317,
+          "like_count": 1537,
+          "listed_count": 0,
+          "media_count": 74,
+          "tweet_count": 282
+        },
+        "url": "",
+        "username": "littlejohnkehan",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-03-06T00:18:12.000Z",
+        "description": "",
+        "id": "1500264356638261251",
+        "is_identity_verified": false,
+        "location": "Hong Kong",
+        "most_recent_tweet_id": "2113548548537274506",
+        "name": "小起🍥 抑制剂重度依赖(",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2011121027326361600/HcnX5dAJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 69,
+          "following_count": 92,
+          "like_count": 67,
+          "listed_count": 0,
+          "media_count": 4,
+          "tweet_count": 494
+        },
+        "url": "",
+        "username": "X77291975",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

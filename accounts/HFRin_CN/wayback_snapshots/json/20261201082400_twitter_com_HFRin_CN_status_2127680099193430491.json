@@ -1,0 +1,246 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1723532985679704064",
+    "conversation_id": "2127487299898507588",
+    "created_at": "2026-12-01T08:24:00.000Z",
+    "display_text_range": [
+      12,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-01T09:24:00.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127680099193430491"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "973160701383491585",
+          "start": 0,
+          "username": "yuguo_aicn"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127680099193430491",
+    "in_reply_to_user_id": "973160701383491585",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127664621444313284",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@yuguo_aicn 说白了，纯炒作"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1723532985679704064",
+        "conversation_id": "2127487299898507588",
+        "created_at": "2026-12-01T08:24:00.000Z",
+        "display_text_range": [
+          12,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T09:24:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127680099193430491"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "973160701383491585",
+              "start": 0,
+              "username": "yuguo_aicn"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127680099193430491",
+        "in_reply_to_user_id": "973160701383491585",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127664621444313284",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@yuguo_aicn 说白了，纯炒作"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "973160701383491585",
+        "conversation_id": "2127487299898507588",
+        "created_at": "2026-12-01T07:22:30.000Z",
+        "display_text_range": [
+          10,
+          68
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T08:22:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127664621444313284"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1723532985679704064",
+              "start": 0,
+              "username": "HFRin_CN"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "x.com/yuguo_aicn/sta…",
+              "end": 68,
+              "expanded_url": "https://x.com/yuguo_aicn/status/2127662676293873787?a=LLI95dy4NDBwngY5h6w&s=20",
+              "start": 45,
+              "url": "https://t.co/vywCQ4jULg"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127664621444313284",
+        "in_reply_to_user_id": "1723532985679704064",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 71,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127662676293873787",
+            "type": "quoted"
+          },
+          {
+            "id": "2127487299898507588",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@HFRin_CN 智力测试而已，假的。某种形式上的反击吧，我感觉他现在很享受这种上帝视角https://t.co/vywCQ4jULg"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-12T02:47:55.000Z",
+        "description": "Oct 2007 | SCU | Computer Network major | 165cm/46kg | Network Operations | Huawei HCIE-Datacom | CISP certified (CNITSEC) \nHRT since 24.03.19✨\nOpen to friends",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "hfrin.com",
+                "end": 23,
+                "expanded_url": "https://www.hfrin.com/",
+                "start": 0,
+                "url": "https://t.co/N9WRdgcDlZ"
+              }
+            ]
+          }
+        },
+        "id": "1723532985679704064",
+        "is_identity_verified": false,
+        "location": "不明",
+        "most_recent_tweet_id": "2127680099193430491",
+        "name": "HFRin🍼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1723532985679704064/1795720558",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114715648920371200/m9lZGIvV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2589,
+          "following_count": 221,
+          "like_count": 2561,
+          "listed_count": 3,
+          "media_count": 513,
+          "tweet_count": 2983
+        },
+        "url": "https://t.co/N9WRdgcDlZ",
+        "username": "HFRin_CN",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-03-12T11:36:06.000Z",
+        "description": "在赛博空间里漫游",
+        "id": "973160701383491585",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127676167100731642",
+        "name": "雨果AI漫游",
+        "pinned_tweet_id": "2105181269198070206",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/973160701383491585/1795449082",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2124893574278090752/HL_Zt5WK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 769,
+          "following_count": 189,
+          "like_count": 961,
+          "listed_count": 2,
+          "media_count": 782,
+          "tweet_count": 2862
+        },
+        "url": "",
+        "username": "yuguo_aicn",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

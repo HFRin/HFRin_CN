@@ -1,0 +1,352 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1723532985679704064",
+    "conversation_id": "2115669714416419073",
+    "created_at": "2026-10-29T10:54:09.000Z",
+    "display_text_range": [
+      23,
+      30
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-29T11:54:09.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115759084121305158"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1934663702349017088",
+          "start": 0,
+          "username": "ally37to"
+        },
+        {
+          "end": 22,
+          "id": "1919396050336657408",
+          "start": 10,
+          "username": "Chiwa_Yuki2"
+        }
+      ]
+    },
+    "geo": {
+      "place_id": "c999e6a453e9ef72"
+    },
+    "id": "2115759084121305158",
+    "in_reply_to_user_id": "1934663702349017088",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115708881817186658",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ally37to @Chiwa_Yuki2 哇！还有工作站"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 829,
+        "media_key": "3_2115708850854866944",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVyB_YdasAAA6c_.jpg",
+        "width": 1125
+      }
+    ],
+    "places": [
+      {
+        "country": "North Korea",
+        "country_code": "KP",
+        "full_name": "North Korea",
+        "geo": {
+          "bbox": [
+            124.18079,
+            37.6036389,
+            130.6980295,
+            43.0115891
+          ],
+          "properties": {},
+          "type": "Feature"
+        },
+        "id": "c999e6a453e9ef72",
+        "name": "North Korea",
+        "place_type": "country"
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1723532985679704064",
+        "conversation_id": "2115669714416419073",
+        "created_at": "2026-10-29T10:54:09.000Z",
+        "display_text_range": [
+          23,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T11:54:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115759084121305158"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1934663702349017088",
+              "start": 0,
+              "username": "ally37to"
+            },
+            {
+              "end": 22,
+              "id": "1919396050336657408",
+              "start": 10,
+              "username": "Chiwa_Yuki2"
+            }
+          ]
+        },
+        "geo": {
+          "place_id": "c999e6a453e9ef72"
+        },
+        "id": "2115759084121305158",
+        "in_reply_to_user_id": "1934663702349017088",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115708881817186658",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ally37to @Chiwa_Yuki2 哇！还有工作站"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2115708850854866944"
+          ]
+        },
+        "author_id": "1934663702349017088",
+        "conversation_id": "2115669714416419073",
+        "created_at": "2026-10-29T07:34:40.000Z",
+        "display_text_range": [
+          13,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T08:34:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115708881817186658"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1919396050336657408",
+              "start": 0,
+              "username": "Chiwa_Yuki2"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/2pa290ajal",
+              "end": 41,
+              "expanded_url": "https://x.com/ally37to/status/2115708881817186658/photo/1",
+              "media_key": "3_2115708850854866944",
+              "start": 18,
+              "url": "https://t.co/2pa290ajal"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115708881817186658",
+        "in_reply_to_user_id": "1919396050336657408",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2115708850854866944"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4717,
+          "like_count": 20,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115669714416419073",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Chiwa_Yuki2 这样吗🤣 https://t.co/2pa290ajal"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-12T02:47:55.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "BT",
+              "full_name": "Bhutan",
+              "geo": {
+                "coordinates": [
+                  90.5,
+                  27.5
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "2007.10/准大二休学中/165-46kg/已有对象/欢迎扩列",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "hfrin.com",
+                "end": 23,
+                "expanded_url": "https://www.hfrin.com/",
+                "start": 0,
+                "url": "https://t.co/N9WRdgdbbx"
+              }
+            ]
+          }
+        },
+        "id": "1723532985679704064",
+        "is_identity_verified": false,
+        "location": "不明",
+        "most_recent_tweet_id": "2115759084121305158",
+        "name": "HFRin🍼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1723532985679704064/1773728873",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114715648920371200/m9lZGIvV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2602,
+          "following_count": 211,
+          "like_count": 2489,
+          "listed_count": 4,
+          "media_count": 490,
+          "tweet_count": 2881
+        },
+        "url": "https://t.co/N9WRdgdbbx",
+        "username": "HFRin_CN",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-06-16T17:25:59.000Z",
+        "description": "因你而在的故事。",
+        "id": "1934663702349017088",
+        "is_identity_verified": false,
+        "location": "Beijing/Tianjin, CN",
+        "most_recent_tweet_id": "2115728204031791318",
+        "name": "Ally",
+        "pinned_tweet_id": "2098769020900237539",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1934663702349017088/1787260514",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2074762557500633088/Vs0HWhgm_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 516,
+          "following_count": 88,
+          "like_count": 1085,
+          "listed_count": 1,
+          "media_count": 44,
+          "tweet_count": 563
+        },
+        "url": "",
+        "username": "ally37to",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-05-05T14:17:54.000Z",
+        "description": "普通男大\n目前在学习rust和pytorch，嵌入式\n正在努力活的更好\n互 fo 请 私信🐱\ntg ：https://t.co/wvljF2QGG6",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "t.me/basayuki",
+                "end": 74,
+                "expanded_url": "http://t.me/basayuki",
+                "start": 51,
+                "url": "https://t.co/wvljF2QGG6"
+              }
+            ]
+          }
+        },
+        "id": "1919396050336657408",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2115754935895704043",
+        "name": "ちわゆき",
+        "pinned_tweet_id": "2099176020217917580",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1919396050336657408/1788822739",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2097100683958988800/GiPBIMFW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1632,
+          "following_count": 1455,
+          "like_count": 5467,
+          "listed_count": 1,
+          "media_count": 195,
+          "tweet_count": 2093
+        },
+        "url": "",
+        "username": "Chiwa_Yuki2",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,214 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2054041874642690048",
+        "3_2054041875141779456",
+        "3_2054041874806214656"
+      ]
+    },
+    "author_id": "1723532985679704064",
+    "conversation_id": "2054041885547909563",
+    "created_at": "2026-05-12T03:32:02.000Z",
+    "edit_controls": {
+      "editable_until": "2026-05-12T04:32:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2054041885547909563"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/XOeE6d0XKk",
+          "end": 43,
+          "expanded_url": "https://x.com/HFRin_CN/status/2054041885547909563/photo/1",
+          "media_key": "3_2054041874642690048",
+          "start": 20,
+          "url": "https://t.co/XOeE6d0XKk"
+        },
+        {
+          "display_url": "pic.x.com/XOeE6d0XKk",
+          "end": 43,
+          "expanded_url": "https://x.com/HFRin_CN/status/2054041885547909563/photo/1",
+          "media_key": "3_2054041875141779456",
+          "start": 20,
+          "url": "https://t.co/XOeE6d0XKk"
+        },
+        {
+          "display_url": "pic.x.com/XOeE6d0XKk",
+          "end": 43,
+          "expanded_url": "https://x.com/HFRin_CN/status/2054041885547909563/photo/1",
+          "media_key": "3_2054041874806214656",
+          "start": 20,
+          "url": "https://t.co/XOeE6d0XKk"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2054041885547909563",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "我的淫纹外包装被医生贪污了呜呜呜🥺🥺🥺 https://t.co/XOeE6d0XKk"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2268,
+        "media_key": "3_2054041874642690048",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HIFsM8Pa4AANvM5.jpg",
+        "width": 1536
+      },
+      {
+        "height": 1920,
+        "media_key": "3_2054041875141779456",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HIFsM-GaYAAKlyH.jpg",
+        "width": 1080
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2054041874806214656",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HIFsM82aEAAzXVs.jpg",
+        "width": 922
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2054041874642690048",
+            "3_2054041875141779456",
+            "3_2054041874806214656"
+          ]
+        },
+        "author_id": "1723532985679704064",
+        "conversation_id": "2054041885547909563",
+        "created_at": "2026-05-12T03:32:02.000Z",
+        "edit_controls": {
+          "editable_until": "2026-05-12T04:32:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2054041885547909563"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/XOeE6d0XKk",
+              "end": 43,
+              "expanded_url": "https://x.com/HFRin_CN/status/2054041885547909563/photo/1",
+              "media_key": "3_2054041874642690048",
+              "start": 20,
+              "url": "https://t.co/XOeE6d0XKk"
+            },
+            {
+              "display_url": "pic.x.com/XOeE6d0XKk",
+              "end": 43,
+              "expanded_url": "https://x.com/HFRin_CN/status/2054041885547909563/photo/1",
+              "media_key": "3_2054041875141779456",
+              "start": 20,
+              "url": "https://t.co/XOeE6d0XKk"
+            },
+            {
+              "display_url": "pic.x.com/XOeE6d0XKk",
+              "end": 43,
+              "expanded_url": "https://x.com/HFRin_CN/status/2054041885547909563/photo/1",
+              "media_key": "3_2054041874806214656",
+              "start": 20,
+              "url": "https://t.co/XOeE6d0XKk"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2054041885547909563",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我的淫纹外包装被医生贪污了呜呜呜🥺🥺🥺 https://t.co/XOeE6d0XKk"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2023-11-12T02:47:55.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "BT",
+              "full_name": "Bhutan",
+              "geo": {
+                "coordinates": [
+                  90.5,
+                  27.5
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "2007.10/大一在读/165-46kg/已有对象/欢迎扩列",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "hfrin.com",
+                "end": 23,
+                "expanded_url": "https://www.hfrin.com/",
+                "start": 0,
+                "url": "https://t.co/N9WRdgdbbx"
+              }
+            ]
+          }
+        },
+        "id": "1723532985679704064",
+        "location": "不明",
+        "name": "HFRin🍼",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2052322043283259392/ncPV9icw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2599,
+          "following_count": 210,
+          "like_count": 2397,
+          "listed_count": 4,
+          "media_count": 445,
+          "tweet_count": 2718
+        },
+        "url": "https://t.co/N9WRdgdbbx",
+        "username": "HFRin_CN",
+        "verified": false
+      }
+    ]
+  }
+}

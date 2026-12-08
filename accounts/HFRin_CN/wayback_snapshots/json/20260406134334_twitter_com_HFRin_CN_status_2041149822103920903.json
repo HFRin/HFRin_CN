@@ -1,0 +1,186 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "7_2041149656919592960"
+      ]
+    },
+    "author_id": "1723532985679704064",
+    "conversation_id": "2041149822103920903",
+    "created_at": "2026-04-06T13:43:34.000Z",
+    "edit_controls": {
+      "editable_until": "2026-04-06T14:43:34.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2041149822103920903"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/mCY3j8Pge9",
+          "end": 35,
+          "expanded_url": "https://x.com/HFRin_CN/status/2041149822103920903/video/1",
+          "media_key": "7_2041149656919592960",
+          "start": 12,
+          "url": "https://t.co/mCY3j8Pge9"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2041149822103920903",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "愿得一人心，白首不分离 https://t.co/mCY3j8Pge9"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 20292,
+        "height": 720,
+        "media_key": "7_2041149656919592960",
+        "preview_image_url": "https://pbs.twimg.com/ext_tw_video_thumb/2041149656919592960/pu/img/oIJ2gmqUZDlsZBZ9.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/2041149656919592960/pu/vid/avc1/386x270/8Cn4JlxslRPKutjk.mp4?tag=12"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/2041149656919592960/pu/vid/avc1/514x360/7X_rRY1NaDJcSflz.mp4?tag=12"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/2041149656919592960/pu/vid/avc1/1030x720/x8nHfXjUTcWZhaZG.mp4?tag=12"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/ext_tw_video/2041149656919592960/pu/pl/Ys8KL1ANiK7lBIjW.m3u8?tag=12"
+          }
+        ],
+        "width": 1030
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "7_2041149656919592960"
+          ]
+        },
+        "author_id": "1723532985679704064",
+        "conversation_id": "2041149822103920903",
+        "created_at": "2026-04-06T13:43:34.000Z",
+        "edit_controls": {
+          "editable_until": "2026-04-06T14:43:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2041149822103920903"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/mCY3j8Pge9",
+              "end": 35,
+              "expanded_url": "https://x.com/HFRin_CN/status/2041149822103920903/video/1",
+              "media_key": "7_2041149656919592960",
+              "start": 12,
+              "url": "https://t.co/mCY3j8Pge9"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2041149822103920903",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "愿得一人心，白首不分离 https://t.co/mCY3j8Pge9"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2023-11-12T02:47:55.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "BT",
+              "full_name": "Bhutan",
+              "geo": {
+                "coordinates": [
+                  90.5,
+                  27.5
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "2007.10/大一在读/165-46kg/已有对象/欢迎扩列",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "hfrin.com",
+                "end": 23,
+                "expanded_url": "https://www.hfrin.com/",
+                "start": 0,
+                "url": "https://t.co/N9WRdgdbbx"
+              }
+            ]
+          }
+        },
+        "id": "1723532985679704064",
+        "location": "不明",
+        "name": "HFRin🍼",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2033783669253672963/8BATKIJH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2599,
+          "following_count": 210,
+          "like_count": 2350,
+          "listed_count": 4,
+          "media_count": 419,
+          "tweet_count": 2651
+        },
+        "url": "https://t.co/N9WRdgdbbx",
+        "username": "HFRin_CN",
+        "verified": false
+      }
+    ]
+  }
+}

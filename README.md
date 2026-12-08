@@ -1,31 +1,24 @@
-# HFRin_CN · 推文存档
+## @HFRin_CN 的推文存档
 
-基于 [Wayback Machine](https://web.archive.org) 的 X/Twitter 账号 **[@HFRin_CN](https://x.com/HFRin_CN)** 存档站。
+本仓库为 [@HFRin_CN](https://twitter.com/HFRin_CN) 的 Twitter/X 推文存档，
+通过 [Wayback Machine](https://web.archive.org) 抓取，使用 GitHub Pages 自动部署。
 
-存档源：`accounts/HFRin_CN/cdx_data.json` — 494 条 Wayback 快照 / 488 条独立推文，跨度 2026-03-17 → 2026-12-05。
+🔗 在线阅读：**https://HFRin.github.io/HFRin_CN/**
 
-HTML 快照、图片、视频、头像一并保存，可离线阅读。
+---
 
-- 存档工具：[sjshb57/IncandescenceArchiver](https://github.com/sjshb57/IncandescenceArchiver)（AGPL-3.0）
-- 站点地址：`https://hfrin.github.io/HFRin_CN/`
+### 爬取脚本
 
-## 首次建档
+存档由 [IncandescenceArchiver](https://github.com/sjshb57/IncandescenceArchiver) 自动抓取，
+基于 GitHub Actions 定期增量更新。
 
-Actions → 「**首次建档**」→ Run workflow（`since` 留空跑全量）。
+### 阅读器
 
-## 自动更新
+前端基于 [白炽阅读器 · IncandescenceReader](https://github.com/sjshb57/IncandescenceReader)。
 
-`update.yml` 已配置 `cron: '0 19 * * *'`，即每天北京时间 03:00 自动增量。
+---
 
-也可手动：Actions → 「**增量更新**」→ Run workflow；`only_index=true` 只重建索引，不抓取。
+> 内容版权归原作者所有，本仓库仅用于存档与纪念目的。
 
-## 结构
-
-```
-accounts/HFRin_CN/wayback_snapshots/
-  html/ json/ image/ video/ avatar/
-  profile.json    ← 昵称、简介、置顶，可手改
-  index.json      ← build-index 生成
-```
-
-存档内容版权归原作者所有，本仓库仅做数字保存。
+**本仓库 Fork 自 [sjshb57/IncandescenceArchiver](https://github.com/sjshb57/IncandescenceArchiver)，
+遵循上游项目 [AGPL-3.0](https://www.gnu.org/licenses/agpl-3.0.html) 开源协议。**

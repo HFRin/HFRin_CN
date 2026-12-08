@@ -1,0 +1,255 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1723532985679704064",
+    "conversation_id": "2127487299898507588",
+    "created_at": "2026-11-30T19:37:53.000Z",
+    "display_text_range": [
+      0,
+      41
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-30T20:37:53.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2127487299898507588"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2127487299898507588",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {
+        "hashtags": [
+          {
+            "end": 400,
+            "start": 393,
+            "tag": "AI人才流动"
+          },
+          {
+            "end": 411,
+            "start": 401,
+            "tag": "Anthropic"
+          },
+          {
+            "end": 417,
+            "start": 412,
+            "tag": "Kimi"
+          },
+          {
+            "end": 425,
+            "start": 418,
+            "tag": "Claude"
+          },
+          {
+            "end": 430,
+            "start": 426,
+            "tag": "唐飞虎"
+          },
+          {
+            "end": 436,
+            "start": 431,
+            "tag": "AI行业"
+          },
+          {
+            "end": 442,
+            "start": 437,
+            "tag": "中美AI"
+          },
+          {
+            "end": 446,
+            "start": 443,
+            "tag": "岛娘"
+          },
+          {
+            "end": 451,
+            "start": 447,
+            "tag": "跨性别"
+          },
+          {
+            "end": 456,
+            "start": 452,
+            "tag": "mtf"
+          },
+          {
+            "end": 463,
+            "start": 457,
+            "tag": "trans"
+          }
+        ]
+      },
+      "text": "关于岛娘加入Anthropic的消息，我个人目前更倾向谨慎看待。\n主要有两点存疑：\n一是时间线偏紧。11月27日左右才从Kimi离职，并公开转发招聘帖，到30日就出现“已确认加入”的报道。Anthropic常规招聘（含DevRel）通常需要多轮面试、背调与内部审批，三天内完成完整流程的可能性较低。更合理的情况或许是此前已在沟通，或目前仍可能处于offer/流程阶段，而非已正式入职。\n二是合规与背景审查。Anthropic对与中国相关实体有明确限制，且在外籍员工（尤其涉及敏感技术）的出口管制与安全审查上态度谨慎。哈工大背景的中国籍候选人进入这类公司并非不可能，但会增加审查环节和决策周期，与当前极快的消息传播节奏存在一定张力。\n目前公开信息主要来自当事人本人声明与中文媒体转述，Anthropic官方尚未有任何确认。在出现更独立的佐证前，建议先当作“未经官方证实的个人动态”来看。\n#AI人才流动 #Anthropic #Kimi #Claude #唐飞虎 #AI行业 #中美AI #岛娘 #跨性别 #mtf #trans"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "关于岛娘加入Anthropic的消息，我个人目前更倾向谨慎看待。\n主要有两点存疑："
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1723532985679704064",
+        "conversation_id": "2127487299898507588",
+        "created_at": "2026-11-30T19:37:53.000Z",
+        "display_text_range": [
+          0,
+          41
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T20:37:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127487299898507588"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2127487299898507588",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {
+            "hashtags": [
+              {
+                "end": 400,
+                "start": 393,
+                "tag": "AI人才流动"
+              },
+              {
+                "end": 411,
+                "start": 401,
+                "tag": "Anthropic"
+              },
+              {
+                "end": 417,
+                "start": 412,
+                "tag": "Kimi"
+              },
+              {
+                "end": 425,
+                "start": 418,
+                "tag": "Claude"
+              },
+              {
+                "end": 430,
+                "start": 426,
+                "tag": "唐飞虎"
+              },
+              {
+                "end": 436,
+                "start": 431,
+                "tag": "AI行业"
+              },
+              {
+                "end": 442,
+                "start": 437,
+                "tag": "中美AI"
+              },
+              {
+                "end": 446,
+                "start": 443,
+                "tag": "岛娘"
+              },
+              {
+                "end": 451,
+                "start": 447,
+                "tag": "跨性别"
+              },
+              {
+                "end": 456,
+                "start": 452,
+                "tag": "mtf"
+              },
+              {
+                "end": 463,
+                "start": 457,
+                "tag": "trans"
+              }
+            ]
+          },
+          "text": "关于岛娘加入Anthropic的消息，我个人目前更倾向谨慎看待。\n主要有两点存疑：\n一是时间线偏紧。11月27日左右才从Kimi离职，并公开转发招聘帖，到30日就出现“已确认加入”的报道。Anthropic常规招聘（含DevRel）通常需要多轮面试、背调与内部审批，三天内完成完整流程的可能性较低。更合理的情况或许是此前已在沟通，或目前仍可能处于offer/流程阶段，而非已正式入职。\n二是合规与背景审查。Anthropic对与中国相关实体有明确限制，且在外籍员工（尤其涉及敏感技术）的出口管制与安全审查上态度谨慎。哈工大背景的中国籍候选人进入这类公司并非不可能，但会增加审查环节和决策周期，与当前极快的消息传播节奏存在一定张力。\n目前公开信息主要来自当事人本人声明与中文媒体转述，Anthropic官方尚未有任何确认。在出现更独立的佐证前，建议先当作“未经官方证实的个人动态”来看。\n#AI人才流动 #Anthropic #Kimi #Claude #唐飞虎 #AI行业 #中美AI #岛娘 #跨性别 #mtf #trans"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "关于岛娘加入Anthropic的消息，我个人目前更倾向谨慎看待。\n主要有两点存疑："
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-12T02:47:55.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "BT",
+              "full_name": "Bhutan",
+              "geo": {
+                "coordinates": [
+                  90.5,
+                  27.5
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "Oct 2007 | SCU | Computer Network major | 165cm/46kg | Network Operations | Huawei HCIE-Datacom | CISP certified (CNITSEC) \nHRT since 24.03.19✨\nOpen to friends",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "hfrin.com",
+                "end": 23,
+                "expanded_url": "https://www.hfrin.com/",
+                "start": 0,
+                "url": "https://t.co/N9WRdgcDlZ"
+              }
+            ]
+          }
+        },
+        "id": "1723532985679704064",
+        "is_identity_verified": false,
+        "location": "不明",
+        "most_recent_tweet_id": "2127487299898507588",
+        "name": "HFRin🍼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1723532985679704064/1795720558",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114715648920371200/m9lZGIvV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2581,
+          "following_count": 220,
+          "like_count": 2552,
+          "listed_count": 3,
+          "media_count": 512,
+          "tweet_count": 2980
+        },
+        "url": "https://t.co/N9WRdgcDlZ",
+        "username": "HFRin_CN",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

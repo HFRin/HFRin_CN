@@ -1,0 +1,275 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2126215991122427904"
+      ]
+    },
+    "author_id": "1723532985679704064",
+    "conversation_id": "2126216004149957077",
+    "created_at": "2026-11-27T07:26:13.000Z",
+    "display_text_range": [
+      0,
+      78
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T08:26:13.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2126216004149957077"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/5uN7FyxAWS",
+          "end": 102,
+          "expanded_url": "https://x.com/HFRin_CN/status/2126216004149957077/photo/1",
+          "media_key": "3_2126215991122427904",
+          "start": 79,
+          "url": "https://t.co/5uN7FyxAWS"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126216004149957077",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2126215991122427904"
+      }
+    ],
+    "note_tweet": {
+      "entities": {
+        "hashtags": [
+          {
+            "end": 298,
+            "start": 295,
+            "tag": "跨圈"
+          },
+          {
+            "end": 303,
+            "start": 299,
+            "tag": "唐毓文"
+          },
+          {
+            "end": 307,
+            "start": 304,
+            "tag": "小岛"
+          },
+          {
+            "end": 311,
+            "start": 308,
+            "tag": "岛娘"
+          },
+          {
+            "end": 316,
+            "start": 312,
+            "tag": "mtf"
+          },
+          {
+            "end": 322,
+            "start": 317,
+            "tag": "各留一线"
+          },
+          {
+            "end": 329,
+            "start": 323,
+            "tag": "trans"
+          },
+          {
+            "end": 335,
+            "start": 330,
+            "tag": "点到为止"
+          }
+        ]
+      },
+      "text": "网上这些事看久了就会明白：小岛因为和唐毓文有过互动，就被跨圈拿出来拆解、站队，有人说框人，有人说炒作。可谁又不是在互联网上把自己想被看见的那一面包装出去呢？\n\n我以前和唐毓文在网上聊得其实不浅，那段时间确实觉得对方有些真实、有些可共情的地方。可后来才意识到，屏幕另一头终究只能看见对方愿意给你看的部分。再深的网聊，也只是两个人各自投射出来的人设在对话。\n\n人在网上相处，最好还是各留一线。不必急着把对方的全部底细挖出来，也不必急着给自己的过往交情下最终定义。毕竟，现实里大概率碰不到面，甚至连名字都记不住。把虚拟的包装当成必须较真的真人，最后耗的还是自己的情绪。\n\n各过各的，省点力气。\n\n#跨圈 #唐毓文 #小岛 #岛娘 #mtf #各留一线 #trans #点到为止"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "网上这些事看久了就会明白：小岛因为和唐毓文有过互动，就被跨圈拿出来拆解、站队，有人说框人，有人说炒作。可谁又不是在互联网上把自己想被看见的那一面包装出去呢？ https://t.co/5uN7FyxAWS"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 912,
+        "media_key": "3_2126215991122427904",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYHWLcKbgAABX0i.jpg",
+        "width": 912
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126215991122427904"
+          ]
+        },
+        "author_id": "1723532985679704064",
+        "conversation_id": "2126216004149957077",
+        "created_at": "2026-11-27T07:26:13.000Z",
+        "display_text_range": [
+          0,
+          78
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T08:26:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126216004149957077"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/5uN7FyxAWS",
+              "end": 102,
+              "expanded_url": "https://x.com/HFRin_CN/status/2126216004149957077/photo/1",
+              "media_key": "3_2126215991122427904",
+              "start": 79,
+              "url": "https://t.co/5uN7FyxAWS"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126216004149957077",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2126215991122427904"
+          }
+        ],
+        "note_tweet": {
+          "entities": {
+            "hashtags": [
+              {
+                "end": 298,
+                "start": 295,
+                "tag": "跨圈"
+              },
+              {
+                "end": 303,
+                "start": 299,
+                "tag": "唐毓文"
+              },
+              {
+                "end": 307,
+                "start": 304,
+                "tag": "小岛"
+              },
+              {
+                "end": 311,
+                "start": 308,
+                "tag": "岛娘"
+              },
+              {
+                "end": 316,
+                "start": 312,
+                "tag": "mtf"
+              },
+              {
+                "end": 322,
+                "start": 317,
+                "tag": "各留一线"
+              },
+              {
+                "end": 329,
+                "start": 323,
+                "tag": "trans"
+              },
+              {
+                "end": 335,
+                "start": 330,
+                "tag": "点到为止"
+              }
+            ]
+          },
+          "text": "网上这些事看久了就会明白：小岛因为和唐毓文有过互动，就被跨圈拿出来拆解、站队，有人说框人，有人说炒作。可谁又不是在互联网上把自己想被看见的那一面包装出去呢？\n\n我以前和唐毓文在网上聊得其实不浅，那段时间确实觉得对方有些真实、有些可共情的地方。可后来才意识到，屏幕另一头终究只能看见对方愿意给你看的部分。再深的网聊，也只是两个人各自投射出来的人设在对话。\n\n人在网上相处，最好还是各留一线。不必急着把对方的全部底细挖出来，也不必急着给自己的过往交情下最终定义。毕竟，现实里大概率碰不到面，甚至连名字都记不住。把虚拟的包装当成必须较真的真人，最后耗的还是自己的情绪。\n\n各过各的，省点力气。\n\n#跨圈 #唐毓文 #小岛 #岛娘 #mtf #各留一线 #trans #点到为止"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "网上这些事看久了就会明白：小岛因为和唐毓文有过互动，就被跨圈拿出来拆解、站队，有人说框人，有人说炒作。可谁又不是在互联网上把自己想被看见的那一面包装出去呢？ https://t.co/5uN7FyxAWS"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-12T02:47:55.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "BT",
+              "full_name": "Bhutan",
+              "geo": {
+                "coordinates": [
+                  90.5,
+                  27.5
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "Oct 2007 | SCU | Computer Network major | 165cm/46kg | Network Operations | Huawei HCIE-Datacom | CISP certified (CNITSEC) \nHRT since 24.03.19✨\nOpen to friends",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "hfrin.com",
+                "end": 23,
+                "expanded_url": "https://www.hfrin.com/",
+                "start": 0,
+                "url": "https://t.co/N9WRdgcDlZ"
+              }
+            ]
+          }
+        },
+        "id": "1723532985679704064",
+        "is_identity_verified": false,
+        "location": "不明",
+        "most_recent_tweet_id": "2126216004149957077",
+        "name": "HFRin🍼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1723532985679704064/1795720558",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114715648920371200/m9lZGIvV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2578,
+          "following_count": 219,
+          "like_count": 2533,
+          "listed_count": 4,
+          "media_count": 507,
+          "tweet_count": 2952
+        },
+        "url": "https://t.co/N9WRdgcDlZ",
+        "username": "HFRin_CN",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

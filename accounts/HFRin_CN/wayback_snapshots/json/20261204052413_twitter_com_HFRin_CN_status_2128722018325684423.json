@@ -1,0 +1,259 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1723532985679704064",
+    "conversation_id": "2128519629102542965",
+    "created_at": "2026-12-04T05:24:13.000Z",
+    "display_text_range": [
+      17,
+      27
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-04T06:24:13.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128722018325684423"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1911297149620625408",
+          "start": 0,
+          "username": "Miaocuijiao_OWO"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128722018325684423",
+    "in_reply_to_user_id": "1911297149620625408",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128555464904556815",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Miaocuijiao_OWO 收到😡已开始肌肉训练"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1723532985679704064",
+        "conversation_id": "2128519629102542965",
+        "created_at": "2026-12-04T05:24:13.000Z",
+        "display_text_range": [
+          17,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-04T06:24:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128722018325684423"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1911297149620625408",
+              "start": 0,
+              "username": "Miaocuijiao_OWO"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128722018325684423",
+        "in_reply_to_user_id": "1911297149620625408",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128555464904556815",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Miaocuijiao_OWO 收到😡已开始肌肉训练"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1911297149620625408",
+        "conversation_id": "2128519629102542965",
+        "created_at": "2026-12-03T18:22:24.000Z",
+        "display_text_range": [
+          10,
+          99
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T19:22:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128555464904556815"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1723532985679704064",
+              "start": 0,
+              "username": "HFRin_CN"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128555464904556815",
+        "in_reply_to_user_id": "1723532985679704064",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1215,
+          "like_count": 11,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128519629102542965",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@HFRin_CN 你踏马给我清醒一点，你是一名中国男人， 是世界上最崇高的群体，你正在被东亚去雄计划洗脑，你在用药物毁了自己的身体，自己的未来，你小子给我振作起来，立刻开始停用药物，并开始肌肉训练"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-12T02:47:55.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "BT",
+              "full_name": "Bhutan",
+              "geo": {
+                "coordinates": [
+                  90.5,
+                  27.5
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "Oct 2007 | SCU | Computer Network major | 165cm/46kg | Network Operations | Huawei HCIE-Datacom | CISP certified (CNITSEC) \nHRT since 24.03.19✨\nOpen to friends",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "hfrin.com",
+                "end": 23,
+                "expanded_url": "https://www.hfrin.com/",
+                "start": 0,
+                "url": "https://t.co/N9WRdgcDlZ"
+              }
+            ]
+          }
+        },
+        "id": "1723532985679704064",
+        "is_identity_verified": false,
+        "location": "不明",
+        "most_recent_tweet_id": "2128722018325684423",
+        "name": "HFRin🍼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1723532985679704064/1795720558",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114715648920371200/m9lZGIvV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2599,
+          "following_count": 221,
+          "like_count": 2584,
+          "listed_count": 3,
+          "media_count": 515,
+          "tweet_count": 2994
+        },
+        "url": "https://t.co/N9WRdgcDlZ",
+        "username": "HFRin_CN",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-04-13T05:55:33.000Z",
+        "description": "我们无法选择与生俱来的部分，但可以温柔地成为自己🍭\n04/在校大学生/含糖顺男/喜欢梗图/不o不割\n大证日期2026.5.6 \n看见私信会回 可以帮忙下单泰补\n我们现在是什么关系：@blasf_zaicek",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 103,
+                "start": 90,
+                "username": "blasf_zaicek"
+              }
+            ]
+          }
+        },
+        "id": "1911297149620625408",
+        "is_identity_verified": false,
+        "location": "500m",
+        "most_recent_tweet_id": "2128555564225679431",
+        "name": "戊巴比妥🦊",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1911297149620625408/1796007267",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2062876480225652736/Aq29gHlI_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 73,
+          "following_count": 141,
+          "like_count": 4457,
+          "listed_count": 0,
+          "media_count": 12,
+          "tweet_count": 232
+        },
+        "url": "",
+        "username": "Miaocuijiao_OWO",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

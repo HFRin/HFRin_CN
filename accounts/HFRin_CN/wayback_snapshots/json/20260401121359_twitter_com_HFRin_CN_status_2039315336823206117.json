@@ -1,0 +1,202 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2039315264039440384",
+        "3_2039315263812993024"
+      ]
+    },
+    "author_id": "1723532985679704064",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+          "id": "1557696888568045569",
+          "name": "Food & Beverage Business"
+        }
+      }
+    ],
+    "conversation_id": "2039315336823206117",
+    "created_at": "2026-04-01T12:13:59.000Z",
+    "edit_controls": {
+      "editable_until": "2026-04-01T13:13:59.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2039315336823206117"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/fNdqJsRf0V",
+          "end": 40,
+          "expanded_url": "https://x.com/HFRin_CN/status/2039315336823206117/photo/1",
+          "media_key": "3_2039315264039440384",
+          "start": 17,
+          "url": "https://t.co/fNdqJsRf0V"
+        },
+        {
+          "display_url": "pic.x.com/fNdqJsRf0V",
+          "end": 40,
+          "expanded_url": "https://x.com/HFRin_CN/status/2039315336823206117/photo/1",
+          "media_key": "3_2039315263812993024",
+          "start": 17,
+          "url": "https://t.co/fNdqJsRf0V"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2039315336823206117",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "父母打牌我吃饭，日子越来越有盼😋 https://t.co/fNdqJsRf0V"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 922,
+        "media_key": "3_2039315264039440384",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HE0abYoaUAADrpD.jpg",
+        "width": 2048
+      },
+      {
+        "height": 1756,
+        "media_key": "3_2039315263812993024",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HE0abXybAAAofdM.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2039315264039440384",
+            "3_2039315263812993024"
+          ]
+        },
+        "author_id": "1723532985679704064",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2039315336823206117",
+        "created_at": "2026-04-01T12:13:59.000Z",
+        "edit_controls": {
+          "editable_until": "2026-04-01T13:13:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2039315336823206117"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/fNdqJsRf0V",
+              "end": 40,
+              "expanded_url": "https://x.com/HFRin_CN/status/2039315336823206117/photo/1",
+              "media_key": "3_2039315264039440384",
+              "start": 17,
+              "url": "https://t.co/fNdqJsRf0V"
+            },
+            {
+              "display_url": "pic.x.com/fNdqJsRf0V",
+              "end": 40,
+              "expanded_url": "https://x.com/HFRin_CN/status/2039315336823206117/photo/1",
+              "media_key": "3_2039315263812993024",
+              "start": 17,
+              "url": "https://t.co/fNdqJsRf0V"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2039315336823206117",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "父母打牌我吃饭，日子越来越有盼😋 https://t.co/fNdqJsRf0V"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2023-11-12T02:47:55.000Z",
+        "description": "2007.10/大一在读/165-46kg/已有对象/欢迎扩列",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "hfrin.com",
+                "end": 23,
+                "expanded_url": "https://www.hfrin.com/",
+                "start": 0,
+                "url": "https://t.co/N9WRdgdbbx"
+              }
+            ]
+          }
+        },
+        "id": "1723532985679704064",
+        "location": "不明",
+        "name": "HFRin🍼",
+        "pinned_tweet_id": "2033792619210514680",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2033783669253672963/8BATKIJH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2615,
+          "following_count": 210,
+          "like_count": 2334,
+          "listed_count": 4,
+          "media_count": 410,
+          "tweet_count": 2634
+        },
+        "url": "https://t.co/N9WRdgdbbx",
+        "username": "HFRin_CN",
+        "verified": false
+      }
+    ]
+  }
+}

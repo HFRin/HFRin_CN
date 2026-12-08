@@ -1,0 +1,269 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2041119788668522496",
+        "3_2041119797904289792",
+        "3_2041119793005363200",
+        "3_2041119793135439872"
+      ]
+    },
+    "author_id": "1723532985679704064",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+          "id": "1557696888568045569",
+          "name": "Food & Beverage Business"
+        }
+      }
+    ],
+    "conversation_id": "2041119803012952188",
+    "created_at": "2026-04-06T11:44:17.000Z",
+    "edit_controls": {
+      "editable_until": "2026-04-06T12:44:17.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2041119803012952188"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/vU371ZKBn2",
+          "end": 40,
+          "expanded_url": "https://x.com/HFRin_CN/status/2041119803012952188/photo/1",
+          "media_key": "3_2041119788668522496",
+          "start": 17,
+          "url": "https://t.co/vU371ZKBn2"
+        },
+        {
+          "display_url": "pic.x.com/vU371ZKBn2",
+          "end": 40,
+          "expanded_url": "https://x.com/HFRin_CN/status/2041119803012952188/photo/1",
+          "media_key": "3_2041119797904289792",
+          "start": 17,
+          "url": "https://t.co/vU371ZKBn2"
+        },
+        {
+          "display_url": "pic.x.com/vU371ZKBn2",
+          "end": 40,
+          "expanded_url": "https://x.com/HFRin_CN/status/2041119803012952188/photo/1",
+          "media_key": "3_2041119793005363200",
+          "start": 17,
+          "url": "https://t.co/vU371ZKBn2"
+        },
+        {
+          "display_url": "pic.x.com/vU371ZKBn2",
+          "end": 40,
+          "expanded_url": "https://x.com/HFRin_CN/status/2041119803012952188/photo/1",
+          "media_key": "3_2041119793135439872",
+          "start": 17,
+          "url": "https://t.co/vU371ZKBn2"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2041119803012952188",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "回学校了，直接依旧吃！吃！吃！😋 https://t.co/vU371ZKBn2"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1756,
+        "media_key": "3_2041119788668522496",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HFODoiubkAAsJj0.jpg",
+        "width": 2048
+      },
+      {
+        "height": 2268,
+        "media_key": "3_2041119797904289792",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HFODpFIaMAAZGBm.jpg",
+        "width": 1536
+      },
+      {
+        "height": 2268,
+        "media_key": "3_2041119793005363200",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HFODoy4agAAohX9.jpg",
+        "width": 1536
+      },
+      {
+        "height": 2260,
+        "media_key": "3_2041119793135439872",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HFODozXbUAATB8R.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2041119788668522496",
+            "3_2041119797904289792",
+            "3_2041119793005363200",
+            "3_2041119793135439872"
+          ]
+        },
+        "author_id": "1723532985679704064",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2041119803012952188",
+        "created_at": "2026-04-06T11:44:17.000Z",
+        "edit_controls": {
+          "editable_until": "2026-04-06T12:44:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2041119803012952188"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/vU371ZKBn2",
+              "end": 40,
+              "expanded_url": "https://x.com/HFRin_CN/status/2041119803012952188/photo/1",
+              "media_key": "3_2041119788668522496",
+              "start": 17,
+              "url": "https://t.co/vU371ZKBn2"
+            },
+            {
+              "display_url": "pic.x.com/vU371ZKBn2",
+              "end": 40,
+              "expanded_url": "https://x.com/HFRin_CN/status/2041119803012952188/photo/1",
+              "media_key": "3_2041119797904289792",
+              "start": 17,
+              "url": "https://t.co/vU371ZKBn2"
+            },
+            {
+              "display_url": "pic.x.com/vU371ZKBn2",
+              "end": 40,
+              "expanded_url": "https://x.com/HFRin_CN/status/2041119803012952188/photo/1",
+              "media_key": "3_2041119793005363200",
+              "start": 17,
+              "url": "https://t.co/vU371ZKBn2"
+            },
+            {
+              "display_url": "pic.x.com/vU371ZKBn2",
+              "end": 40,
+              "expanded_url": "https://x.com/HFRin_CN/status/2041119803012952188/photo/1",
+              "media_key": "3_2041119793135439872",
+              "start": 17,
+              "url": "https://t.co/vU371ZKBn2"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2041119803012952188",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "回学校了，直接依旧吃！吃！吃！😋 https://t.co/vU371ZKBn2"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2023-11-12T02:47:55.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "BT",
+              "full_name": "Bhutan",
+              "geo": {
+                "coordinates": [
+                  90.5,
+                  27.5
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "2007.10/大一在读/165-46kg/已有对象/欢迎扩列",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "hfrin.com",
+                "end": 23,
+                "expanded_url": "https://www.hfrin.com/",
+                "start": 0,
+                "url": "https://t.co/N9WRdgdbbx"
+              }
+            ]
+          }
+        },
+        "id": "1723532985679704064",
+        "location": "不明",
+        "name": "HFRin🍼",
+        "pinned_tweet_id": "2033792619210514680",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2033783669253672963/8BATKIJH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2598,
+          "following_count": 210,
+          "like_count": 2349,
+          "listed_count": 4,
+          "media_count": 418,
+          "tweet_count": 2650
+        },
+        "url": "https://t.co/N9WRdgdbbx",
+        "username": "HFRin_CN",
+        "verified": false
+      }
+    ]
+  }
+}

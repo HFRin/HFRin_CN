@@ -1,0 +1,222 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1723532985679704064",
+    "conversation_id": "2043212322039382332",
+    "created_at": "2026-04-13T02:34:17.000Z",
+    "edit_controls": {
+      "editable_until": "2026-04-13T03:34:17.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2043518102932209974"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "1952096601222320128",
+          "start": 0,
+          "username": "guazQAQ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2043518102932209974",
+    "in_reply_to_user_id": "1952096601222320128",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2043361591165694134",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@guazQAQ 嗷嗷嗷嗷嗷嗷嗷嗷嗷嗷嗷嗷嗷嗷"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1723532985679704064",
+        "conversation_id": "2043212322039382332",
+        "created_at": "2026-04-13T02:34:17.000Z",
+        "edit_controls": {
+          "editable_until": "2026-04-13T03:34:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2043518102932209974"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1952096601222320128",
+              "start": 0,
+              "username": "guazQAQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2043518102932209974",
+        "in_reply_to_user_id": "1952096601222320128",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2043361591165694134",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@guazQAQ 嗷嗷嗷嗷嗷嗷嗷嗷嗷嗷嗷嗷嗷嗷"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1952096601222320128",
+        "conversation_id": "2043212322039382332",
+        "created_at": "2026-04-12T16:12:21.000Z",
+        "edit_controls": {
+          "editable_until": "2026-04-12T17:12:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2043361591165694134"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1723532985679704064",
+              "start": 0,
+              "username": "HFRin_CN"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2043361591165694134",
+        "in_reply_to_user_id": "1723532985679704064",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 5,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2043212322039382332",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@HFRin_CN 嗷嗷嗷嗷嗷嗷嗷嗷嗷"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2023-11-12T02:47:55.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "BT",
+              "full_name": "Bhutan",
+              "geo": {
+                "coordinates": [
+                  90.5,
+                  27.5
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "2007.10/大一在读/165-46kg/已有对象/欢迎扩列",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "hfrin.com",
+                "end": 23,
+                "expanded_url": "https://www.hfrin.com/",
+                "start": 0,
+                "url": "https://t.co/N9WRdgdbbx"
+              }
+            ]
+          }
+        },
+        "id": "1723532985679704064",
+        "location": "不明",
+        "name": "HFRin🍼",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2033783669253672963/8BATKIJH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2554,
+          "following_count": 208,
+          "like_count": 2368,
+          "listed_count": 4,
+          "media_count": 428,
+          "tweet_count": 2673
+        },
+        "url": "https://t.co/N9WRdgdbbx",
+        "username": "HFRin_CN",
+        "verified": false
+      },
+      {
+        "created_at": "2025-08-03T19:58:04.000Z",
+        "description": "广西南宁，MTF，ISFP，173cm，59kg。可能是brat，可能有点sub属性，仅靠游玩cs2就可以支撑精神状态正常\n你没有资格替从前的自己原谅任何人",
+        "id": "1952096601222320128",
+        "location": "dust2",
+        "name": "guazQAQ🍥",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1985332980483751937/QKJ9zsG0_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 377,
+          "following_count": 280,
+          "like_count": 801,
+          "listed_count": 3,
+          "media_count": 15,
+          "tweet_count": 499
+        },
+        "username": "guazQAQ",
+        "verified": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,279 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2087181726959468544"
+      ]
+    },
+    "author_id": "1723532985679704064",
+    "conversation_id": "2087181826561552702",
+    "created_at": "2026-08-11T14:18:20.000Z",
+    "display_text_range": [
+      0,
+      4
+    ],
+    "edit_controls": {
+      "editable_until": "2026-08-11T15:18:20.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2087181826561552702"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/APbR53EPTK",
+          "end": 28,
+          "expanded_url": "https://x.com/HFRin_CN/status/2087181826561552702/photo/1",
+          "media_key": "3_2087181726959468544",
+          "start": 5,
+          "url": "https://t.co/APbR53EPTK"
+        },
+        {
+          "display_url": "x.com/HFRin_CN/statu…",
+          "end": 52,
+          "expanded_url": "https://twitter.com/HFRin_CN/status/2087181114494583124",
+          "start": 29,
+          "url": "https://t.co/5LgLEWoUKi"
+        }
+      ]
+    },
+    "geo": {
+      "place_id": "c999e6a453e9ef72"
+    },
+    "id": "2087181826561552702",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2087181726959468544"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2087181114494583124",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "还有高手 https://t.co/APbR53EPTK https://t.co/5LgLEWoUKi"
+  },
+  "errors": [
+    {
+      "detail": "Could not find place with geo.place_id: [c999e6a453e9ef72].",
+      "parameter": "geo.place_id",
+      "resource_id": "c999e6a453e9ef72",
+      "resource_type": "place",
+      "title": "Not Found Error",
+      "type": "https://api.twitter.com/2/problems/resource-not-found",
+      "value": "c999e6a453e9ef72"
+    }
+  ],
+  "includes": {
+    "media": [
+      {
+        "height": 2800,
+        "media_key": "3_2087181726959468544",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HPcouOkbAAAh0cu.jpg",
+        "width": 1260
+      },
+      {
+        "height": 2800,
+        "media_key": "3_2087181099067904001",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HPcoJrfaEAE2QBP.jpg",
+        "width": 1260
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2087181726959468544"
+          ]
+        },
+        "author_id": "1723532985679704064",
+        "conversation_id": "2087181826561552702",
+        "created_at": "2026-08-11T14:18:20.000Z",
+        "display_text_range": [
+          0,
+          4
+        ],
+        "edit_controls": {
+          "editable_until": "2026-08-11T15:18:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2087181826561552702"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/APbR53EPTK",
+              "end": 28,
+              "expanded_url": "https://x.com/HFRin_CN/status/2087181826561552702/photo/1",
+              "media_key": "3_2087181726959468544",
+              "start": 5,
+              "url": "https://t.co/APbR53EPTK"
+            },
+            {
+              "display_url": "x.com/HFRin_CN/statu…",
+              "end": 52,
+              "expanded_url": "https://twitter.com/HFRin_CN/status/2087181114494583124",
+              "start": 29,
+              "url": "https://t.co/5LgLEWoUKi"
+            }
+          ]
+        },
+        "geo": {
+          "place_id": "c999e6a453e9ef72"
+        },
+        "id": "2087181826561552702",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2087181726959468544"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2087181114494583124",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "还有高手 https://t.co/APbR53EPTK https://t.co/5LgLEWoUKi"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2087181099067904001"
+          ]
+        },
+        "author_id": "1723532985679704064",
+        "conversation_id": "2087181114494583124",
+        "created_at": "2026-08-11T14:15:30.000Z",
+        "display_text_range": [
+          0,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-08-11T15:15:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2087181114494583124"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/b48ZZ4ptXm",
+              "end": 37,
+              "expanded_url": "https://x.com/HFRin_CN/status/2087181114494583124/photo/1",
+              "media_key": "3_2087181099067904001",
+              "start": 14,
+              "url": "https://t.co/b48ZZ4ptXm"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2087181114494583124",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2087181099067904001"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 7,
+          "like_count": 1,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "666，抖音审核想吃子弹了 https://t.co/b48ZZ4ptXm"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-12T02:47:55.000Z",
+        "description": "2007.10/大一在读/165-46kg/已有对象/欢迎扩列",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "hfrin.com",
+                "end": 23,
+                "expanded_url": "https://www.hfrin.com/",
+                "start": 0,
+                "url": "https://t.co/N9WRdgdbbx"
+              }
+            ]
+          }
+        },
+        "id": "1723532985679704064",
+        "is_identity_verified": false,
+        "location": "不明",
+        "most_recent_tweet_id": "2087181826561552702",
+        "name": "HFRin🍼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1723532985679704064/1773728873",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2052322043283259392/ncPV9icw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2564,
+          "following_count": 212,
+          "like_count": 2453,
+          "listed_count": 3,
+          "media_count": 472,
+          "tweet_count": 2797
+        },
+        "url": "https://t.co/N9WRdgdbbx",
+        "username": "HFRin_CN",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

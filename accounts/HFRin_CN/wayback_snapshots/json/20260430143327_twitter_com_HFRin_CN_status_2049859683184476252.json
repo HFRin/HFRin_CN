@@ -1,0 +1,207 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1723532985679704064",
+    "conversation_id": "2049858697497882897",
+    "created_at": "2026-04-30T14:33:27.000Z",
+    "edit_controls": {
+      "editable_until": "2026-04-30T15:33:27.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2049859683184476252"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1934663702349017088",
+          "start": 0,
+          "username": "cline251425"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2049859683184476252",
+    "in_reply_to_user_id": "1934663702349017088",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2049858697497882897",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@cline251425 好有道理（似懂非懂）"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1723532985679704064",
+        "conversation_id": "2049858697497882897",
+        "created_at": "2026-04-30T14:33:27.000Z",
+        "edit_controls": {
+          "editable_until": "2026-04-30T15:33:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2049859683184476252"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1934663702349017088",
+              "start": 0,
+              "username": "cline251425"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2049859683184476252",
+        "in_reply_to_user_id": "1934663702349017088",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2049858697497882897",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@cline251425 好有道理（似懂非懂）"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1934663702349017088",
+        "conversation_id": "2049858697497882897",
+        "created_at": "2026-04-30T14:29:32.000Z",
+        "edit_controls": {
+          "editable_until": "2026-04-30T15:29:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2049858697497882897"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2049858697497882897",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "致所有人：\n要有价值，这就是答案。\n你们应该前进而非自艾，应该拥抱而非仇视，应该思考而非盲目。\n事情从来都是一分为二，全面的视角才是开放，片面只是封闭。\n往前走，别回头。\n我要离开你们了，去追求我的价值，如果没回来，那就再见。\n去听一首歌吧，最好是纯音乐。\n不要挂念，这就是终点。"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2023-11-12T02:47:55.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "BT",
+              "full_name": "Bhutan",
+              "geo": {
+                "coordinates": [
+                  90.5,
+                  27.5
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "2007.10/大一在读/165-46kg/已有对象/欢迎扩列",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "hfrin.com",
+                "end": 23,
+                "expanded_url": "https://www.hfrin.com/",
+                "start": 0,
+                "url": "https://t.co/N9WRdgdbbx"
+              }
+            ]
+          }
+        },
+        "id": "1723532985679704064",
+        "location": "不明",
+        "name": "HFRin🍼",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2033783669253672963/8BATKIJH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2602,
+          "following_count": 209,
+          "like_count": 2386,
+          "listed_count": 4,
+          "media_count": 439,
+          "tweet_count": 2698
+        },
+        "url": "https://t.co/N9WRdgdbbx",
+        "username": "HFRin_CN",
+        "verified": false
+      },
+      {
+        "created_at": "2025-06-16T17:25:59.000Z",
+        "description": "要有价值，这就是答案。",
+        "id": "1934663702349017088",
+        "location": "Beijing&Tianjin",
+        "name": "4kDe",
+        "pinned_tweet_id": "2030884234924302582",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2032483633286840320/qQtczhZq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 68,
+          "following_count": 34,
+          "like_count": 33,
+          "listed_count": 0,
+          "media_count": 14,
+          "tweet_count": 66
+        },
+        "username": "cline251425",
+        "verified": false
+      }
+    ]
+  }
+}

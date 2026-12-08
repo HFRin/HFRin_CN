@@ -1,0 +1,282 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1723532985679704064",
+    "conversation_id": "2049437749007278351",
+    "created_at": "2026-04-30T14:29:24.000Z",
+    "edit_controls": {
+      "editable_until": "2026-04-30T15:29:24.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2049858661535940819"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2032715306632884224",
+          "start": 0,
+          "username": "omgnowihave"
+        },
+        {
+          "end": 26,
+          "id": "1766644305660420096",
+          "start": 13,
+          "username": "suikachanqwq"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2049858661535940819",
+    "in_reply_to_user_id": "2032715306632884224",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2049437749007278351",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@omgnowihave @suikachanqwq 我也要成为药娘吗"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1723532985679704064",
+        "conversation_id": "2049437749007278351",
+        "created_at": "2026-04-30T14:29:24.000Z",
+        "edit_controls": {
+          "editable_until": "2026-04-30T15:29:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2049858661535940819"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2032715306632884224",
+              "start": 0,
+              "username": "omgnowihave"
+            },
+            {
+              "end": 26,
+              "id": "1766644305660420096",
+              "start": 13,
+              "username": "suikachanqwq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2049858661535940819",
+        "in_reply_to_user_id": "2032715306632884224",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2049437749007278351",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@omgnowihave @suikachanqwq 我也要成为药娘吗"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2032715306632884224",
+        "conversation_id": "2049437749007278351",
+        "created_at": "2026-04-29T10:36:50.000Z",
+        "edit_controls": {
+          "editable_until": "2026-04-29T11:36:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2049437749007278351"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2049437749007278351",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 31,
+          "impression_count": 23890,
+          "like_count": 348,
+          "quote_count": 4,
+          "reply_count": 56,
+          "retweet_count": 25
+        },
+        "reply_settings": "everyone",
+        "text": "安装推特-&gt;刷到药娘-&gt;理解药娘-&gt;加入药娘-&gt;成为药娘"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2023-11-12T02:47:55.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "BT",
+              "full_name": "Bhutan",
+              "geo": {
+                "coordinates": [
+                  90.5,
+                  27.5
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "2007.10/大一在读/165-46kg/已有对象/欢迎扩列",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "hfrin.com",
+                "end": 23,
+                "expanded_url": "https://www.hfrin.com/",
+                "start": 0,
+                "url": "https://t.co/N9WRdgdbbx"
+              }
+            ]
+          }
+        },
+        "id": "1723532985679704064",
+        "location": "不明",
+        "name": "HFRin🍼",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2033783669253672963/8BATKIJH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2602,
+          "following_count": 208,
+          "like_count": 2381,
+          "listed_count": 4,
+          "media_count": 438,
+          "tweet_count": 2694
+        },
+        "url": "https://t.co/N9WRdgdbbx",
+        "username": "HFRin_CN",
+        "verified": false
+      },
+      {
+        "created_at": "2026-03-14T07:08:06.000Z",
+        "description": "2009/12/24 | 座标🇹🇼台中 | 炸柜王 | \n 旧帐号 @omgnowihavefish（被冻结了）\n@xiohunggu251015(被删了）",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 34,
+                "username": "omgnowihavefish"
+              },
+              {
+                "end": 73,
+                "start": 57,
+                "username": "xiohunggu251015"
+              }
+            ]
+          }
+        },
+        "id": "2032715306632884224",
+        "name": "黄瓜🍥",
+        "pinned_tweet_id": "2044992333293490310",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2032716573929340928/3UpIyBpY_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1332,
+          "following_count": 749,
+          "like_count": 5357,
+          "listed_count": 2,
+          "media_count": 299,
+          "tweet_count": 1389
+        },
+        "username": "omgnowihave",
+        "verified": false
+      },
+      {
+        "created_at": "2024-03-10T01:56:57.000Z",
+        "description": "歡迎您乘坐「古井貢酒·年份原漿」冠名的品牌列車，本次列車全列禁煙。下一站，上海虹橋站。\n精̴̢̪̾͊̄神̵̘͍͛不̸̥̞̰̉̋́穩̶̼̲͒定̵̳̑͘\n高一/🏳️‍⚧️MtF/上海\n🍥114.09.30/🍰98.12.22/家長否定黨/181/斷糖/撮り鉄\n是 @xshxXXXXXXX 和@Yyyyy_pog的女兒",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 142,
+                "start": 130,
+                "username": "xshxXXXXXXX"
+              },
+              {
+                "end": 154,
+                "start": 144,
+                "username": "Yyyyy_pog"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "naenara.com.kp",
+                "end": 23,
+                "expanded_url": "http://naenara.com.kp",
+                "start": 0,
+                "url": "https://t.co/iBBruXvmT7"
+              }
+            ]
+          }
+        },
+        "id": "1766644305660420096",
+        "location": "中國鐵路上海局集團有限公司",
+        "name": "すいかちゃん🏳️‍⚧️🍥",
+        "pinned_tweet_id": "2020799650144415825",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2040622993647550464/tyymAl98_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1676,
+          "following_count": 1796,
+          "like_count": 14850,
+          "listed_count": 4,
+          "media_count": 384,
+          "tweet_count": 7899
+        },
+        "url": "https://t.co/iBBruXvmT7",
+        "username": "suikachanqwq",
+        "verified": false
+      }
+    ]
+  }
+}

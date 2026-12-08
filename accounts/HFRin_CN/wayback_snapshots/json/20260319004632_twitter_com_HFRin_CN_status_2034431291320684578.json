@@ -1,0 +1,148 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2034431275172495360"
+      ]
+    },
+    "author_id": "1723532985679704064",
+    "conversation_id": "2034431291320684578",
+    "created_at": "2026-03-19T00:46:32.000Z",
+    "edit_controls": {
+      "editable_until": "2026-03-19T01:46:32.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2034431291320684578"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/kYLGurw0Vd",
+          "end": 53,
+          "expanded_url": "https://x.com/HFRin_CN/status/2034431291320684578/photo/1",
+          "media_key": "3_2034431275172495360",
+          "start": 30,
+          "url": "https://t.co/kYLGurw0Vd"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2034431291320684578",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 1,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "今年学校里出现的新咪，白白胖胖的，应该不是野猫🐱\n可爱捏🥰 https://t.co/kYLGurw0Vd"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1522,
+        "media_key": "3_2034431275172495360",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HDvAd0SaAAAEslK.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2034431275172495360"
+          ]
+        },
+        "author_id": "1723532985679704064",
+        "conversation_id": "2034431291320684578",
+        "created_at": "2026-03-19T00:46:32.000Z",
+        "edit_controls": {
+          "editable_until": "2026-03-19T01:46:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2034431291320684578"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/kYLGurw0Vd",
+              "end": 53,
+              "expanded_url": "https://x.com/HFRin_CN/status/2034431291320684578/photo/1",
+              "media_key": "3_2034431275172495360",
+              "start": 30,
+              "url": "https://t.co/kYLGurw0Vd"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2034431291320684578",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "今年学校里出现的新咪，白白胖胖的，应该不是野猫🐱\n可爱捏🥰 https://t.co/kYLGurw0Vd"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2023-11-12T02:47:55.000Z",
+        "description": "2007.10/大一在读/165-46kg/已有对象/欢迎扩列",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "hfrin.com",
+                "end": 23,
+                "expanded_url": "https://www.hfrin.com/",
+                "start": 0,
+                "url": "https://t.co/N9WRdgdbbx"
+              }
+            ]
+          }
+        },
+        "id": "1723532985679704064",
+        "location": "不明",
+        "name": "HFRin🍼",
+        "pinned_tweet_id": "2033792619210514680",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2033783669253672963/8BATKIJH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2629,
+          "following_count": 205,
+          "like_count": 2187,
+          "listed_count": 4,
+          "media_count": 384,
+          "tweet_count": 2537
+        },
+        "url": "https://t.co/N9WRdgdbbx",
+        "username": "HFRin_CN",
+        "verified": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,287 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1723532985679704064",
+    "conversation_id": "2126281192425283657",
+    "created_at": "2026-11-27T11:45:15.000Z",
+    "display_text_range": [
+      0,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T12:45:15.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2126281192425283657"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/__fanqie__/sta…",
+          "end": 40,
+          "expanded_url": "https://twitter.com/__fanqie__/status/2126261503753859394",
+          "start": 17,
+          "url": "https://t.co/ZMXIhSB57i"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126281192425283657",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126261503753859394",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "依旧底层互相厮杀，公司美美脱责🤓 https://t.co/ZMXIhSB57i"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1920,
+        "media_key": "3_2126261501568733184",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYH_kfyX0AA5Zpb.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1723532985679704064",
+        "conversation_id": "2126281192425283657",
+        "created_at": "2026-11-27T11:45:15.000Z",
+        "display_text_range": [
+          0,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T12:45:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126281192425283657"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/__fanqie__/sta…",
+              "end": 40,
+              "expanded_url": "https://twitter.com/__fanqie__/status/2126261503753859394",
+              "start": 17,
+              "url": "https://t.co/ZMXIhSB57i"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126281192425283657",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126261503753859394",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "依旧底层互相厮杀，公司美美脱责🤓 https://t.co/ZMXIhSB57i"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126261501568733184"
+          ]
+        },
+        "author_id": "1756909109788753920",
+        "conversation_id": "2126261503753859394",
+        "created_at": "2026-11-27T10:27:01.000Z",
+        "display_text_range": [
+          0,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T11:27:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126261503753859394"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/XaGJu007Qq",
+              "end": 50,
+              "expanded_url": "https://x.com/__fanqie__/status/2126261503753859394/photo/1",
+              "media_key": "3_2126261501568733184",
+              "start": 27,
+              "url": "https://t.co/XaGJu007Qq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126261503753859394",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2126261501568733184"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 520,
+          "like_count": 13,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "外卖平台:很好，这件事与我们无关了，让他们自相残杀吧 https://t.co/XaGJu007Qq"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-12T02:47:55.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "BT",
+              "full_name": "Bhutan",
+              "geo": {
+                "coordinates": [
+                  90.5,
+                  27.5
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "Oct 2007 | SCU | Computer Network major | 165cm/46kg | Network Operations | Huawei HCIE-Datacom | CISP certified (CNITSEC) \nHRT since 24.03.19✨\nOpen to friends",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "hfrin.com",
+                "end": 23,
+                "expanded_url": "https://www.hfrin.com/",
+                "start": 0,
+                "url": "https://t.co/N9WRdgcDlZ"
+              }
+            ]
+          }
+        },
+        "id": "1723532985679704064",
+        "is_identity_verified": false,
+        "location": "不明",
+        "most_recent_tweet_id": "2126281192425283657",
+        "name": "HFRin🍼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1723532985679704064/1795720558",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114715648920371200/m9lZGIvV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2580,
+          "following_count": 219,
+          "like_count": 2539,
+          "listed_count": 4,
+          "media_count": 508,
+          "tweet_count": 2958
+        },
+        "url": "https://t.co/N9WRdgcDlZ",
+        "username": "HFRin_CN",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-02-12T05:12:40.000Z",
+        "description": "这里是番茄🍅不讨论政治\n随机性评论，是真人\n评论区约炮广告均为诈骗，请勿相信\n朋友的AI 中转站 https://t.co/WqMoKu2Uo7",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "keda8.ai",
+                "end": 72,
+                "expanded_url": "https://keda8.ai",
+                "start": 49,
+                "url": "https://t.co/WqMoKu2Uo7"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "telegram.me/baozhefanqie_h…",
+                "end": 23,
+                "expanded_url": "http://telegram.me/baozhefanqie_home",
+                "start": 0,
+                "url": "https://t.co/ndOwWuNuE0"
+              }
+            ]
+          }
+        },
+        "id": "1756909109788753920",
+        "is_identity_verified": false,
+        "location": "番茄树上",
+        "most_recent_tweet_id": "2126280128548180095",
+        "name": "不包番茄籽的番茄",
+        "pinned_tweet_id": "2113903950961516884",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1756909109788753920/1768587768",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043538335155859456/EL2nafA__normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 16165,
+          "following_count": 2795,
+          "like_count": 1602,
+          "listed_count": 32,
+          "media_count": 4097,
+          "tweet_count": 14095
+        },
+        "url": "https://t.co/ndOwWuNuE0",
+        "username": "__fanqie__",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}
