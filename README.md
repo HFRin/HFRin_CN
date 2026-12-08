@@ -2,7 +2,7 @@
 
 基于 [Wayback Machine](https://web.archive.org) 的 X/Twitter 账号 **[@HFRin_CN](https://x.com/HFRin_CN)** 存档站。
 
-存档源：`accounts/HFRin_CN/cdx_data.json`，494 条 Wayback 快照 / 488 条独立推文，跨度 2026-03-17 → 2026-12-05。
+存档源：`accounts/HFRin_CN/cdx_data.json` — 494 条 Wayback 快照 / 488 条独立推文，跨度 2026-03-17 → 2026-12-05。
 
 HTML 快照、图片、视频、头像一并保存，可离线阅读。
 
@@ -11,11 +11,13 @@ HTML 快照、图片、视频、头像一并保存，可离线阅读。
 
 ## 首次建档
 
-Actions → 「**首次建档**」→ Run workflow。
+Actions → 「**首次建档**」→ Run workflow（`since` 留空跑全量）。
 
-## 增量更新
+## 自动更新
 
-Actions → 「**增量更新**」→ Run workflow；`only_index=true` 只重建索引。
+`update.yml` 已配置 `cron: '0 19 * * *'`，即每天北京时间 03:00 自动增量。
+
+也可手动：Actions → 「**增量更新**」→ Run workflow；`only_index=true` 只重建索引，不抓取。
 
 ## 结构
 
