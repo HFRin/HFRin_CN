@@ -2,10 +2,12 @@
 
 基于 [Wayback Machine](https://web.archive.org) 的 X/Twitter 账号 **[@HFRin_CN](https://x.com/HFRin_CN)** 存档站。
 
+存档源：`accounts/HFRin_CN/cdx_data.json`，494 条 Wayback 快照 / 488 条独立推文，跨度 2026-03-17 → 2026-12-05。
+
 HTML 快照、图片、视频、头像一并保存，可离线阅读。
 
 - 存档工具：[sjshb57/IncandescenceArchiver](https://github.com/sjshb57/IncandescenceArchiver)（AGPL-3.0）
-- 站点地址：`https://<你的用户名>.github.io/<仓库名>/`
+- 站点地址：`https://hfrin.github.io/HFRin_CN/`
 
 ## 首次建档
 
