@@ -1,6 +1,9 @@
 name: 增量更新
 
 on:
+  schedule:
+    # 每天 UTC 19:00 = 北京时间 03:00 自动增量
+    - cron: '0 19 * * *'
   workflow_dispatch:
     inputs:
       from_setup:
