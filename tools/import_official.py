@@ -126,7 +126,7 @@ def fix_broken_image_refs(zf: zipfile.ZipFile, names: set, dirs: dict) -> int:
     return fixed
 
 
-def fix_missing_avatars(dirs: dict, timeout: int = 8) -> int:
+def fix_missing_avatars(dirs: dict, timeout: int = 20) -> int:
     """补下载 html 里引用但本地缺失的历史头像（pid 从 json 的 users 反查 URL）。
 
     只补别人头像：Wayback 快照引用了 avatar_<pid>.jpg，但当时没抓下来。
