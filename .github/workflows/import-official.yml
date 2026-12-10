@@ -1,0 +1,77 @@
+name: 导入官方存档
+
+# 把 X/Twitter 官方数据导出（Release 里的 zip）补进存档目录。
+# 官方导出覆盖完整时间线；Wayback 只能拿到零星快照，两者的差额由此补齐。
+# 幂等：已存在的 HTML/JSON 不会被覆盖，重复运行只会补缺失部分。
+
+on:
+  workflow_dispatch:
+    inputs:
+      release_tag:
+        description: '存放存档 zip 的 Release tag'
+        required: false
+        default: 'archive-official-2026-12-09'
+      asset_name:
+        description: 'Release 里的 zip 文件名'
+        required: false
+        default: 'twitter-archive-official-2026-12-09.zip'
+
+jobs:
+  import:
+    name: 导入 + 重建索引
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    permissions:
+      contents: write
+
+    steps:
+      - name: 检出仓库
+        uses: actions/checkout@v6
+        with:
+          ref: main
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: 下载官方存档
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          mkdir -p /tmp/export
+          gh release download "${{ inputs.release_tag }}" \
+            --repo "${{ github.repository }}" \
+            --pattern "${{ inputs.asset_name }}" \
+            --dir /tmp/export \
+            --clobber
+          ls -lh /tmp/export
+
+      - name: 安装依赖
+        run: pip install requests beautifulsoup4 lxml
+
+      - name: 拉取最新 archive.py
+        run: |
+          curl -fsSL "https://raw.githubusercontent.com/sjshb57/Test/main/archive.py" -o /tmp/archive.py
+          echo "archive.py $(wc -l < /tmp/archive.py) 行"
+
+      - name: 导入官方推文
+        run: |
+          cd accounts/HFRin_CN
+          python3 ../../tools/import_official.py \
+            --zip "/tmp/export/${{ inputs.asset_name }}" \
+            --snapshot-dir wayback_snapshots
+
+      - name: 重建索引
+        run: |
+          cd accounts/HFRin_CN
+          python3 /tmp/archive.py build-index
+
+      - name: 提交
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "无新内容"
+            exit 0
+          fi
+          COUNT=$(git diff --cached --name-only | grep -v -e "/_log/" -e "/index\.json$" | wc -l)
+          git commit -m "📥 导入官方存档 (+${COUNT} 文件) $(date -u +%Y-%m-%d) [skip ci]"
+          git push
