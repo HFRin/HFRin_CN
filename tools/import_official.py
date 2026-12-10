@@ -126,6 +126,63 @@ def fix_broken_image_refs(zf: zipfile.ZipFile, names: set, dirs: dict) -> int:
     return fixed
 
 
+def fix_missing_avatars(dirs: dict, timeout: int = 8) -> int:
+    """补下载 html 里引用但本地缺失的历史头像（pid 从 json 的 users 反查 URL）。
+
+    只补别人头像：Wayback 快照引用了 avatar_<pid>.jpg，但当时没抓下来。
+    pbs.twimg.com 在部分网络下不可达，失败即跳过，不影响主流程。
+    """
+    import urllib.request
+
+    needed: set[str] = set()
+    for fname in os.listdir(dirs["html"]):
+        if not fname.endswith(".html"):
+            continue
+        try:
+            h = open(os.path.join(dirs["html"], fname), encoding="utf-8", errors="replace").read()
+        except Exception:
+            continue
+        for pid in set(re.findall(r"\.\./avatar/avatar_(\d+)\.", h)):
+            if not any(os.path.exists(os.path.join(dirs["avatar"], f"avatar_{pid}{e}"))
+                       for e in (".jpg", ".png", ".jpeg", ".webp")):
+                needed.add(pid)
+    if not needed:
+        return 0
+
+    url_by_pid: dict[str, str] = {}
+    for fname in os.listdir(dirs["json"]):
+        if not fname.endswith(".json"):
+            continue
+        try:
+            d = json.load(open(os.path.join(dirs["json"], fname), encoding="utf-8"))
+        except Exception:
+            continue
+        for u in (d.get("includes") or {}).get("users") or []:
+            pu = u.get("profile_image_url") or ""
+            m = re.search(r"/profile_images/(\d+)/", pu)
+            if m and m.group(1) not in url_by_pid:
+                url_by_pid[m.group(1)] = pu
+
+    saved = 0
+    for pid in sorted(needed):
+        url = url_by_pid.get(pid)
+        if not url:
+            continue
+        ext = os.path.splitext(url.split("?")[0])[1] or ".jpg"
+        out = os.path.join(dirs["avatar"], f"avatar_{pid}{ext}")
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+            with urllib.request.urlopen(req, timeout=timeout) as r:
+                data = r.read()
+            if data:
+                with open(out, "wb") as f:
+                    f.write(data)
+                saved += 1
+        except Exception:
+            continue
+    return saved
+
+
 def build_conversation_id(tweet: dict, by_id: dict) -> str:
     """官方导出没有 conversation_id，沿 in_reply_to 链回溯到根。"""
     cur = tweet
@@ -199,6 +256,7 @@ def main() -> int:
     ap.add_argument("--snapshot-dir", required=True)
     ap.add_argument("--limit", type=int, default=0, help="只处理前 N 条（调试用）")
     ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--no-avatars", action="store_true", help="跳过历史头像补下载（离线环境）")
     args = ap.parse_args()
 
     snap = os.path.abspath(args.snapshot_dir)
@@ -240,6 +298,10 @@ def main() -> int:
         fixed_imgs = fix_broken_image_refs(zf, names, dirs)
         if fixed_imgs:
             print(f"[import] 修复既有快照断图 {fixed_imgs} 张")
+        if not args.no_avatars:
+            got = fix_missing_avatars(dirs)
+            if got:
+                print(f"[import] 补下载历史头像 {got} 个")
 
     existing_img = set()
     for f in os.listdir(dirs["image"]):
