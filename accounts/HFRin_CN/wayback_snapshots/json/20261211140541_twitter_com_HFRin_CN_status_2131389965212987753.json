@@ -1,0 +1,477 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1723532985679704064",
+    "conversation_id": "2131367333235155232",
+    "created_at": "2026-12-11T14:05:41.000Z",
+    "display_text_range": [
+      10,
+      22
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-11T15:05:41.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131389965212987753"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1934663702349017088",
+          "start": 0,
+          "username": "ally37to"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131389965212987753",
+    "in_reply_to_user_id": "1934663702349017088",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131367333235155232",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ally37to 可以加钱解锁特殊服务吗😨"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1002,
+        "media_key": "3_2131367234669076480",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZQjNRxbYAAKgVW.jpg",
+        "width": 1080
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2131367241774178304",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZQjNsPaoAAg2cx.jpg",
+        "width": 3072
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2131367252952047616",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZQjOV4bYAAE4GX.jpg",
+        "width": 3072
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2131367264188588032",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZQjO_vbYAASIcb.jpg",
+        "width": 3072
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2131367276427550720",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZQjPtVbIAAAFLW.jpg",
+        "width": 3072
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2131367287764779008",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZQjQXkbgAAtLyS.jpg",
+        "width": 3072
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2131367298258870273",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZQjQ-qaoAEAd9u.jpg",
+        "width": 3072
+      },
+      {
+        "height": 198,
+        "media_key": "3_2131367308329418753",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZQjRkLbAAEjF7k.jpg",
+        "width": 199
+      },
+      {
+        "height": 845,
+        "media_key": "3_2131367313840709632",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZQjR4taoAA_GGm.jpg",
+        "width": 831
+      },
+      {
+        "height": 727,
+        "media_key": "3_2131367320987762688",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZQjSTVaAAAhLEA.jpg",
+        "width": 724
+      },
+      {
+        "height": 1016,
+        "media_key": "3_2131367327245709312",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZQjSqpasAAWwOP.jpg",
+        "width": 1016
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1723532985679704064",
+        "conversation_id": "2131367333235155232",
+        "created_at": "2026-12-11T14:05:41.000Z",
+        "display_text_range": [
+          10,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-11T15:05:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131389965212987753"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1934663702349017088",
+              "start": 0,
+              "username": "ally37to"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131389965212987753",
+        "in_reply_to_user_id": "1934663702349017088",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131367333235155232",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ally37to 可以加钱解锁特殊服务吗😨"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2131367234669076480",
+            "3_2131367241774178304",
+            "3_2131367252952047616",
+            "3_2131367264188588032",
+            "3_2131367276427550720",
+            "3_2131367287764779008",
+            "3_2131367298258870273",
+            "3_2131367308329418753",
+            "3_2131367313840709632",
+            "3_2131367320987762688",
+            "3_2131367327245709312"
+          ]
+        },
+        "author_id": "1934663702349017088",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2131367333235155232",
+        "created_at": "2026-12-11T12:35:45.000Z",
+        "display_text_range": [
+          0,
+          76
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-11T13:35:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131367333235155232"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/HKXV7xkdQM",
+              "end": 100,
+              "expanded_url": "https://x.com/ally37to/status/2131367333235155232/photo/1",
+              "media_key": "3_2131367234669076480",
+              "start": 77,
+              "url": "https://t.co/HKXV7xkdQM"
+            },
+            {
+              "display_url": "pic.x.com/HKXV7xkdQM",
+              "end": 100,
+              "expanded_url": "https://x.com/ally37to/status/2131367333235155232/photo/2",
+              "media_key": "3_2131367241774178304",
+              "start": 77,
+              "url": "https://t.co/HKXV7xkdQM"
+            },
+            {
+              "display_url": "pic.x.com/HKXV7xkdQM",
+              "end": 100,
+              "expanded_url": "https://x.com/ally37to/status/2131367333235155232/photo/3",
+              "media_key": "3_2131367252952047616",
+              "start": 77,
+              "url": "https://t.co/HKXV7xkdQM"
+            },
+            {
+              "display_url": "pic.x.com/HKXV7xkdQM",
+              "end": 100,
+              "expanded_url": "https://x.com/ally37to/status/2131367333235155232/photo/4",
+              "media_key": "3_2131367264188588032",
+              "start": 77,
+              "url": "https://t.co/HKXV7xkdQM"
+            },
+            {
+              "display_url": "pic.x.com/HKXV7xkdQM",
+              "end": 100,
+              "expanded_url": "https://x.com/ally37to/status/2131367333235155232/photo/5",
+              "media_key": "3_2131367276427550720",
+              "start": 77,
+              "url": "https://t.co/HKXV7xkdQM"
+            },
+            {
+              "display_url": "pic.x.com/HKXV7xkdQM",
+              "end": 100,
+              "expanded_url": "https://x.com/ally37to/status/2131367333235155232/photo/6",
+              "media_key": "3_2131367287764779008",
+              "start": 77,
+              "url": "https://t.co/HKXV7xkdQM"
+            },
+            {
+              "display_url": "pic.x.com/HKXV7xkdQM",
+              "end": 100,
+              "expanded_url": "https://x.com/ally37to/status/2131367333235155232/photo/7",
+              "media_key": "3_2131367298258870273",
+              "start": 77,
+              "url": "https://t.co/HKXV7xkdQM"
+            },
+            {
+              "display_url": "pic.x.com/HKXV7xkdQM",
+              "end": 100,
+              "expanded_url": "https://x.com/ally37to/status/2131367333235155232/photo/8",
+              "media_key": "3_2131367308329418753",
+              "start": 77,
+              "url": "https://t.co/HKXV7xkdQM"
+            },
+            {
+              "display_url": "pic.x.com/HKXV7xkdQM",
+              "end": 100,
+              "expanded_url": "https://x.com/ally37to/status/2131367333235155232/photo/9",
+              "media_key": "3_2131367313840709632",
+              "start": 77,
+              "url": "https://t.co/HKXV7xkdQM"
+            },
+            {
+              "display_url": "pic.x.com/HKXV7xkdQM",
+              "end": 100,
+              "expanded_url": "https://x.com/ally37to/status/2131367333235155232/photo/10",
+              "media_key": "3_2131367320987762688",
+              "start": 77,
+              "url": "https://t.co/HKXV7xkdQM"
+            },
+            {
+              "display_url": "pic.x.com/HKXV7xkdQM",
+              "end": 100,
+              "expanded_url": "https://x.com/ally37to/status/2131367333235155232/photo/11",
+              "media_key": "3_2131367327245709312",
+              "start": 77,
+              "url": "https://t.co/HKXV7xkdQM"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131367333235155232",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2131367234669076480"
+          },
+          {
+            "media_key": "3_2131367241774178304"
+          },
+          {
+            "media_key": "3_2131367252952047616"
+          },
+          {
+            "media_key": "3_2131367264188588032"
+          },
+          {
+            "media_key": "3_2131367276427550720"
+          },
+          {
+            "media_key": "3_2131367287764779008"
+          },
+          {
+            "media_key": "3_2131367298258870273"
+          },
+          {
+            "media_key": "3_2131367308329418753"
+          },
+          {
+            "media_key": "3_2131367313840709632"
+          },
+          {
+            "media_key": "3_2131367320987762688"
+          },
+          {
+            "media_key": "3_2131367327245709312"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4,
+          "impression_count": 389,
+          "like_count": 26,
+          "quote_count": 0,
+          "reply_count": 6,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "你好，我是Ally。\n常驻天津，生理男，CS本科在读。\n性格温和，喜欢记录和思考，有空会写写文字，偶尔发发照片，欢迎一起来玩！\n\n无门槛，没有特殊业务。 https://t.co/HKXV7xkdQM"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-12T02:47:55.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "BT",
+              "full_name": "Bhutan",
+              "geo": {
+                "coordinates": [
+                  90.5,
+                  27.5
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "Oct 2007 | SCU | Computer Network major | 165cm/46kg | Network Operations | Huawei HCIE-Datacom | CISP certified (CNITSEC) \nHRT since 24.03.19✨\nOpen to friends",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "hfrin.com",
+                "end": 23,
+                "expanded_url": "https://www.hfrin.com/",
+                "start": 0,
+                "url": "https://t.co/N9WRdgcDlZ"
+              }
+            ]
+          }
+        },
+        "id": "1723532985679704064",
+        "is_identity_verified": false,
+        "location": "不明",
+        "most_recent_tweet_id": "2131389965212987753",
+        "name": "HFRin🍼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1723532985679704064/1795720558",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114715648920371200/m9lZGIvV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2608,
+          "following_count": 221,
+          "like_count": 2630,
+          "listed_count": 3,
+          "media_count": 520,
+          "tweet_count": 3032
+        },
+        "url": "https://t.co/N9WRdgcDlZ",
+        "username": "HFRin_CN",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-06-16T17:25:59.000Z",
+        "description": "因你而在的故事。",
+        "id": "1934663702349017088",
+        "is_identity_verified": false,
+        "location": "Tianjin, CN",
+        "most_recent_tweet_id": "2131385485604126949",
+        "name": "Ally",
+        "pinned_tweet_id": "2131367333235155232",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1934663702349017088/1787260514",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2074762557500633088/Vs0HWhgm_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1838,
+          "following_count": 114,
+          "like_count": 3186,
+          "listed_count": 3,
+          "media_count": 61,
+          "tweet_count": 1009
+        },
+        "url": "",
+        "username": "ally37to",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}
