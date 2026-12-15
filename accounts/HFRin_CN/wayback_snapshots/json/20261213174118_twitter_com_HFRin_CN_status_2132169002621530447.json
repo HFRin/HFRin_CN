@@ -1,0 +1,305 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1723532985679704064",
+    "conversation_id": "2132039680539717701",
+    "created_at": "2026-12-13T17:41:18.000Z",
+    "display_text_range": [
+      25,
+      35
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-13T18:41:18.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2132169002621530447"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1964335711521558531",
+          "start": 0,
+          "username": "bbkk23333"
+        },
+        {
+          "end": 24,
+          "id": "1823653604508520449",
+          "start": 11,
+          "username": "Nescopura123"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132169002621530447",
+    "in_reply_to_user_id": "1964335711521558531",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2132132074593161311",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@bbkk23333 @Nescopura123 这分明就是老鼠洗完头"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1723532985679704064",
+        "conversation_id": "2132039680539717701",
+        "created_at": "2026-12-13T17:41:18.000Z",
+        "display_text_range": [
+          25,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-13T18:41:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132169002621530447"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1964335711521558531",
+              "start": 0,
+              "username": "bbkk23333"
+            },
+            {
+              "end": 24,
+              "id": "1823653604508520449",
+              "start": 11,
+              "username": "Nescopura123"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132169002621530447",
+        "in_reply_to_user_id": "1964335711521558531",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132132074593161311",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@bbkk23333 @Nescopura123 这分明就是老鼠洗完头"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1964335711521558531",
+        "conversation_id": "2132039680539717701",
+        "created_at": "2026-12-13T15:14:34.000Z",
+        "display_text_range": [
+          14,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-13T16:14:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132132074593161311"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1823653604508520449",
+              "start": 0,
+              "username": "Nescopura123"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132132074593161311",
+        "in_reply_to_user_id": "1823653604508520449",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 464,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132039680539717701",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Nescopura123 时光会把你雕刻成你应有的模样喵"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-12T02:47:55.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "BT",
+              "full_name": "Bhutan",
+              "geo": {
+                "coordinates": [
+                  90.5,
+                  27.5
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "Oct 2007 | SCU | Computer Network major | 165cm/46kg | Network Operations | Huawei HCIE-Datacom | CISP certified (CNITSEC) \nHRT since 24.03.19✨\nOpen to friends",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "hfrin.com",
+                "end": 23,
+                "expanded_url": "https://www.hfrin.com/",
+                "start": 0,
+                "url": "https://t.co/N9WRdgcDlZ"
+              }
+            ]
+          }
+        },
+        "id": "1723532985679704064",
+        "is_identity_verified": false,
+        "location": "不明",
+        "most_recent_tweet_id": "2132169002621530447",
+        "name": "HFRin🍼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1723532985679704064/1795720558",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114715648920371200/m9lZGIvV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2607,
+          "following_count": 223,
+          "like_count": 2640,
+          "listed_count": 3,
+          "media_count": 521,
+          "tweet_count": 3047
+        },
+        "url": "https://t.co/N9WRdgcDlZ",
+        "username": "HFRin_CN",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-09-06T14:32:23.000Z",
+        "description": "我喜欢你喵\n网络小宠物喵，上学24小时低强度刷推\n买糖/药物咨询 推荐糖商:@mikumi_huihui5\n匿名问答链接https://t.co/ObCSKSGOxB",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 53,
+                "start": 38,
+                "username": "mikumi_huihui5"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/muyu2331",
+                "end": 83,
+                "expanded_url": "https://ngl.link/muyu2331",
+                "start": 60,
+                "url": "https://t.co/ObCSKSGOxB"
+              }
+            ]
+          }
+        },
+        "id": "1964335711521558531",
+        "is_identity_verified": false,
+        "location": "垃圾桶旁边的纸箱",
+        "most_recent_tweet_id": "2132142251736264965",
+        "name": "沐雨喵🏳️‍⚧️~",
+        "pinned_tweet_id": "2127078876321079345",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1964335711521558531/1797174960",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2065840419745972224/rCDljDbS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6294,
+          "following_count": 872,
+          "like_count": 14474,
+          "listed_count": 6,
+          "media_count": 1056,
+          "tweet_count": 6925
+        },
+        "url": "",
+        "username": "bbkk23333",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-08-14T09:31:36.000Z",
+        "description": "徘徊在trans的边缘，探索自己的属性😣/友跨🤗/有证不含糖😘/mtf?mtx?🧐/重抑/双相🥲/不传播负能量🥳/不自残不od不自杀/性格还可以?（存疑）/天残党/欢迎互同类fo💦💦",
+        "id": "1823653604508520449",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2132043090752045347",
+        "name": "Nescopura🏳️‍⚧️🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1823653604508520449/1791195173",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2124187318680694784/EjqAFzGS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 243,
+          "following_count": 115,
+          "like_count": 1830,
+          "listed_count": 0,
+          "media_count": 31,
+          "tweet_count": 348
+        },
+        "url": "",
+        "username": "Nescopura123",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

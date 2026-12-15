@@ -1,0 +1,272 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1723532985679704064",
+    "conversation_id": "2132039242507514021",
+    "created_at": "2026-12-13T11:30:46.000Z",
+    "display_text_range": [
+      15,
+      33
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-13T12:30:46.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2132075754062029268"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2110026710116950016",
+          "start": 0,
+          "username": "Emovooooo9178"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132075754062029268",
+    "in_reply_to_user_id": "2110026710116950016",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2132039242507514021",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Emovooooo9178 跑分测试未通过？（疑似由于精神问题）"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1920,
+        "media_key": "3_2132039234093764608",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZaGYyta0AA9uTO.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1723532985679704064",
+        "conversation_id": "2132039242507514021",
+        "created_at": "2026-12-13T11:30:46.000Z",
+        "display_text_range": [
+          15,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-13T12:30:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132075754062029268"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2110026710116950016",
+              "start": 0,
+              "username": "Emovooooo9178"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132075754062029268",
+        "in_reply_to_user_id": "2110026710116950016",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132039242507514021",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Emovooooo9178 跑分测试未通过？（疑似由于精神问题）"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2132039234093764608"
+          ]
+        },
+        "author_id": "2110026710116950016",
+        "conversation_id": "2132039242507514021",
+        "created_at": "2026-12-13T09:05:41.000Z",
+        "display_text_range": [
+          0,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-13T10:05:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2132039242507514021"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/jJdlpNv9s9",
+              "end": 46,
+              "expanded_url": "https://x.com/Emovooooo9178/status/2132039242507514021/photo/1",
+              "media_key": "3_2132039234093764608",
+              "start": 23,
+              "url": "https://t.co/jJdlpNv9s9"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132039242507514021",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2132039234093764608"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 239,
+          "like_count": 9,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "陆铮说我双相概率极高让我先吃药再开小证什么的 https://t.co/jJdlpNv9s9"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-12T02:47:55.000Z",
+        "description": "Oct 2007 | SCU | Computer Network major | 165cm/46kg | Network Operations | Huawei HCIE-Datacom | CISP certified (CNITSEC) \nHRT since 24.03.19✨\nOpen to friends",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "hfrin.com",
+                "end": 23,
+                "expanded_url": "https://www.hfrin.com/",
+                "start": 0,
+                "url": "https://t.co/N9WRdgcDlZ"
+              }
+            ]
+          }
+        },
+        "id": "1723532985679704064",
+        "is_identity_verified": false,
+        "location": "不明",
+        "most_recent_tweet_id": "2132075754062029268",
+        "name": "HFRin🍼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1723532985679704064/1795720558",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114715648920371200/m9lZGIvV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2607,
+          "following_count": 221,
+          "like_count": 2637,
+          "listed_count": 3,
+          "media_count": 521,
+          "tweet_count": 3043
+        },
+        "url": "https://t.co/N9WRdgcDlZ",
+        "username": "HFRin_CN",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-13T15:18:07.000Z",
+        "description": "男娘不是女的｜前江苏省c语言青少年组第二｜全球机器人编程赛一等奖｜168.65kg｜现养老退休ing｜hrt：2022 09.02（吃的是棒棒糖｜学会独立理性思考，方可站稳阵脚｜永不翻车｜小窝https://t.co/VxHPvZ8ejK｜臆想症｜双向｜adhd",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "kook.vip/QrcfBP",
+                "end": 119,
+                "expanded_url": "https://kook.vip/QrcfBP",
+                "start": 96,
+                "url": "https://t.co/VxHPvZ8ejK"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/transsubmit1",
+                "end": 23,
+                "expanded_url": "https://t.me/transsubmit1",
+                "start": 0,
+                "url": "https://t.co/bkD2tqcuoz"
+              }
+            ]
+          }
+        },
+        "id": "2110026710116950016",
+        "is_identity_verified": false,
+        "location": "tg投稿频道",
+        "most_recent_tweet_id": "2132071347673321801",
+        "name": "Emo🍼🥛喵_（五星评论家",
+        "pinned_tweet_id": "2131073587914399793",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2110026710116950016/1796485948",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2131950252269957121/CheYtzpy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1313,
+          "following_count": 641,
+          "like_count": 26,
+          "listed_count": 3,
+          "media_count": 142,
+          "tweet_count": 1129
+        },
+        "url": "https://t.co/bkD2tqcuoz",
+        "username": "Emovooooo9178",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

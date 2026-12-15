@@ -1,0 +1,170 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1723532985679704064",
+    "conversation_id": "2132085714770858009",
+    "created_at": "2026-12-13T12:10:21.000Z",
+    "display_text_range": [
+      0,
+      96
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-13T13:10:21.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2132085714770858009"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2132085714770858009",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {
+        "hashtags": [
+          {
+            "end": 224,
+            "start": 221,
+            "tag": "翻墙"
+          },
+          {
+            "end": 230,
+            "start": 225,
+            "tag": "法律法规"
+          },
+          {
+            "end": 236,
+            "start": 231,
+            "tag": "信息安全"
+          },
+          {
+            "end": 243,
+            "start": 238,
+            "tag": "网络监管"
+          }
+        ]
+      },
+      "text": "在中国大陆《计算机信息网络国际联网管理暂行规定》第六条明确规定：计算机信息网络进行国际联网，必须使用国家公用电信网提供的国际出入口信道。任何单位和个人不得自行建立或者使用其他信道进行国际联网。\n从规定本身来看👆，使用境外运营商手机卡通过国际漫游上网，流量始终走在该运营商及其合作伙伴的正规网络通道内，并未自行搭建或使用其他信道，理论上似乎不直接落入禁止范围。\n但在实际司法与执法实践中，此类行为多数仍被认定为非法翻墙或违反互联网管理规定。\n\n#翻墙 #法律法规 #信息安全  #网络监管"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "在中国大陆《计算机信息网络国际联网管理暂行规定》第六条明确规定：计算机信息网络进行国际联网，必须使用国家公用电信网提供的国际出入口信道。任何单位和个人不得自行建立或者使用其他信道进行国际联网。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1723532985679704064",
+        "conversation_id": "2132085714770858009",
+        "created_at": "2026-12-13T12:10:21.000Z",
+        "display_text_range": [
+          0,
+          96
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-13T13:10:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2132085714770858009"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2132085714770858009",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {
+            "hashtags": [
+              {
+                "end": 224,
+                "start": 221,
+                "tag": "翻墙"
+              },
+              {
+                "end": 230,
+                "start": 225,
+                "tag": "法律法规"
+              },
+              {
+                "end": 236,
+                "start": 231,
+                "tag": "信息安全"
+              },
+              {
+                "end": 243,
+                "start": 238,
+                "tag": "网络监管"
+              }
+            ]
+          },
+          "text": "在中国大陆《计算机信息网络国际联网管理暂行规定》第六条明确规定：计算机信息网络进行国际联网，必须使用国家公用电信网提供的国际出入口信道。任何单位和个人不得自行建立或者使用其他信道进行国际联网。\n从规定本身来看👆，使用境外运营商手机卡通过国际漫游上网，流量始终走在该运营商及其合作伙伴的正规网络通道内，并未自行搭建或使用其他信道，理论上似乎不直接落入禁止范围。\n但在实际司法与执法实践中，此类行为多数仍被认定为非法翻墙或违反互联网管理规定。\n\n#翻墙 #法律法规 #信息安全  #网络监管"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "在中国大陆《计算机信息网络国际联网管理暂行规定》第六条明确规定：计算机信息网络进行国际联网，必须使用国家公用电信网提供的国际出入口信道。任何单位和个人不得自行建立或者使用其他信道进行国际联网。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-12T02:47:55.000Z",
+        "description": "Oct 2007 | SCU | Computer Network major | 165cm/46kg | Network Operations | Huawei HCIE-Datacom | CISP certified (CNITSEC) \nHRT since 24.03.19✨\nOpen to friends",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "hfrin.com",
+                "end": 23,
+                "expanded_url": "https://www.hfrin.com/",
+                "start": 0,
+                "url": "https://t.co/N9WRdgcDlZ"
+              }
+            ]
+          }
+        },
+        "id": "1723532985679704064",
+        "is_identity_verified": false,
+        "location": "不明",
+        "most_recent_tweet_id": "2132085714770858009",
+        "name": "HFRin🍼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1723532985679704064/1795720558",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114715648920371200/m9lZGIvV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2608,
+          "following_count": 222,
+          "like_count": 2638,
+          "listed_count": 3,
+          "media_count": 521,
+          "tweet_count": 3045
+        },
+        "url": "https://t.co/N9WRdgcDlZ",
+        "username": "HFRin_CN",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

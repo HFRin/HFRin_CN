@@ -1,0 +1,272 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1723532985679704064",
+    "conversation_id": "2131861779563319737",
+    "created_at": "2026-12-12T21:51:23.000Z",
+    "display_text_range": [
+      14,
+      22
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-12T22:51:23.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131869549427605980"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1910535707463917568",
+          "start": 0,
+          "username": "kanono310PHz"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131869549427605980",
+    "in_reply_to_user_id": "1910535707463917568",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131861779563319737",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@kanono310PHz emo坏事做尽😡"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1723532985679704064",
+        "conversation_id": "2131861779563319737",
+        "created_at": "2026-12-12T21:51:23.000Z",
+        "display_text_range": [
+          14,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-12T22:51:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131869549427605980"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1910535707463917568",
+              "start": 0,
+              "username": "kanono310PHz"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131869549427605980",
+        "in_reply_to_user_id": "1910535707463917568",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131861779563319737",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@kanono310PHz emo坏事做尽😡"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1910535707463917568",
+        "card_uri": "https://t.co/4uvn13Cp2D",
+        "conversation_id": "2131861779563319737",
+        "created_at": "2026-12-12T21:20:30.000Z",
+        "display_text_range": [
+          0,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-12T22:20:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2131861779563319737"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "カノノ's Space · Where live audio conversations happen",
+              "display_url": "x.com/i/spaces/1qVyv…",
+              "end": 23,
+              "expanded_url": "https://x.com/i/spaces/1qVyvMyWaYypkL",
+              "images": [
+                {
+                  "height": 630,
+                  "url": "https://pbs.twimg.com/news_img/2131861822034870273/69FIDx2X?format=jpg&name=orig",
+                  "width": 1200
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2131861822034870273/69FIDx2X?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 0,
+              "status": 200,
+              "title": "Happening now: 还有人类吗 / X",
+              "unwound_url": "https://x.com/i/spaces/1qVyvMyWaYypkL",
+              "url": "https://t.co/4uvn13Cp2D"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131861779563319737",
+        "lang": "zxx",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 50,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/4uvn13Cp2D"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-12T02:47:55.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "BT",
+              "full_name": "Bhutan",
+              "geo": {
+                "coordinates": [
+                  90.5,
+                  27.5
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "Oct 2007 | SCU | Computer Network major | 165cm/46kg | Network Operations | Huawei HCIE-Datacom | CISP certified (CNITSEC) \nHRT since 24.03.19✨\nOpen to friends",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "hfrin.com",
+                "end": 23,
+                "expanded_url": "https://www.hfrin.com/",
+                "start": 0,
+                "url": "https://t.co/N9WRdgcDlZ"
+              }
+            ]
+          }
+        },
+        "id": "1723532985679704064",
+        "is_identity_verified": false,
+        "location": "不明",
+        "most_recent_tweet_id": "2131869549427605980",
+        "name": "HFRin🍼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1723532985679704064/1795720558",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114715648920371200/m9lZGIvV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2607,
+          "following_count": 220,
+          "like_count": 2636,
+          "listed_count": 3,
+          "media_count": 520,
+          "tweet_count": 3041
+        },
+        "url": "https://t.co/N9WRdgcDlZ",
+        "username": "HFRin_CN",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-04-11T03:29:54.000Z",
+        "description": "不知道的人",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/%E3%82%A6%E3%8…",
+                "end": 23,
+                "expanded_url": "https://ngl.link/%E3%82%A6%E3%82%B5%E8%80%B3%E3%81%AEkanono/pub",
+                "start": 0,
+                "url": "https://t.co/rpoDpJZwta"
+              }
+            ]
+          }
+        },
+        "id": "1910535707463917568",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2131861779563319737",
+        "name": "カノノ",
+        "pinned_tweet_id": "2127950246047264818",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1910535707463917568/1751942186",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1913327853686476800/0SNe-bqj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 442,
+          "following_count": 105,
+          "like_count": 2696,
+          "listed_count": 4,
+          "media_count": 211,
+          "tweet_count": 920
+        },
+        "url": "https://t.co/rpoDpJZwta",
+        "username": "kanono310PHz",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,211 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2130902714406293504"
+      ]
+    },
+    "author_id": "1723532985679704064",
+    "conversation_id": "2130902777694154797",
+    "created_at": "2026-12-10T05:49:47.000Z",
+    "display_text_range": [
+      0,
+      31
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-10T06:49:47.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2130902777694154797"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/fT1V9nhpYt",
+          "end": 55,
+          "expanded_url": "https://x.com/HFRin_CN/status/2130902777694154797/video/1",
+          "media_key": "13_2130902714406293504",
+          "start": 32,
+          "url": "https://t.co/fT1V9nhpYt"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130902777694154797",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2130902714406293504"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "可以麻烦各位懂粤语的推友翻译一下，这首歌到底唱的是什么意思吗？ https://t.co/fT1V9nhpYt"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 124033,
+        "height": 720,
+        "media_key": "13_2130902714406293504",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2130902714406293504/img/oGS1X5poGAqPszuf.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2130902714406293504/vid/avc1/480x270/mkO6aKAKWNE3P-N8.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2130902714406293504/vid/avc1/640x360/oj1ZbnNyarD4f-0V.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2130902714406293504/vid/avc1/1280x720/C0Tb3Ov_J6t6av_6.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2130902714406293504/pl/UxUn7vEbBn3Sgvfx.m3u8"
+          }
+        ],
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2130902714406293504"
+          ]
+        },
+        "author_id": "1723532985679704064",
+        "conversation_id": "2130902777694154797",
+        "created_at": "2026-12-10T05:49:47.000Z",
+        "display_text_range": [
+          0,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-10T06:49:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130902777694154797"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/fT1V9nhpYt",
+              "end": 55,
+              "expanded_url": "https://x.com/HFRin_CN/status/2130902777694154797/video/1",
+              "media_key": "13_2130902714406293504",
+              "start": 32,
+              "url": "https://t.co/fT1V9nhpYt"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130902777694154797",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2130902714406293504"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "可以麻烦各位懂粤语的推友翻译一下，这首歌到底唱的是什么意思吗？ https://t.co/fT1V9nhpYt"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-12T02:47:55.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "BT",
+              "full_name": "Bhutan",
+              "geo": {
+                "coordinates": [
+                  90.5,
+                  27.5
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "Oct 2007 | SCU | Computer Network major | 165cm/46kg | Network Operations | Huawei HCIE-Datacom | CISP certified (CNITSEC) \nHRT since 24.03.19✨\nOpen to friends",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "hfrin.com",
+                "end": 23,
+                "expanded_url": "https://www.hfrin.com/",
+                "start": 0,
+                "url": "https://t.co/N9WRdgcDlZ"
+              }
+            ]
+          }
+        },
+        "id": "1723532985679704064",
+        "is_identity_verified": false,
+        "location": "不明",
+        "most_recent_tweet_id": "2130902777694154797",
+        "name": "HFRin🍼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1723532985679704064/1795720558",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114715648920371200/m9lZGIvV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2606,
+          "following_count": 220,
+          "like_count": 2614,
+          "listed_count": 3,
+          "media_count": 519,
+          "tweet_count": 3016
+        },
+        "url": "https://t.co/N9WRdgcDlZ",
+        "username": "HFRin_CN",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

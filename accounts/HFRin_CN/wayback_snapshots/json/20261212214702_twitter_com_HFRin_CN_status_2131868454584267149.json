@@ -1,0 +1,295 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1723532985679704064",
+    "conversation_id": "2131814757158289706",
+    "created_at": "2026-12-12T21:47:02.000Z",
+    "display_text_range": [
+      15,
+      28
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-12T22:47:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131868454584267149"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2110026710116950016",
+          "start": 0,
+          "username": "Emovooooo9178"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131868454584267149",
+    "in_reply_to_user_id": "2110026710116950016",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131814757158289706",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Emovooooo9178 你也是死全家了，半夜打电话"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2131814751013597184",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZW6OKEacAA3vui.jpg",
+        "width": 942
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1723532985679704064",
+        "conversation_id": "2131814757158289706",
+        "created_at": "2026-12-12T21:47:02.000Z",
+        "display_text_range": [
+          15,
+          28
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-12T22:47:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131868454584267149"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2110026710116950016",
+              "start": 0,
+              "username": "Emovooooo9178"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131868454584267149",
+        "in_reply_to_user_id": "2110026710116950016",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131814757158289706",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Emovooooo9178 你也是死全家了，半夜打电话"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2131814751013597184"
+          ]
+        },
+        "author_id": "2110026710116950016",
+        "conversation_id": "2131814757158289706",
+        "created_at": "2026-12-12T18:13:39.000Z",
+        "display_text_range": [
+          0,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-12T19:13:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2131814757158289706"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1723532985679704064",
+              "start": 3,
+              "username": "HFRin_CN"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/Zvcg4k5AaK",
+              "end": 40,
+              "expanded_url": "https://x.com/Emovooooo9178/status/2131814757158289706/photo/1",
+              "media_key": "3_2131814751013597184",
+              "start": 17,
+              "url": "https://t.co/Zvcg4k5AaK"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131814757158289706",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2131814751013597184"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 277,
+          "like_count": 4,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "对不起@HFRin_CN 对不起 https://t.co/Zvcg4k5AaK"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-12T02:47:55.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "BT",
+              "full_name": "Bhutan",
+              "geo": {
+                "coordinates": [
+                  90.5,
+                  27.5
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "Oct 2007 | SCU | Computer Network major | 165cm/46kg | Network Operations | Huawei HCIE-Datacom | CISP certified (CNITSEC) \nHRT since 24.03.19✨\nOpen to friends",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "hfrin.com",
+                "end": 23,
+                "expanded_url": "https://www.hfrin.com/",
+                "start": 0,
+                "url": "https://t.co/N9WRdgcDlZ"
+              }
+            ]
+          }
+        },
+        "id": "1723532985679704064",
+        "is_identity_verified": false,
+        "location": "不明",
+        "most_recent_tweet_id": "2131868454584267149",
+        "name": "HFRin🍼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1723532985679704064/1795720558",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114715648920371200/m9lZGIvV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2607,
+          "following_count": 220,
+          "like_count": 2636,
+          "listed_count": 3,
+          "media_count": 520,
+          "tweet_count": 3038
+        },
+        "url": "https://t.co/N9WRdgcDlZ",
+        "username": "HFRin_CN",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-13T15:18:07.000Z",
+        "description": "前江苏省c语言青少年组第二｜全球机器人编程赛一等奖｜168.65kg｜现养老退休ing｜hrt：2022 09.02（吃的是棒棒糖｜学会独立理性思考，方可站稳阵脚｜永不翻车｜小窝https://t.co/VxHPvZ7Guc｜臆想症｜双向｜adhd",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "kook.vip/QrcfBP",
+                "end": 112,
+                "expanded_url": "https://kook.vip/QrcfBP",
+                "start": 89,
+                "url": "https://t.co/VxHPvZ7Guc"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/transsubmit1",
+                "end": 23,
+                "expanded_url": "https://t.me/transsubmit1",
+                "start": 0,
+                "url": "https://t.co/bkD2tqbWz1"
+              }
+            ]
+          }
+        },
+        "id": "2110026710116950016",
+        "is_identity_verified": false,
+        "location": "tg投稿频道",
+        "most_recent_tweet_id": "2131866613456744957",
+        "name": "Emo🍼🥛喵_（五星评论家",
+        "pinned_tweet_id": "2131073587914399793",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2110026710116950016/1796485948",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111394840575619072/aWMhdyOK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1298,
+          "following_count": 636,
+          "like_count": 26,
+          "listed_count": 3,
+          "media_count": 127,
+          "tweet_count": 1059
+        },
+        "url": "https://t.co/bkD2tqbWz1",
+        "username": "Emovooooo9178",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}
