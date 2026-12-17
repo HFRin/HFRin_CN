@@ -1,0 +1,254 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1723532985679704064",
+    "conversation_id": "2132375539369550272",
+    "created_at": "2026-12-14T07:22:00.000Z",
+    "display_text_range": [
+      0,
+      21
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-14T08:22:00.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2132375539369550272"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/q1d1an/status/…",
+          "end": 45,
+          "expanded_url": "https://twitter.com/q1d1an/status/2132135959097688411",
+          "start": 22,
+          "url": "https://t.co/WkAgx5KR9Q"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132375539369550272",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2132135959097688411",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "当我意识到我看到什么的时候，已经来不及了😭 https://t.co/WkAgx5KR9Q"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1723532985679704064",
+        "conversation_id": "2132375539369550272",
+        "created_at": "2026-12-14T07:22:00.000Z",
+        "display_text_range": [
+          0,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-14T08:22:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2132375539369550272"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/q1d1an/status/…",
+              "end": 45,
+              "expanded_url": "https://twitter.com/q1d1an/status/2132135959097688411",
+              "start": 22,
+              "url": "https://t.co/WkAgx5KR9Q"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132375539369550272",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132135959097688411",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "当我意识到我看到什么的时候，已经来不及了😭 https://t.co/WkAgx5KR9Q"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2124326153485950976",
+        "conversation_id": "2132135959097688411",
+        "created_at": "2026-12-13T15:30:00.000Z",
+        "display_text_range": [
+          0,
+          47
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-13T16:30:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132135959097688411"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2132135959097688411",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 652,
+          "impression_count": 273518,
+          "like_count": 8762,
+          "quote_count": 134,
+          "reply_count": 256,
+          "retweet_count": 997
+        },
+        "reply_settings": "everyone",
+        "text": "草踏马的\n\n我的括约肌好强大啊\n\n把玉米棒子塞屁眼里能完美脱粒\n\n以后谁家有农活可以租我的屁眼"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-12T02:47:55.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "BT",
+              "full_name": "Bhutan",
+              "geo": {
+                "coordinates": [
+                  90.5,
+                  27.5
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "Oct 2007 | SCU | Computer Network major | 165cm/46kg | Network Operations | Huawei HCIE-Datacom | CISP certified (CNITSEC) \nHRT since 24.03.19✨\nOpen to friends",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "hfrin.com",
+                "end": 23,
+                "expanded_url": "https://www.hfrin.com/",
+                "start": 0,
+                "url": "https://t.co/N9WRdgcDlZ"
+              }
+            ]
+          }
+        },
+        "id": "1723532985679704064",
+        "is_identity_verified": false,
+        "location": "不明",
+        "most_recent_tweet_id": "2132375539369550272",
+        "name": "HFRin🍼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1723532985679704064/1795720558",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114715648920371200/m9lZGIvV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2606,
+          "following_count": 223,
+          "like_count": 2641,
+          "listed_count": 3,
+          "media_count": 521,
+          "tweet_count": 3050
+        },
+        "url": "https://t.co/N9WRdgcDlZ",
+        "username": "HFRin_CN",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-22T02:18:12.000Z",
+        "description": "起源11.29 \n继承贝利亚 @hkong0205\n↓tg最强搜索引擎",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 25,
+                "start": 15,
+                "username": "hkong0205"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/kuai?start=a_3…",
+                "end": 23,
+                "expanded_url": "http://t.me/kuai?start=a_3DNNSC0",
+                "start": 0,
+                "url": "https://t.co/61bHIn2mhO"
+              }
+            ]
+          }
+        },
+        "id": "2124326153485950976",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2132374311277035742",
+        "name": "贝利亚奥特曼",
+        "pinned_tweet_id": "2132135959097688411",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2124326153485950976/1796033731",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2130181476348248064/uegsamSa_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7210,
+          "following_count": 5013,
+          "like_count": 2907,
+          "listed_count": 9,
+          "media_count": 22,
+          "tweet_count": 1554
+        },
+        "url": "https://t.co/61bHIn2mhO",
+        "username": "q1d1an",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

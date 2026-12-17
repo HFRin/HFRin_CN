@@ -1,0 +1,353 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1723532985679704064",
+    "conversation_id": "2132414544165355601",
+    "created_at": "2026-12-14T16:52:01.000Z",
+    "display_text_range": [
+      35,
+      47
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-14T17:52:01.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2132518988244783357"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1934663702349017088",
+          "start": 0,
+          "username": "ally37to"
+        },
+        {
+          "end": 24,
+          "id": "2110026710116950016",
+          "start": 10,
+          "username": "Emovooooo9178"
+        },
+        {
+          "end": 34,
+          "id": "1754494415152766976",
+          "start": 25,
+          "username": "naginagi"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132518988244783357",
+    "in_reply_to_user_id": "1934663702349017088",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2132419248035381629",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ally37to @Emovooooo9178 @naginagi 我也要🫴🏻请也给我推一个"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1723532985679704064",
+        "conversation_id": "2132414544165355601",
+        "created_at": "2026-12-14T16:52:01.000Z",
+        "display_text_range": [
+          35,
+          47
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-14T17:52:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132518988244783357"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1934663702349017088",
+              "start": 0,
+              "username": "ally37to"
+            },
+            {
+              "end": 24,
+              "id": "2110026710116950016",
+              "start": 10,
+              "username": "Emovooooo9178"
+            },
+            {
+              "end": 34,
+              "id": "1754494415152766976",
+              "start": 25,
+              "username": "naginagi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132518988244783357",
+        "in_reply_to_user_id": "1934663702349017088",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132419248035381629",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ally37to @Emovooooo9178 @naginagi 我也要🫴🏻请也给我推一个"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1934663702349017088",
+        "conversation_id": "2132414544165355601",
+        "created_at": "2026-12-14T10:15:41.000Z",
+        "display_text_range": [
+          25,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-14T11:15:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132419248035381629"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2110026710116950016",
+              "start": 0,
+              "username": "Emovooooo9178"
+            },
+            {
+              "end": 24,
+              "id": "1754494415152766976",
+              "start": 15,
+              "username": "naginagi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132419248035381629",
+        "in_reply_to_user_id": "2110026710116950016",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 82,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132414544165355601",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Emovooooo9178 @naginagi 推我一个"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-12T02:47:55.000Z",
+        "description": "Oct 2007 | SCU | Computer Network major | 165cm/46kg | Network Operations | Huawei HCIE-Datacom | CISP certified (CNITSEC) \nHRT since 24.03.19✨\nOpen to friends",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "hfrin.com",
+                "end": 23,
+                "expanded_url": "https://www.hfrin.com/",
+                "start": 0,
+                "url": "https://t.co/N9WRdgcDlZ"
+              }
+            ]
+          }
+        },
+        "id": "1723532985679704064",
+        "is_identity_verified": false,
+        "location": "不明",
+        "most_recent_tweet_id": "2132518988244783357",
+        "name": "HFRin🍼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1723532985679704064/1795720558",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114715648920371200/m9lZGIvV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2609,
+          "following_count": 223,
+          "like_count": 2649,
+          "listed_count": 3,
+          "media_count": 523,
+          "tweet_count": 3056
+        },
+        "url": "https://t.co/N9WRdgcDlZ",
+        "username": "HFRin_CN",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-06-16T17:25:59.000Z",
+        "description": "因你而在的故事。",
+        "id": "1934663702349017088",
+        "is_identity_verified": false,
+        "location": "Tianjin, CN",
+        "most_recent_tweet_id": "2132518877645185339",
+        "name": "Ally",
+        "pinned_tweet_id": "2131367333235155232",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1934663702349017088/1787260514",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2074762557500633088/Vs0HWhgm_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2046,
+          "following_count": 122,
+          "like_count": 3596,
+          "listed_count": 4,
+          "media_count": 70,
+          "tweet_count": 1125
+        },
+        "url": "",
+        "username": "ally37to",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-13T15:18:07.000Z",
+        "description": "男娘不是女的｜前江苏省c语言青少年组第二｜全球机器人编程赛一等奖｜168.65kg｜现养老退休ing｜hrt：2022 09.02（吃的是棒棒糖｜学会独立理性思考，方可站稳阵脚｜永不翻车｜小窝https://t.co/VxHPvZ8ejK｜臆想症｜双向｜adhd",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "kook.vip/QrcfBP",
+                "end": 119,
+                "expanded_url": "https://kook.vip/QrcfBP",
+                "start": 96,
+                "url": "https://t.co/VxHPvZ8ejK"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/transsubmit1",
+                "end": 23,
+                "expanded_url": "https://t.me/transsubmit1",
+                "start": 0,
+                "url": "https://t.co/bkD2tqcuoz"
+              }
+            ]
+          }
+        },
+        "id": "2110026710116950016",
+        "is_identity_verified": false,
+        "location": "tg投稿频道",
+        "most_recent_tweet_id": "2132518610128212087",
+        "name": "Emo🍼🥛喵_（五星评论家",
+        "pinned_tweet_id": "2131073587914399793",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2110026710116950016/1796485948",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2132219818963324928/etK0CZEN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1339,
+          "following_count": 646,
+          "like_count": 27,
+          "listed_count": 3,
+          "media_count": 153,
+          "tweet_count": 1192
+        },
+        "url": "https://t.co/bkD2tqcuoz",
+        "username": "Emovooooo9178",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-02-05T13:17:29.000Z",
+        "description": "羡慕似了\n我也想这样!!",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "tfl.gov.uk/tube/route/jub…",
+                "end": 23,
+                "expanded_url": "https://tfl.gov.uk/tube/route/jubilee/",
+                "start": 0,
+                "url": "https://t.co/nRq8LhSw2y"
+              }
+            ]
+          }
+        },
+        "id": "1754494415152766976",
+        "is_identity_verified": true,
+        "location": "首尔➡️（大邱）➡️釜山➡️上海",
+        "most_recent_tweet_id": "2132517569840242702",
+        "name": "Nagi想玩你下巴",
+        "pinned_tweet_id": "2130576728921981183",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1754494415152766976/1796466712",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2124898954277957633/TUrJspQD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6373,
+          "following_count": 2238,
+          "like_count": 36371,
+          "listed_count": 10,
+          "media_count": 3490,
+          "tweet_count": 32014
+        },
+        "url": "https://t.co/nRq8LhSw2y",
+        "username": "naginagi",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}
