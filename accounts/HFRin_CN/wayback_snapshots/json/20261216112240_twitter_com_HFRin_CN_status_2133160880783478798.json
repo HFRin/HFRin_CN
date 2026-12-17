@@ -1,0 +1,246 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1723532985679704064",
+    "conversation_id": "2133160880783478798",
+    "created_at": "2026-12-16T11:22:40.000Z",
+    "display_text_range": [
+      0,
+      44
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-16T12:22:40.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2133160880783478798"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/liyu1314521/st…",
+          "end": 68,
+          "expanded_url": "https://twitter.com/liyu1314521/status/2132849387999199599",
+          "start": 45,
+          "url": "https://t.co/w9m518wi9P"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2133160880783478798",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2132849387999199599",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "推特简中区最爱国之人，推特最正常之人，推特穿的最多之人，推特生物类别和性取向最正之人👍🏻 https://t.co/w9m518wi9P"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1274,
+        "media_key": "3_2132849375756107776",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZlnNPlbQAAHh3m.jpg",
+        "width": 1290
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1723532985679704064",
+        "conversation_id": "2133160880783478798",
+        "created_at": "2026-12-16T11:22:40.000Z",
+        "display_text_range": [
+          0,
+          44
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-16T12:22:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2133160880783478798"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/liyu1314521/st…",
+              "end": 68,
+              "expanded_url": "https://twitter.com/liyu1314521/status/2132849387999199599",
+              "start": 45,
+              "url": "https://t.co/w9m518wi9P"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133160880783478798",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132849387999199599",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "推特简中区最爱国之人，推特最正常之人，推特穿的最多之人，推特生物类别和性取向最正之人👍🏻 https://t.co/w9m518wi9P"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2132849375756107776"
+          ]
+        },
+        "author_id": "2045342499799977984",
+        "conversation_id": "2132849387999199599",
+        "created_at": "2026-12-15T14:44:55.000Z",
+        "display_text_range": [
+          0,
+          2
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-15T15:44:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2132849387999199599"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Qa2QERQNPD",
+              "end": 26,
+              "expanded_url": "https://x.com/liyu1314521/status/2132849387999199599/photo/1",
+              "media_key": "3_2132849375756107776",
+              "start": 3,
+              "url": "https://t.co/Qa2QERQNPD"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132849387999199599",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2132849375756107776"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 393,
+          "impression_count": 1273488,
+          "like_count": 3101,
+          "quote_count": 59,
+          "reply_count": 3134,
+          "retweet_count": 118
+        },
+        "reply_settings": "everyone",
+        "text": "祝好 https://t.co/Qa2QERQNPD"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-12T02:47:55.000Z",
+        "description": "Oct 2007 | SCU | Computer Network major | 165cm/46kg | Network Operations | Huawei HCIE-Datacom | CISP certified (CNITSEC) \nHRT since 24.03.19✨\nOpen to friends",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "hfrin.com",
+                "end": 23,
+                "expanded_url": "https://www.hfrin.com/",
+                "start": 0,
+                "url": "https://t.co/N9WRdgcDlZ"
+              }
+            ]
+          }
+        },
+        "id": "1723532985679704064",
+        "is_identity_verified": false,
+        "location": "不明",
+        "most_recent_tweet_id": "2133160880783478798",
+        "name": "HFRin🍼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1723532985679704064/1795720558",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114715648920371200/m9lZGIvV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2607,
+          "following_count": 223,
+          "like_count": 2657,
+          "listed_count": 3,
+          "media_count": 523,
+          "tweet_count": 3064
+        },
+        "url": "https://t.co/N9WRdgcDlZ",
+        "username": "HFRin_CN",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-18T03:24:43.000Z",
+        "description": "",
+        "id": "2045342499799977984",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2133115120633237619",
+        "name": "宇",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2045342499799977984/1797324650",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123759178434875392/Klfkbhcu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 942,
+          "following_count": 53,
+          "like_count": 9,
+          "listed_count": 2,
+          "media_count": 2,
+          "tweet_count": 35
+        },
+        "url": "",
+        "username": "liyu1314521",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

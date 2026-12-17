@@ -1,0 +1,246 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1723532985679704064",
+    "conversation_id": "2133160880783478798",
+    "created_at": "2026-12-16T19:04:38.000Z",
+    "display_text_range": [
+      14,
+      27
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-16T20:04:38.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2133277136886895005"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2112865131931865088",
+          "start": 0,
+          "username": "TheoNous2027"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2133277136886895005",
+    "in_reply_to_user_id": "2112865131931865088",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2133208038895181843",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@TheoNous2027 这种在推特上确实算正常人了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1723532985679704064",
+        "conversation_id": "2133160880783478798",
+        "created_at": "2026-12-16T19:04:38.000Z",
+        "display_text_range": [
+          14,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-16T20:04:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2133277136886895005"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2112865131931865088",
+              "start": 0,
+              "username": "TheoNous2027"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133277136886895005",
+        "in_reply_to_user_id": "2112865131931865088",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133208038895181843",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@TheoNous2027 这种在推特上确实算正常人了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2112865131931865088",
+        "conversation_id": "2133160880783478798",
+        "created_at": "2026-12-16T14:30:04.000Z",
+        "display_text_range": [
+          10,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-16T15:30:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2133208038895181843"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1723532985679704064",
+              "start": 0,
+              "username": "HFRin_CN"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133208038895181843",
+        "in_reply_to_user_id": "1723532985679704064",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 211,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133160880783478798",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@HFRin_CN 好有道理啊😯"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-12T02:47:55.000Z",
+        "description": "Oct 2007 | SCU | Computer Network major | 165cm/46kg | Network Operations | Huawei HCIE-Datacom | CISP certified (CNITSEC) \nHRT since 24.03.19✨\nOpen to friends",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "hfrin.com",
+                "end": 23,
+                "expanded_url": "https://www.hfrin.com/",
+                "start": 0,
+                "url": "https://t.co/N9WRdgcDlZ"
+              }
+            ]
+          }
+        },
+        "id": "1723532985679704064",
+        "is_identity_verified": false,
+        "location": "不明",
+        "most_recent_tweet_id": "2133277136886895005",
+        "name": "HFRin🍼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1723532985679704064/1795720558",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114715648920371200/m9lZGIvV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2609,
+          "following_count": 225,
+          "like_count": 2666,
+          "listed_count": 3,
+          "media_count": 523,
+          "tweet_count": 3067
+        },
+        "url": "https://t.co/N9WRdgcDlZ",
+        "username": "HFRin_CN",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-21T11:15:51.000Z",
+        "description": "Today also is a lacklustre day.\n正在对抗TG新型电诈的路上越走越远。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "github.com/shanghe923-shi…",
+                "end": 23,
+                "expanded_url": "https://github.com/shanghe923-ship-it",
+                "start": 0,
+                "url": "https://t.co/DfPkca5ZP9"
+              }
+            ]
+          }
+        },
+        "id": "2112865131931865088",
+        "is_identity_verified": false,
+        "location": "Shanghai",
+        "most_recent_tweet_id": "2133274081105682786",
+        "name": "Theo Nous（中推反诈中心）",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2112865131931865088/1792581648",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112866685439074304/1e1lq3Qi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 164,
+          "following_count": 227,
+          "like_count": 4968,
+          "listed_count": 0,
+          "media_count": 21,
+          "tweet_count": 870
+        },
+        "url": "https://t.co/DfPkca5ZP9",
+        "username": "TheoNous2027",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

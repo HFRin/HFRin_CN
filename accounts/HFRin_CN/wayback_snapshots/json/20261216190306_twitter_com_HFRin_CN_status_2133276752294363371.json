@@ -1,0 +1,276 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1723532985679704064",
+    "conversation_id": "2133160880783478798",
+    "created_at": "2026-12-16T19:03:06.000Z",
+    "display_text_range": [
+      25,
+      33
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-16T20:03:06.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2133276752294363371"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1830874610054897669",
+          "start": 0,
+          "username": "YenoMao11260"
+        },
+        {
+          "end": 24,
+          "id": "1757031119894257664",
+          "start": 14,
+          "username": "wozijibzd"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2133276752294363371",
+    "in_reply_to_user_id": "1830874610054897669",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2133218881523290410",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@YenoMao11260 @wozijibzd 这个看法很有深度"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1723532985679704064",
+        "conversation_id": "2133160880783478798",
+        "created_at": "2026-12-16T19:03:06.000Z",
+        "display_text_range": [
+          25,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-16T20:03:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2133276752294363371"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1830874610054897669",
+              "start": 0,
+              "username": "YenoMao11260"
+            },
+            {
+              "end": 24,
+              "id": "1757031119894257664",
+              "start": 14,
+              "username": "wozijibzd"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133276752294363371",
+        "in_reply_to_user_id": "1830874610054897669",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133218881523290410",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@YenoMao11260 @wozijibzd 这个看法很有深度"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1830874610054897669",
+        "conversation_id": "2133160880783478798",
+        "created_at": "2026-12-16T15:13:09.000Z",
+        "display_text_range": [
+          21,
+          28
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-16T16:13:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2133218881523290410"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1757031119894257664",
+              "start": 0,
+              "username": "wozijibzd"
+            },
+            {
+              "end": 20,
+              "id": "1723532985679704064",
+              "start": 11,
+              "username": "HFRin_CN"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133218881523290410",
+        "in_reply_to_user_id": "1757031119894257664",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 11,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133205733303083039",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@wozijibzd @HFRin_CN 精神就是一种病"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-12T02:47:55.000Z",
+        "description": "Oct 2007 | SCU | Computer Network major | 165cm/46kg | Network Operations | Huawei HCIE-Datacom | CISP certified (CNITSEC) \nHRT since 24.03.19✨\nOpen to friends",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "hfrin.com",
+                "end": 23,
+                "expanded_url": "https://www.hfrin.com/",
+                "start": 0,
+                "url": "https://t.co/N9WRdgcDlZ"
+              }
+            ]
+          }
+        },
+        "id": "1723532985679704064",
+        "is_identity_verified": false,
+        "location": "不明",
+        "most_recent_tweet_id": "2133276752294363371",
+        "name": "HFRin🍼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1723532985679704064/1795720558",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114715648920371200/m9lZGIvV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2609,
+          "following_count": 225,
+          "like_count": 2661,
+          "listed_count": 3,
+          "media_count": 523,
+          "tweet_count": 3066
+        },
+        "url": "https://t.co/N9WRdgcDlZ",
+        "username": "HFRin_CN",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-09-03T07:45:20.000Z",
+        "description": "絵を描くことが好きです",
+        "id": "1830874610054897669",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2133244635510427809",
+        "name": "あ",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1964420079426154496/pVn7YOAe_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 30,
+          "following_count": 874,
+          "like_count": 3063,
+          "listed_count": 1,
+          "media_count": 2,
+          "tweet_count": 845
+        },
+        "url": "",
+        "username": "YenoMao11260",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-02-12T13:17:33.000Z",
+        "description": "8964",
+        "id": "1757031119894257664",
+        "is_identity_verified": false,
+        "location": "地球🌍",
+        "most_recent_tweet_id": "2133206037553619421",
+        "name": "叙叙8964",
+        "pinned_tweet_id": "2004503297982705696",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1757031119894257664/1761705861",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2068076618539823104/pXALgGJB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 772,
+          "following_count": 718,
+          "like_count": 11756,
+          "listed_count": 0,
+          "media_count": 128,
+          "tweet_count": 2630
+        },
+        "url": "",
+        "username": "wozijibzd",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

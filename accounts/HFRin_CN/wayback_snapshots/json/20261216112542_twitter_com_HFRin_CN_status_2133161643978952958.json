@@ -1,0 +1,246 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1723532985679704064",
+    "conversation_id": "2133004856646615129",
+    "created_at": "2026-12-16T11:25:42.000Z",
+    "display_text_range": [
+      14,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-16T12:25:42.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2133161643978952958"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2024855026288766976",
+          "start": 0,
+          "username": "PengKun24922"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2133161643978952958",
+    "in_reply_to_user_id": "2024855026288766976",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2133004856646615129",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@PengKun24922 这波好像串了"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1282,
+        "media_key": "3_2133004845355610112",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZn0mw-bsAAobyU.jpg",
+        "width": 960
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1723532985679704064",
+        "conversation_id": "2133004856646615129",
+        "created_at": "2026-12-16T11:25:42.000Z",
+        "display_text_range": [
+          14,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-16T12:25:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2133161643978952958"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2024855026288766976",
+              "start": 0,
+              "username": "PengKun24922"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133161643978952958",
+        "in_reply_to_user_id": "2024855026288766976",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133004856646615129",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@PengKun24922 这波好像串了"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2133004845355610112"
+          ]
+        },
+        "author_id": "2024855026288766976",
+        "conversation_id": "2133004856646615129",
+        "created_at": "2026-12-16T01:02:41.000Z",
+        "display_text_range": [
+          0,
+          4
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-16T02:02:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2133004856646615129"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/WDf0iN3cB9",
+              "end": 28,
+              "expanded_url": "https://x.com/PengKun24922/status/2133004856646615129/photo/1",
+              "media_key": "3_2133004845355610112",
+              "start": 5,
+              "url": "https://t.co/WDf0iN3cB9"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133004856646615129",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2133004845355610112"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 7919,
+          "like_count": 19,
+          "quote_count": 2,
+          "reply_count": 42,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "来条母狗 https://t.co/WDf0iN3cB9"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-12T02:47:55.000Z",
+        "description": "Oct 2007 | SCU | Computer Network major | 165cm/46kg | Network Operations | Huawei HCIE-Datacom | CISP certified (CNITSEC) \nHRT since 24.03.19✨\nOpen to friends",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "hfrin.com",
+                "end": 23,
+                "expanded_url": "https://www.hfrin.com/",
+                "start": 0,
+                "url": "https://t.co/N9WRdgcDlZ"
+              }
+            ]
+          }
+        },
+        "id": "1723532985679704064",
+        "is_identity_verified": false,
+        "location": "不明",
+        "most_recent_tweet_id": "2133161643978952958",
+        "name": "HFRin🍼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1723532985679704064/1795720558",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114715648920371200/m9lZGIvV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2607,
+          "following_count": 223,
+          "like_count": 2658,
+          "listed_count": 3,
+          "media_count": 523,
+          "tweet_count": 3065
+        },
+        "url": "https://t.co/N9WRdgcDlZ",
+        "username": "HFRin_CN",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-02-20T14:35:04.000Z",
+        "description": "",
+        "id": "2024855026288766976",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2133103465266393560",
+        "name": "威威威",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2129034721141141504/upoHXduK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4,
+          "following_count": 1,
+          "like_count": 33,
+          "listed_count": 0,
+          "media_count": 4,
+          "tweet_count": 33
+        },
+        "url": "",
+        "username": "PengKun24922",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
