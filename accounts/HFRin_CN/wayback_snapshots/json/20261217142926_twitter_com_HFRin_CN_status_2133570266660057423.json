@@ -1,0 +1,309 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2133570131582480384"
+      ]
+    },
+    "author_id": "1723532985679704064",
+    "conversation_id": "2133570266660057423",
+    "created_at": "2026-12-17T14:29:26.000Z",
+    "display_text_range": [
+      0,
+      17
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-17T15:29:26.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2133570266660057423"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/GD6zqZAohr",
+          "end": 41,
+          "expanded_url": "https://x.com/HFRin_CN/status/2133570266660057423/photo/1",
+          "media_key": "3_2133570131582480384",
+          "start": 18,
+          "url": "https://t.co/GD6zqZAohr"
+        },
+        {
+          "display_url": "x.com/i/status/21335…",
+          "end": 65,
+          "expanded_url": "https://twitter.com/i/status/2133568693112279115",
+          "start": 42,
+          "url": "https://t.co/tdTGBoDSx4"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2133570266660057423",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2133570131582480384"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2133568693112279115",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "《不表示所有人以后报销比例都一样》 https://t.co/GD6zqZAohr https://t.co/tdTGBoDSx4"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 904,
+        "media_key": "3_2133570131582480384",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZv2uwRbcAAOq3v.jpg",
+        "width": 1058
+      },
+      {
+        "height": 2295,
+        "media_key": "3_2133568679417925632",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZv1aOia0AApMP0.jpg",
+        "width": 1260
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2133570131582480384"
+          ]
+        },
+        "author_id": "1723532985679704064",
+        "conversation_id": "2133570266660057423",
+        "created_at": "2026-12-17T14:29:26.000Z",
+        "display_text_range": [
+          0,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-17T15:29:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2133570266660057423"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/GD6zqZAohr",
+              "end": 41,
+              "expanded_url": "https://x.com/HFRin_CN/status/2133570266660057423/photo/1",
+              "media_key": "3_2133570131582480384",
+              "start": 18,
+              "url": "https://t.co/GD6zqZAohr"
+            },
+            {
+              "display_url": "x.com/i/status/21335…",
+              "end": 65,
+              "expanded_url": "https://twitter.com/i/status/2133568693112279115",
+              "start": 42,
+              "url": "https://t.co/tdTGBoDSx4"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133570266660057423",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2133570131582480384"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133568693112279115",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "《不表示所有人以后报销比例都一样》 https://t.co/GD6zqZAohr https://t.co/tdTGBoDSx4"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2133568679417925632"
+          ]
+        },
+        "author_id": "1723532985679704064",
+        "conversation_id": "2133568693112279115",
+        "created_at": "2026-12-17T14:23:10.000Z",
+        "display_text_range": [
+          0,
+          65
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-17T15:22:40.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2133568564217176125",
+          "2133568693112279115"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/SeBwJfskLj",
+              "end": 89,
+              "expanded_url": "https://x.com/HFRin_CN/status/2133568693112279115/photo/1",
+              "media_key": "3_2133568679417925632",
+              "start": 66,
+              "url": "https://t.co/SeBwJfskLj"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133568693112279115",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2133568679417925632"
+          }
+        ],
+        "note_tweet": {
+          "entities": {
+            "hashtags": [
+              {
+                "end": 272,
+                "start": 267,
+                "tag": "医保改革"
+              },
+              {
+                "end": 276,
+                "start": 273,
+                "tag": "集采"
+              },
+              {
+                "end": 282,
+                "start": 277,
+                "tag": "定额报销"
+              },
+              {
+                "end": 288,
+                "start": 283,
+                "tag": "看病报销"
+              },
+              {
+                "end": 294,
+                "start": 289,
+                "tag": "医药政策"
+              }
+            ]
+          },
+          "text": "医保在政策在12月12日的医疗保障会议中定了新方向，未来同一通用名、同剂型的药，医保只报销系统里面集采的价格，超出部分由患者自付。\n\n这样做是想让医保只保基本、不再为高价药多买单，但是会不会出现集采目录里面2块钱，但是去开药的时候，医生说这个2块钱的药没了只剩20的，那患者岂不是只能被迫自行支付18块？但凡有个大病动手术什么原来至少还可以按比例报销，那是不是以后就只按集采标准给你最低限度报销？\n\n况且目前集采价压得比较低，国内的集采药物什么质量大家懂的都懂，供应稳定性和临床效果能一样吗？尤其是慢性病那种需要长期服药的患者。。。\n#医保改革 #集采 #定额报销 #看病报销 #医药政策"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 15,
+          "like_count": 0,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "医保在政策在12月12日的医疗保障会议中定了新方向，未来同一通用名、同剂型的药，医保只报销系统里面集采的价格，超出部分由患者自付。 https://t.co/SeBwJfskLj"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-12T02:47:55.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "BT",
+              "full_name": "Bhutan",
+              "geo": {
+                "coordinates": [
+                  90.5,
+                  27.5
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "Oct 2007 | SCU | Computer Network major | 165cm/46kg | Network Operations | Huawei HCIE-Datacom | CISP certified (CNITSEC) \nHRT since 24.03.19✨\nOpen to friends",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "hfrin.com",
+                "end": 23,
+                "expanded_url": "https://www.hfrin.com/",
+                "start": 0,
+                "url": "https://t.co/N9WRdgcDlZ"
+              }
+            ]
+          }
+        },
+        "id": "1723532985679704064",
+        "is_identity_verified": false,
+        "location": "不明",
+        "most_recent_tweet_id": "2133570266660057423",
+        "name": "HFRin🍼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1723532985679704064/1795720558",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114715648920371200/m9lZGIvV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2609,
+          "following_count": 225,
+          "like_count": 2692,
+          "listed_count": 3,
+          "media_count": 531,
+          "tweet_count": 3088
+        },
+        "url": "https://t.co/N9WRdgcDlZ",
+        "username": "HFRin_CN",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

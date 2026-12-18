@@ -1,0 +1,244 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1723532985679704064",
+    "conversation_id": "2133568693112279115",
+    "created_at": "2026-12-17T16:07:22.000Z",
+    "display_text_range": [
+      11,
+      82
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-17T17:07:22.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2133594914676167156"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1847666593788248064",
+          "start": 0,
+          "username": "Zuoyouzhi"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2133594914676167156",
+    "in_reply_to_user_id": "1847666593788248064",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2133593748294729749",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Zuoyouzhi 而且很多药国内仿制药厂商有很多呀，有些效果好的价格和最低价格不一样啊，这个政策是按照集采最低价格给你报销啊 以前的报销比例，买原研药也能买到啊"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1723532985679704064",
+        "conversation_id": "2133568693112279115",
+        "created_at": "2026-12-17T16:07:22.000Z",
+        "display_text_range": [
+          11,
+          82
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-17T17:07:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2133594914676167156"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1847666593788248064",
+              "start": 0,
+              "username": "Zuoyouzhi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133594914676167156",
+        "in_reply_to_user_id": "1847666593788248064",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133593748294729749",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Zuoyouzhi 而且很多药国内仿制药厂商有很多呀，有些效果好的价格和最低价格不一样啊，这个政策是按照集采最低价格给你报销啊 以前的报销比例，买原研药也能买到啊"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1847666593788248064",
+        "conversation_id": "2133568693112279115",
+        "created_at": "2026-12-17T16:02:44.000Z",
+        "display_text_range": [
+          10,
+          115
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-17T17:02:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2133593748294729749"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1723532985679704064",
+              "start": 0,
+              "username": "HFRin_CN"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133593748294729749",
+        "in_reply_to_user_id": "1723532985679704064",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 9,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133568693112279115",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@HFRin_CN 真能有这情况就偷着乐吧，20 块的药都是原研药进口药，吃一片 20 块的药的药效比吃 10 片两块钱药的药效要强。之前大家都骂的是，为什么不让用好药所以才改成现在这种报销模式，现在改过来了，又能从这方面骂上了。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-12T02:47:55.000Z",
+        "description": "Oct 2007 | SCU | Computer Network major | 165cm/46kg | Network Operations | Huawei HCIE-Datacom | CISP certified (CNITSEC) \nHRT since 24.03.19✨\nOpen to friends",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "hfrin.com",
+                "end": 23,
+                "expanded_url": "https://www.hfrin.com/",
+                "start": 0,
+                "url": "https://t.co/N9WRdgcDlZ"
+              }
+            ]
+          }
+        },
+        "id": "1723532985679704064",
+        "is_identity_verified": false,
+        "location": "不明",
+        "most_recent_tweet_id": "2133594914676167156",
+        "name": "HFRin🍼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1723532985679704064/1795720558",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114715648920371200/m9lZGIvV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2609,
+          "following_count": 225,
+          "like_count": 2694,
+          "listed_count": 3,
+          "media_count": 531,
+          "tweet_count": 3092
+        },
+        "url": "https://t.co/N9WRdgcDlZ",
+        "username": "HFRin_CN",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-10-19T15:50:30.000Z",
+        "description": "大陆持牌保险经纪人\n1️⃣商业医疗险/重疾危疾险/储蓄年金险\n2️⃣养老规划/FIRE规划/婚前财产隔离\n3️⃣家族信托/分红储蓄/派息基金规划\n咨询V：Zephyr_zuoyou\n\n碎碎念小号 @Zephyrzuoyou",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 111,
+                "start": 98,
+                "username": "Zephyrzuoyou"
+              }
+            ]
+          }
+        },
+        "id": "1847666593788248064",
+        "is_identity_verified": true,
+        "location": "上海",
+        "most_recent_tweet_id": "2133594195961204782",
+        "name": "左右之",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1847666593788248064/1796143415",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2126558957368225792/4-7xBPVR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 216,
+          "following_count": 217,
+          "like_count": 524,
+          "listed_count": 1,
+          "media_count": 40,
+          "tweet_count": 330
+        },
+        "url": "",
+        "username": "Zuoyouzhi",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

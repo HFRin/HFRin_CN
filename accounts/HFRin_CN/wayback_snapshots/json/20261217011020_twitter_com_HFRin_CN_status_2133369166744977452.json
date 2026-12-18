@@ -1,0 +1,326 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1723532985679704064",
+    "conversation_id": "2133011225323696274",
+    "created_at": "2026-12-17T01:10:20.000Z",
+    "display_text_range": [
+      32,
+      75
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-17T02:10:20.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2133369166744977452"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1493228291620478980",
+          "start": 0,
+          "username": "nanimonai756"
+        },
+        {
+          "end": 21,
+          "id": "2102346064233922560",
+          "start": 14,
+          "username": "Ktkxip"
+        },
+        {
+          "end": 31,
+          "id": "2012206841762390017",
+          "start": 22,
+          "username": "xding777"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2133369166744977452",
+    "in_reply_to_user_id": "1493228291620478980",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2133195221458706838",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@nanimonai756 @Ktkxip @xding777 其实要不了这么多，deepseek实际使用50亿token的话，差不多200块钱多一点"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1723532985679704064",
+        "conversation_id": "2133011225323696274",
+        "created_at": "2026-12-17T01:10:20.000Z",
+        "display_text_range": [
+          32,
+          75
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-17T02:10:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2133369166744977452"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1493228291620478980",
+              "start": 0,
+              "username": "nanimonai756"
+            },
+            {
+              "end": 21,
+              "id": "2102346064233922560",
+              "start": 14,
+              "username": "Ktkxip"
+            },
+            {
+              "end": 31,
+              "id": "2012206841762390017",
+              "start": 22,
+              "username": "xding777"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133369166744977452",
+        "in_reply_to_user_id": "1493228291620478980",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133195221458706838",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@nanimonai756 @Ktkxip @xding777 其实要不了这么多，deepseek实际使用50亿token的话，差不多200块钱多一点"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1493228291620478980",
+        "conversation_id": "2133011225323696274",
+        "created_at": "2026-12-16T13:39:08.000Z",
+        "display_text_range": [
+          18,
+          61
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-16T14:39:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2133195221458706838"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2102346064233922560",
+              "start": 0,
+              "username": "Ktkxip"
+            },
+            {
+              "end": 17,
+              "id": "2012206841762390017",
+              "start": 8,
+              "username": "xding777"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133195221458706838",
+        "in_reply_to_user_id": "2102346064233922560",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 829,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133138028537565507",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Ktkxip @xding777 deepseek50亿要500元  而且完成的任务量只有GPT10亿token的任务量"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-12T02:47:55.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "BT",
+              "full_name": "Bhutan",
+              "geo": {
+                "coordinates": [
+                  90.5,
+                  27.5
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "Oct 2007 | SCU | Computer Network major | 165cm/46kg | Network Operations | Huawei HCIE-Datacom | CISP certified (CNITSEC) \nHRT since 24.03.19✨\nOpen to friends",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "hfrin.com",
+                "end": 23,
+                "expanded_url": "https://www.hfrin.com/",
+                "start": 0,
+                "url": "https://t.co/N9WRdgcDlZ"
+              }
+            ]
+          }
+        },
+        "id": "1723532985679704064",
+        "is_identity_verified": false,
+        "location": "不明",
+        "most_recent_tweet_id": "2133369166744977452",
+        "name": "HFRin🍼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1723532985679704064/1795720558",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114715648920371200/m9lZGIvV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2609,
+          "following_count": 225,
+          "like_count": 2675,
+          "listed_count": 3,
+          "media_count": 526,
+          "tweet_count": 3077
+        },
+        "url": "https://t.co/N9WRdgcDlZ",
+        "username": "HFRin_CN",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-02-14T14:19:27.000Z",
+        "description": "",
+        "id": "1493228291620478980",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2133233911711093204",
+        "name": "小美123",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2129046617378713601/_uGMI0j2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 19,
+          "following_count": 98,
+          "like_count": 1896,
+          "listed_count": 1,
+          "media_count": 0,
+          "tweet_count": 439
+        },
+        "url": "",
+        "username": "nanimonai756",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-22T10:36:03.000Z",
+        "description": "",
+        "id": "2102346064233922560",
+        "is_identity_verified": false,
+        "location": "Taiwan",
+        "most_recent_tweet_id": "2133254953418543381",
+        "name": "Claudey",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2132174744921509889/nv3ZoL26_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 38,
+          "following_count": 78,
+          "like_count": 3680,
+          "listed_count": 2,
+          "media_count": 18,
+          "tweet_count": 908
+        },
+        "url": "",
+        "username": "Ktkxip",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-01-16T16:54:52.000Z",
+        "description": "AI 前沿｜模型实测｜干货分享｜避坑指南\n追踪全球 AI 动态，折腾各种新玩意\n记录真实体验，偶尔说点大实话",
+        "id": "2012206841762390017",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2133296475958641006",
+        "name": "777",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2012206841762390017/1768917144",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2013609949767593984/qloP45xg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 17348,
+          "following_count": 13303,
+          "like_count": 22269,
+          "listed_count": 5,
+          "media_count": 308,
+          "tweet_count": 23017
+        },
+        "url": "",
+        "username": "xding777",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

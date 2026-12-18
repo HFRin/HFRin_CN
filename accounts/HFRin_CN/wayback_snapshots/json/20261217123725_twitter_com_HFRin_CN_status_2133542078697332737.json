@@ -1,0 +1,336 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2133542066777153536"
+      ]
+    },
+    "author_id": "1723532985679704064",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+          "id": "1557696888568045569",
+          "name": "Food & Beverage Business"
+        }
+      }
+    ],
+    "conversation_id": "2133517996694081825",
+    "created_at": "2026-12-17T12:37:25.000Z",
+    "display_text_range": [
+      10,
+      10
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-17T13:37:25.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2133542078697332737"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1120911007629529091",
+          "start": 0,
+          "username": "Li2CO3ICU"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/pr0RrXFmiy",
+          "end": 34,
+          "expanded_url": "https://x.com/HFRin_CN/status/2133542078697332737/photo/1",
+          "media_key": "3_2133542066777153536",
+          "start": 11,
+          "url": "https://t.co/pr0RrXFmiy"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2133542078697332737",
+    "in_reply_to_user_id": "1120911007629529091",
+    "lang": "qme",
+    "media_metadata": [
+      {
+        "media_key": "3_2133542066777153536"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2133529021237301292",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Li2CO3ICU https://t.co/pr0RrXFmiy"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1136,
+        "media_key": "3_2133542066777153536",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZvdNKua4AAlTGg.jpg",
+        "width": 912
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2133542066777153536"
+          ]
+        },
+        "author_id": "1723532985679704064",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2133517996694081825",
+        "created_at": "2026-12-17T12:37:25.000Z",
+        "display_text_range": [
+          10,
+          10
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-17T13:37:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2133542078697332737"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1120911007629529091",
+              "start": 0,
+              "username": "Li2CO3ICU"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/pr0RrXFmiy",
+              "end": 34,
+              "expanded_url": "https://x.com/HFRin_CN/status/2133542078697332737/photo/1",
+              "media_key": "3_2133542066777153536",
+              "start": 11,
+              "url": "https://t.co/pr0RrXFmiy"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133542078697332737",
+        "in_reply_to_user_id": "1120911007629529091",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2133542066777153536"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133529021237301292",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Li2CO3ICU https://t.co/pr0RrXFmiy"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1120911007629529091",
+        "conversation_id": "2133517996694081825",
+        "created_at": "2026-12-17T11:45:32.000Z",
+        "display_text_range": [
+          10,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-17T12:45:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2133529021237301292"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1723532985679704064",
+              "start": 0,
+              "username": "HFRin_CN"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133529021237301292",
+        "in_reply_to_user_id": "1723532985679704064",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 28,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133517996694081825",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@HFRin_CN 看看腿"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-12T02:47:55.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "BT",
+              "full_name": "Bhutan",
+              "geo": {
+                "coordinates": [
+                  90.5,
+                  27.5
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "Oct 2007 | SCU | Computer Network major | 165cm/46kg | Network Operations | Huawei HCIE-Datacom | CISP certified (CNITSEC) \nHRT since 24.03.19✨\nOpen to friends",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "hfrin.com",
+                "end": 23,
+                "expanded_url": "https://www.hfrin.com/",
+                "start": 0,
+                "url": "https://t.co/N9WRdgcDlZ"
+              }
+            ]
+          }
+        },
+        "id": "1723532985679704064",
+        "is_identity_verified": false,
+        "location": "不明",
+        "most_recent_tweet_id": "2133542078697332737",
+        "name": "HFRin🍼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1723532985679704064/1795720558",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114715648920371200/m9lZGIvV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2609,
+          "following_count": 225,
+          "like_count": 2691,
+          "listed_count": 3,
+          "media_count": 528,
+          "tweet_count": 3085
+        },
+        "url": "https://t.co/N9WRdgcDlZ",
+        "username": "HFRin_CN",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-04-24T04:43:04.000Z",
+        "description": "04 MTF | HRT EST. May 2023 | 175cm•57kg | SC•EN•JP | \n💻Rust/Linux Dev | 🎮APEX/CS2\n🩷最可爱的妹妹@InsomNyaLi🩷",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 100,
+                "start": 89,
+                "username": "InsomNyaLi"
+              }
+            ]
+          }
+        },
+        "id": "1120911007629529091",
+        "is_identity_verified": true,
+        "location": "pacman",
+        "most_recent_tweet_id": "2133529021237301292",
+        "name": "Li2CO3FUN",
+        "pinned_tweet_id": "2098638709780324359",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1120911007629529091/1776113385",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1947125574415126528/loYfVti-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1294,
+          "following_count": 324,
+          "like_count": 1883,
+          "listed_count": 5,
+          "media_count": 204,
+          "tweet_count": 593
+        },
+        "url": "",
+        "username": "Li2CO3ICU",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

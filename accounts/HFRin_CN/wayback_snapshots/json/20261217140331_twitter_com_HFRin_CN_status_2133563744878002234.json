@@ -1,0 +1,523 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2133563419811074048",
+        "3_2133563471229054976",
+        "3_2133563579412713473"
+      ]
+    },
+    "author_id": "1723532985679704064",
+    "conversation_id": "2133563744878002234",
+    "created_at": "2026-12-17T14:03:31.000Z",
+    "display_text_range": [
+      0,
+      133
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-17T14:58:02.000Z",
+      "edits_remaining": 3,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2133562364964618318",
+      "2133563603173486604",
+      "2133563744878002234"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/3g1wXwvr9H",
+          "end": 157,
+          "expanded_url": "https://x.com/HFRin_CN/status/2133563744878002234/photo/1",
+          "media_key": "3_2133563419811074048",
+          "start": 134,
+          "url": "https://t.co/3g1wXwvr9H"
+        },
+        {
+          "display_url": "pic.x.com/3g1wXwvr9H",
+          "end": 157,
+          "expanded_url": "https://x.com/HFRin_CN/status/2133563744878002234/photo/2",
+          "media_key": "3_2133563471229054976",
+          "start": 134,
+          "url": "https://t.co/3g1wXwvr9H"
+        },
+        {
+          "display_url": "pic.x.com/3g1wXwvr9H",
+          "end": 157,
+          "expanded_url": "https://x.com/HFRin_CN/status/2133563744878002234/photo/3",
+          "media_key": "3_2133563579412713473",
+          "start": 134,
+          "url": "https://t.co/3g1wXwvr9H"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2133563744878002234",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2133563419811074048"
+      },
+      {
+        "media_key": "3_2133563471229054976"
+      },
+      {
+        "media_key": "3_2133563579412713473"
+      }
+    ],
+    "note_tweet": {
+      "entities": {
+        "hashtags": [
+          {
+            "end": 188,
+            "start": 183,
+            "tag": "医保改革"
+          },
+          {
+            "end": 192,
+            "start": 189,
+            "tag": "集采"
+          },
+          {
+            "end": 198,
+            "start": 193,
+            "tag": "定额报销"
+          },
+          {
+            "end": 204,
+            "start": 199,
+            "tag": "看病报销"
+          },
+          {
+            "end": 210,
+            "start": 205,
+            "tag": "医药政策"
+          }
+        ]
+      },
+      "text": "医保最新消息，未来同一通用名、同剂型的药，医保只报销系统里面集采的价格，超出部分由患者自付。\n\n这样做是想让医保只保基本、不再为高价药多买单，但是会不会出现集采目录里面2块钱，但是去开药的时候，医生说这个2块钱的药没了只剩20的，那患者岂不是只能被迫自行支付18块？\n\n况且集采价已经压得比较低了，国内的集采药物什么质量大家懂的都懂，供应稳定性和临床效果能一样吗？\n#医保改革 #集采 #定额报销 #看病报销 #医药政策"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "医保最新消息，未来同一通用名、同剂型的药，医保只报销系统里面集采的价格，超出部分由患者自付。\n\n这样做是想让医保只保基本、不再为高价药多买单，但是会不会出现集采目录里面2块钱，但是去开药的时候，医生说这个2块钱的药没了只剩20的，那患者岂不是只能被迫自行支付18块？ https://t.co/3g1wXwvr9H"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2491,
+        "media_key": "3_2133562352033509376",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZvvp7MasAAH3mh.jpg",
+        "width": 1260
+      },
+      {
+        "height": 2372,
+        "media_key": "3_2133563419811074048",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZvwoE-bUAAZaTr.jpg",
+        "width": 1260
+      },
+      {
+        "height": 445,
+        "media_key": "3_2133563471229054976",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZvwrEhbcAA9nx0.jpg",
+        "width": 975
+      },
+      {
+        "height": 515,
+        "media_key": "3_2133563579412713473",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZvwxXibEAEvp3X.png",
+        "width": 984
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2133562352033509376"
+          ]
+        },
+        "author_id": "1723532985679704064",
+        "conversation_id": "2133562364964618318",
+        "created_at": "2026-12-17T13:58:02.000Z",
+        "display_text_range": [
+          0,
+          133
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-17T14:58:02.000Z",
+          "edits_remaining": 3,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2133562364964618318",
+          "2133563603173486604",
+          "2133563744878002234"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/zWWgchZUbS",
+              "end": 157,
+              "expanded_url": "https://x.com/HFRin_CN/status/2133562364964618318/photo/1",
+              "media_key": "3_2133562352033509376",
+              "start": 134,
+              "url": "https://t.co/zWWgchZUbS"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133562364964618318",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2133562352033509376"
+          }
+        ],
+        "note_tweet": {
+          "entities": {
+            "hashtags": [
+              {
+                "end": 188,
+                "start": 183,
+                "tag": "医保改革"
+              },
+              {
+                "end": 192,
+                "start": 189,
+                "tag": "集采"
+              },
+              {
+                "end": 198,
+                "start": 193,
+                "tag": "定额报销"
+              },
+              {
+                "end": 204,
+                "start": 199,
+                "tag": "看病报销"
+              },
+              {
+                "end": 210,
+                "start": 205,
+                "tag": "医药政策"
+              }
+            ]
+          },
+          "text": "看到这个消息，未来同一通用名、同剂型的药，医保只报销系统里面集采的价格，超出部分由患者自付。\n\n这样做是想让医保只保基本、不再为高价药多买单，但是会不会出现集采目录里面2块钱，但是去开药的时候，医生说这个2块钱的药没了只剩20的，那患者岂不是只能被迫自行支付18块？\n\n况且集采价已经压得比较低了，国内的集采药物什么质量大家懂的都懂，供应稳定性和临床效果能一样吗？\n#医保改革 #集采 #定额报销 #看病报销 #医药政策"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 7,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "看到这个消息，未来同一通用名、同剂型的药，医保只报销系统里面集采的价格，超出部分由患者自付。\n\n这样做是想让医保只保基本、不再为高价药多买单，但是会不会出现集采目录里面2块钱，但是去开药的时候，医生说这个2块钱的药没了只剩20的，那患者岂不是只能被迫自行支付18块？ https://t.co/zWWgchZUbS"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2133563419811074048",
+            "3_2133563471229054976",
+            "3_2133563579412713473"
+          ]
+        },
+        "author_id": "1723532985679704064",
+        "conversation_id": "2133563603173486604",
+        "created_at": "2026-12-17T14:02:57.000Z",
+        "display_text_range": [
+          0,
+          133
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-17T14:58:02.000Z",
+          "edits_remaining": 3,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2133562364964618318",
+          "2133563603173486604",
+          "2133563744878002234"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/scAfLFjVHU",
+              "end": 157,
+              "expanded_url": "https://x.com/HFRin_CN/status/2133563603173486604/photo/1",
+              "media_key": "3_2133563419811074048",
+              "start": 134,
+              "url": "https://t.co/scAfLFjVHU"
+            },
+            {
+              "display_url": "pic.x.com/scAfLFjVHU",
+              "end": 157,
+              "expanded_url": "https://x.com/HFRin_CN/status/2133563603173486604/photo/2",
+              "media_key": "3_2133563471229054976",
+              "start": 134,
+              "url": "https://t.co/scAfLFjVHU"
+            },
+            {
+              "display_url": "pic.x.com/scAfLFjVHU",
+              "end": 157,
+              "expanded_url": "https://x.com/HFRin_CN/status/2133563603173486604/photo/3",
+              "media_key": "3_2133563579412713473",
+              "start": 134,
+              "url": "https://t.co/scAfLFjVHU"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133563603173486604",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2133563419811074048"
+          },
+          {
+            "media_key": "3_2133563471229054976"
+          },
+          {
+            "media_key": "3_2133563579412713473"
+          }
+        ],
+        "note_tweet": {
+          "entities": {
+            "hashtags": [
+              {
+                "end": 188,
+                "start": 183,
+                "tag": "医保改革"
+              },
+              {
+                "end": 192,
+                "start": 189,
+                "tag": "集采"
+              },
+              {
+                "end": 198,
+                "start": 193,
+                "tag": "定额报销"
+              },
+              {
+                "end": 204,
+                "start": 199,
+                "tag": "看病报销"
+              },
+              {
+                "end": 210,
+                "start": 205,
+                "tag": "医药政策"
+              }
+            ]
+          },
+          "text": "看到这个消息，未来同一通用名、同剂型的药，医保只报销系统里面集采的价格，超出部分由患者自付。\n\n这样做是想让医保只保基本、不再为高价药多买单，但是会不会出现集采目录里面2块钱，但是去开药的时候，医生说这个2块钱的药没了只剩20的，那患者岂不是只能被迫自行支付18块？\n\n况且集采价已经压得比较低了，国内的集采药物什么质量大家懂的都懂，供应稳定性和临床效果能一样吗？\n#医保改革 #集采 #定额报销 #看病报销 #医药政策"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "看到这个消息，未来同一通用名、同剂型的药，医保只报销系统里面集采的价格，超出部分由患者自付。\n\n这样做是想让医保只保基本、不再为高价药多买单，但是会不会出现集采目录里面2块钱，但是去开药的时候，医生说这个2块钱的药没了只剩20的，那患者岂不是只能被迫自行支付18块？ https://t.co/scAfLFjVHU"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2133563419811074048",
+            "3_2133563471229054976",
+            "3_2133563579412713473"
+          ]
+        },
+        "author_id": "1723532985679704064",
+        "conversation_id": "2133563744878002234",
+        "created_at": "2026-12-17T14:03:31.000Z",
+        "display_text_range": [
+          0,
+          133
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-17T14:58:02.000Z",
+          "edits_remaining": 3,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2133562364964618318",
+          "2133563603173486604",
+          "2133563744878002234"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/3g1wXwvr9H",
+              "end": 157,
+              "expanded_url": "https://x.com/HFRin_CN/status/2133563744878002234/photo/1",
+              "media_key": "3_2133563419811074048",
+              "start": 134,
+              "url": "https://t.co/3g1wXwvr9H"
+            },
+            {
+              "display_url": "pic.x.com/3g1wXwvr9H",
+              "end": 157,
+              "expanded_url": "https://x.com/HFRin_CN/status/2133563744878002234/photo/2",
+              "media_key": "3_2133563471229054976",
+              "start": 134,
+              "url": "https://t.co/3g1wXwvr9H"
+            },
+            {
+              "display_url": "pic.x.com/3g1wXwvr9H",
+              "end": 157,
+              "expanded_url": "https://x.com/HFRin_CN/status/2133563744878002234/photo/3",
+              "media_key": "3_2133563579412713473",
+              "start": 134,
+              "url": "https://t.co/3g1wXwvr9H"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133563744878002234",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2133563419811074048"
+          },
+          {
+            "media_key": "3_2133563471229054976"
+          },
+          {
+            "media_key": "3_2133563579412713473"
+          }
+        ],
+        "note_tweet": {
+          "entities": {
+            "hashtags": [
+              {
+                "end": 188,
+                "start": 183,
+                "tag": "医保改革"
+              },
+              {
+                "end": 192,
+                "start": 189,
+                "tag": "集采"
+              },
+              {
+                "end": 198,
+                "start": 193,
+                "tag": "定额报销"
+              },
+              {
+                "end": 204,
+                "start": 199,
+                "tag": "看病报销"
+              },
+              {
+                "end": 210,
+                "start": 205,
+                "tag": "医药政策"
+              }
+            ]
+          },
+          "text": "医保最新消息，未来同一通用名、同剂型的药，医保只报销系统里面集采的价格，超出部分由患者自付。\n\n这样做是想让医保只保基本、不再为高价药多买单，但是会不会出现集采目录里面2块钱，但是去开药的时候，医生说这个2块钱的药没了只剩20的，那患者岂不是只能被迫自行支付18块？\n\n况且集采价已经压得比较低了，国内的集采药物什么质量大家懂的都懂，供应稳定性和临床效果能一样吗？\n#医保改革 #集采 #定额报销 #看病报销 #医药政策"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "医保最新消息，未来同一通用名、同剂型的药，医保只报销系统里面集采的价格，超出部分由患者自付。\n\n这样做是想让医保只保基本、不再为高价药多买单，但是会不会出现集采目录里面2块钱，但是去开药的时候，医生说这个2块钱的药没了只剩20的，那患者岂不是只能被迫自行支付18块？ https://t.co/3g1wXwvr9H"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-12T02:47:55.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "BT",
+              "full_name": "Bhutan",
+              "geo": {
+                "coordinates": [
+                  90.5,
+                  27.5
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "Oct 2007 | SCU | Computer Network major | 165cm/46kg | Network Operations | Huawei HCIE-Datacom | CISP certified (CNITSEC) \nHRT since 24.03.19✨\nOpen to friends",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "hfrin.com",
+                "end": 23,
+                "expanded_url": "https://www.hfrin.com/",
+                "start": 0,
+                "url": "https://t.co/N9WRdgcDlZ"
+              }
+            ]
+          }
+        },
+        "id": "1723532985679704064",
+        "is_identity_verified": false,
+        "location": "不明",
+        "most_recent_tweet_id": "2133563744878002234",
+        "name": "HFRin🍼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1723532985679704064/1795720558",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114715648920371200/m9lZGIvV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2609,
+          "following_count": 225,
+          "like_count": 2691,
+          "listed_count": 3,
+          "media_count": 531,
+          "tweet_count": 3088
+        },
+        "url": "https://t.co/N9WRdgcDlZ",
+        "username": "HFRin_CN",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

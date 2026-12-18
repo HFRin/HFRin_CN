@@ -1,0 +1,294 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1723532985679704064",
+    "conversation_id": "2133565823767998598",
+    "created_at": "2026-12-17T15:59:55.000Z",
+    "display_text_range": [
+      22,
+      28
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-17T16:59:55.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2133593039713263848"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1934663702349017088",
+          "start": 0,
+          "username": "ally37to"
+        },
+        {
+          "end": 21,
+          "id": "2096895137976864768",
+          "start": 10,
+          "username": "PuYmikuo3o"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2133593039713263848",
+    "in_reply_to_user_id": "1934663702349017088",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2133568995727151298",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ally37to @PuYmikuo3o 这个创意好耶"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1723532985679704064",
+        "conversation_id": "2133565823767998598",
+        "created_at": "2026-12-17T15:59:55.000Z",
+        "display_text_range": [
+          22,
+          28
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-17T16:59:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2133593039713263848"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1934663702349017088",
+              "start": 0,
+              "username": "ally37to"
+            },
+            {
+              "end": 21,
+              "id": "2096895137976864768",
+              "start": 10,
+              "username": "PuYmikuo3o"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133593039713263848",
+        "in_reply_to_user_id": "1934663702349017088",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133568995727151298",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ally37to @PuYmikuo3o 这个创意好耶"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1934663702349017088",
+        "conversation_id": "2133565823767998598",
+        "created_at": "2026-12-17T14:24:23.000Z",
+        "display_text_range": [
+          12,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-17T15:24:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2133568995727151298"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2096895137976864768",
+              "start": 0,
+              "username": "PuYmikuo3o"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133568995727151298",
+        "in_reply_to_user_id": "2096895137976864768",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 35,
+          "like_count": 4,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133565823767998598",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@PuYmikuo3o 故意下错一次没去过的地铁站🫳🏻"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-12T02:47:55.000Z",
+        "description": "Oct 2007 | SCU | Computer Network major | 165cm/46kg | Network Operations | Huawei HCIE-Datacom | CISP certified (CNITSEC) \nHRT since 24.03.19✨\nOpen to friends",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "hfrin.com",
+                "end": 23,
+                "expanded_url": "https://www.hfrin.com/",
+                "start": 0,
+                "url": "https://t.co/N9WRdgcDlZ"
+              }
+            ]
+          }
+        },
+        "id": "1723532985679704064",
+        "is_identity_verified": false,
+        "location": "不明",
+        "most_recent_tweet_id": "2133593039713263848",
+        "name": "HFRin🍼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1723532985679704064/1795720558",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114715648920371200/m9lZGIvV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2609,
+          "following_count": 225,
+          "like_count": 2693,
+          "listed_count": 3,
+          "media_count": 531,
+          "tweet_count": 3089
+        },
+        "url": "https://t.co/N9WRdgcDlZ",
+        "username": "HFRin_CN",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-06-16T17:25:59.000Z",
+        "description": "因你而在的故事。",
+        "id": "1934663702349017088",
+        "is_identity_verified": false,
+        "location": "Tianjin, CN",
+        "most_recent_tweet_id": "2133576478415819146",
+        "name": "Ally",
+        "pinned_tweet_id": "2131367333235155232",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1934663702349017088/1787260514",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2074762557500633088/Vs0HWhgm_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2134,
+          "following_count": 124,
+          "like_count": 3987,
+          "listed_count": 5,
+          "media_count": 70,
+          "tweet_count": 1206
+        },
+        "url": "",
+        "username": "ally37to",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-07T09:36:41.000Z",
+        "description": "爱只是爱.\n乱发的小号@Dayrainlovo开了个完全日常的小号，过过眼熟的人，只是碎碎念可能负能…",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 23,
+                "start": 11,
+                "username": "Dayrainlovo"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/%E3%85%87%E3%8…",
+                "end": 23,
+                "expanded_url": "https://ngl.link/%E3%85%87%E3%84%B4%E3%85%871/pub",
+                "start": 0,
+                "url": "https://t.co/D1WGejvenA"
+              }
+            ]
+          }
+        },
+        "id": "2096895137976864768",
+        "is_identity_verified": false,
+        "location": "1亿光年之外",
+        "most_recent_tweet_id": "2133573604331925901",
+        "name": "PuYmiku",
+        "pinned_tweet_id": "2104043032098353163",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2096895137976864768/1789628980",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100482070254600192/ppe5aDbc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1853,
+          "following_count": 125,
+          "like_count": 7436,
+          "listed_count": 3,
+          "media_count": 201,
+          "tweet_count": 1542
+        },
+        "url": "https://t.co/D1WGejvenA",
+        "username": "PuYmikuo3o",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}
