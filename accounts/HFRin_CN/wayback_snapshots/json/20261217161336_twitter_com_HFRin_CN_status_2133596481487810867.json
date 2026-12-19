@@ -1,0 +1,259 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1723532985679704064",
+    "conversation_id": "2133568693112279115",
+    "created_at": "2026-12-17T16:13:36.000Z",
+    "display_text_range": [
+      11,
+      110
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-17T17:13:36.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2133596481487810867"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1847666593788248064",
+          "start": 0,
+          "username": "Zuoyouzhi"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2133596481487810867",
+    "in_reply_to_user_id": "1847666593788248064",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2133595135464411551",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Zuoyouzhi 所以其实在宏观上来说，虽然说个人负担可能会有轻微上升，但是对于整个医疗系统来说是好的。因为之前的医院一直都是在亏本经营，政策稍微调整以后，至少能把医生的主观能动性吊起来，利好患者🤔这样理解没问题吧？"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1723532985679704064",
+        "conversation_id": "2133568693112279115",
+        "created_at": "2026-12-17T16:13:36.000Z",
+        "display_text_range": [
+          11,
+          110
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-17T17:13:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2133596481487810867"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1847666593788248064",
+              "start": 0,
+              "username": "Zuoyouzhi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133596481487810867",
+        "in_reply_to_user_id": "1847666593788248064",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133595135464411551",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Zuoyouzhi 所以其实在宏观上来说，虽然说个人负担可能会有轻微上升，但是对于整个医疗系统来说是好的。因为之前的医院一直都是在亏本经营，政策稍微调整以后，至少能把医生的主观能动性吊起来，利好患者🤔这样理解没问题吧？"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1847666593788248064",
+        "conversation_id": "2133568693112279115",
+        "created_at": "2026-12-17T16:08:15.000Z",
+        "display_text_range": [
+          10,
+          116
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-17T17:08:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2133595135464411551"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1723532985679704064",
+              "start": 0,
+              "username": "HFRin_CN"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133595135464411551",
+        "in_reply_to_user_id": "1723532985679704064",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 5,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133594224746762690",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@HFRin_CN 是能报销的多，但是带来的后果是医保扛不住。医保扛不住带来的直观影响是：“在出这个政策之前，在医院里面哪怕我愿意 100% 出钱，也是买不到进口药的。”所以目前改革之后，至少加钱还有的选，之前是所有人都必须用破药。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-12T02:47:55.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "BT",
+              "full_name": "Bhutan",
+              "geo": {
+                "coordinates": [
+                  90.5,
+                  27.5
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "Oct 2007 | SCU | Computer Network major | 165cm/46kg | Network Operations | Huawei HCIE-Datacom | CISP certified (CNITSEC) \nHRT since 24.03.19✨\nOpen to friends",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "hfrin.com",
+                "end": 23,
+                "expanded_url": "https://www.hfrin.com/",
+                "start": 0,
+                "url": "https://t.co/N9WRdgcDlZ"
+              }
+            ]
+          }
+        },
+        "id": "1723532985679704064",
+        "is_identity_verified": false,
+        "location": "不明",
+        "most_recent_tweet_id": "2133596481487810867",
+        "name": "HFRin🍼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1723532985679704064/1795720558",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114715648920371200/m9lZGIvV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2609,
+          "following_count": 225,
+          "like_count": 2695,
+          "listed_count": 3,
+          "media_count": 531,
+          "tweet_count": 3094
+        },
+        "url": "https://t.co/N9WRdgcDlZ",
+        "username": "HFRin_CN",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-10-19T15:50:30.000Z",
+        "description": "大陆持牌保险经纪人\n1️⃣商业医疗险/重疾危疾险/储蓄年金险\n2️⃣养老规划/FIRE规划/婚前财产隔离\n3️⃣家族信托/分红储蓄/派息基金规划\n咨询V：Zephyr_zuoyou\n\n碎碎念小号 @Zephyrzuoyou",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 111,
+                "start": 98,
+                "username": "Zephyrzuoyou"
+              }
+            ]
+          }
+        },
+        "id": "1847666593788248064",
+        "is_identity_verified": true,
+        "location": "上海",
+        "most_recent_tweet_id": "2133596308049121720",
+        "name": "左右之",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1847666593788248064/1796143415",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2126558957368225792/4-7xBPVR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 216,
+          "following_count": 217,
+          "like_count": 524,
+          "listed_count": 1,
+          "media_count": 40,
+          "tweet_count": 333
+        },
+        "url": "",
+        "username": "Zuoyouzhi",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}
