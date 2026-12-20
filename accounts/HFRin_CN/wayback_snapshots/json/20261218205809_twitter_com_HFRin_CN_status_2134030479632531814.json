@@ -1,0 +1,283 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1723532985679704064",
+    "conversation_id": "2133974160061710526",
+    "created_at": "2026-12-18T20:58:09.000Z",
+    "display_text_range": [
+      28,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-18T21:58:09.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2134030479632531814"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "191711546",
+          "start": 0,
+          "username": "TrickyCorsac"
+        },
+        {
+          "end": 27,
+          "id": "1496918542217879557",
+          "start": 14,
+          "username": "KostaKrempov"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2134030479632531814",
+    "in_reply_to_user_id": "191711546",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2133997451149533188",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@TrickyCorsac @KostaKrempov Is the handwritten script of Russian doctors just as illegible? I always thought only in China was it like this."
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1723532985679704064",
+        "conversation_id": "2133974160061710526",
+        "created_at": "2026-12-18T20:58:09.000Z",
+        "display_text_range": [
+          28,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-18T21:58:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2134030479632531814"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "191711546",
+              "start": 0,
+              "username": "TrickyCorsac"
+            },
+            {
+              "end": 27,
+              "id": "1496918542217879557",
+              "start": 14,
+              "username": "KostaKrempov"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2134030479632531814",
+        "in_reply_to_user_id": "191711546",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133997451149533188",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@TrickyCorsac @KostaKrempov Is the handwritten script of Russian doctors just as illegible? I always thought only in China was it like this."
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "191711546",
+        "conversation_id": "2133974160061710526",
+        "created_at": "2026-12-18T18:46:54.000Z",
+        "display_text_range": [
+          14,
+          74
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-18T19:46:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2133997451149533188"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1496918542217879557",
+              "start": 0,
+              "username": "KostaKrempov"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133997451149533188",
+        "in_reply_to_user_id": "1496918542217879557",
+        "lang": "ru",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 12410,
+          "like_count": 114,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133974160061710526",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@KostaKrempov Так то он работает врачом, а президенство это так, для души."
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-12T02:47:55.000Z",
+        "description": "Oct 2007 | SCU | Computer Network major | 165cm/46kg | Network Operations | Huawei HCIE-Datacom | CISP certified (CNITSEC) \nHRT since 24.03.19✨\nOpen to friends",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "hfrin.com",
+                "end": 23,
+                "expanded_url": "https://www.hfrin.com/",
+                "start": 0,
+                "url": "https://t.co/N9WRdgcDlZ"
+              }
+            ]
+          }
+        },
+        "id": "1723532985679704064",
+        "is_identity_verified": false,
+        "location": "不明",
+        "most_recent_tweet_id": "2134030479632531814",
+        "name": "HFRin🍼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1723532985679704064/1795720558",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114715648920371200/m9lZGIvV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2607,
+          "following_count": 225,
+          "like_count": 2698,
+          "listed_count": 3,
+          "media_count": 531,
+          "tweet_count": 3095
+        },
+        "url": "https://t.co/N9WRdgcDlZ",
+        "username": "HFRin_CN",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2010-09-17T04:06:07.000Z",
+        "description": "Дизайнер интерфейсов",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "corsacux.tilda.ws",
+                "end": 23,
+                "expanded_url": "https://corsacux.tilda.ws/",
+                "start": 0,
+                "url": "https://t.co/a4HqSbzGV0"
+              }
+            ]
+          }
+        },
+        "id": "191711546",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2133998991352401978",
+        "name": "Sergey Corsac",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/191711546/1782277519",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2069494469641056257/CHHSVYqm_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 35,
+          "following_count": 344,
+          "like_count": 7578,
+          "listed_count": 13,
+          "media_count": 498,
+          "tweet_count": 9652
+        },
+        "url": "https://t.co/a4HqSbzGV0",
+        "username": "TrickyCorsac",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-02-24T18:43:06.000Z",
+        "description": "В ответе за всё.",
+        "id": "1496918542217879557",
+        "is_identity_verified": false,
+        "location": "Украина",
+        "most_recent_tweet_id": "2133974160061710526",
+        "name": "КОБЗАРЬ 🔱",
+        "pinned_tweet_id": "2019048299207249946",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1496918542217879557/1649952068",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2125498890854014976/L9yXOFwD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 11733,
+          "following_count": 3566,
+          "like_count": 141499,
+          "listed_count": 150,
+          "media_count": 6267,
+          "tweet_count": 22063
+        },
+        "url": "",
+        "username": "KostaKrempov",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}
