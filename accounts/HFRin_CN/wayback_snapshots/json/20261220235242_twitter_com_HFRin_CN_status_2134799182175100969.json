@@ -1,0 +1,308 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2134799164802207744"
+      ]
+    },
+    "author_id": "1723532985679704064",
+    "conversation_id": "2134693742703685782",
+    "created_at": "2026-12-20T23:52:42.000Z",
+    "display_text_range": [
+      11,
+      11
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-21T00:52:42.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2134799182175100969"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2132128807880712192",
+          "start": 0,
+          "username": "halalulala"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/8rdD2cqw5a",
+          "end": 35,
+          "expanded_url": "https://x.com/HFRin_CN/status/2134799182175100969/photo/1",
+          "media_key": "3_2134799164802207744",
+          "start": 12,
+          "url": "https://t.co/8rdD2cqw5a"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2134799182175100969",
+    "in_reply_to_user_id": "2132128807880712192",
+    "lang": "qme",
+    "media_metadata": [
+      {
+        "media_key": "3_2134799164802207744"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2134693742703685782",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@halalulala https://t.co/8rdD2cqw5a"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2450,
+        "media_key": "3_2134799164802207744",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaBUh5zWEAARFJV.jpg",
+        "width": 2600
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2134799164802207744"
+          ]
+        },
+        "author_id": "1723532985679704064",
+        "conversation_id": "2134693742703685782",
+        "created_at": "2026-12-20T23:52:42.000Z",
+        "display_text_range": [
+          11,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-21T00:52:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2134799182175100969"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2132128807880712192",
+              "start": 0,
+              "username": "halalulala"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/8rdD2cqw5a",
+              "end": 35,
+              "expanded_url": "https://x.com/HFRin_CN/status/2134799182175100969/photo/1",
+              "media_key": "3_2134799164802207744",
+              "start": 12,
+              "url": "https://t.co/8rdD2cqw5a"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2134799182175100969",
+        "in_reply_to_user_id": "2132128807880712192",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2134799164802207744"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2134693742703685782",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@halalulala https://t.co/8rdD2cqw5a"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2132128807880712192",
+        "card_uri": "https://t.co/FZYk8WtnZb",
+        "conversation_id": "2134693742703685782",
+        "created_at": "2026-12-20T16:53:43.000Z",
+        "display_text_range": [
+          0,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-20T17:53:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2134693742703685782"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "？我恨你's Space · Where live audio conversations happen",
+              "display_url": "x.com/i/spaces/1XyWL…",
+              "end": 23,
+              "expanded_url": "https://x.com/i/spaces/1XyWLvErYbmVnO",
+              "images": [
+                {
+                  "height": 630,
+                  "url": "https://pbs.twimg.com/news_img/2134693743878189056/9B3nxmuI?format=jpg&name=orig",
+                  "width": 1200
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2134693743878189056/9B3nxmuI?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 0,
+              "status": 200,
+              "title": "Happening now: 在这里强烈谴责某群人 / X",
+              "unwound_url": "https://x.com/i/spaces/1XyWLvErYbmVnO",
+              "url": "https://t.co/FZYk8WtnZb"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2134693742703685782",
+        "lang": "zxx",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 541,
+          "like_count": 4,
+          "quote_count": 0,
+          "reply_count": 26,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/FZYk8WtnZb"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-12T02:47:55.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "BT",
+              "full_name": "Bhutan",
+              "geo": {
+                "coordinates": [
+                  90.5,
+                  27.5
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "Oct 2007 | SCU | Computer Network major | 165cm/46kg | Network Operations | Huawei HCIE-Datacom | CISP certified (CNITSEC) \nHRT since 24.03.19✨\nOpen to friends",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "hfrin.com",
+                "end": 23,
+                "expanded_url": "https://www.hfrin.com/",
+                "start": 0,
+                "url": "https://t.co/N9WRdgcDlZ"
+              }
+            ]
+          }
+        },
+        "id": "1723532985679704064",
+        "is_identity_verified": false,
+        "location": "不明",
+        "most_recent_tweet_id": "2134799182175100969",
+        "name": "HFRin🍼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1723532985679704064/1795720558",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114715648920371200/m9lZGIvV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2628,
+          "following_count": 230,
+          "like_count": 2704,
+          "listed_count": 4,
+          "media_count": 533,
+          "tweet_count": 3101
+        },
+        "url": "https://t.co/N9WRdgcDlZ",
+        "username": "HFRin_CN",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-12-13T15:03:24.000Z",
+        "description": "我恨你",
+        "id": "2132128807880712192",
+        "is_identity_verified": false,
+        "location": "中国",
+        "most_recent_tweet_id": "2134757383960469855",
+        "name": "？我恨你",
+        "pinned_tweet_id": "2134538462565150862",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2132128807880712192/1797327296",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2133505200711426048/RbDWi62I_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 81,
+          "following_count": 99,
+          "like_count": 147,
+          "listed_count": 1,
+          "media_count": 10,
+          "tweet_count": 60
+        },
+        "url": "",
+        "username": "halalulala",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

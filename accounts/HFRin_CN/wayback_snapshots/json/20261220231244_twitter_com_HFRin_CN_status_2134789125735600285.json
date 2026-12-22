@@ -1,0 +1,355 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1723532985679704064",
+    "conversation_id": "2134526799967395953",
+    "created_at": "2026-12-20T23:12:44.000Z",
+    "display_text_range": [
+      36,
+      75
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-21T00:12:44.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2134789125735600285"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "2093000855146684416",
+          "start": 0,
+          "username": "jamsonon"
+        },
+        {
+          "end": 25,
+          "id": "1578415116860551168",
+          "start": 10,
+          "username": "TTWong51878687"
+        },
+        {
+          "end": 35,
+          "id": "1103830967163117568",
+          "start": 26,
+          "username": "anblk984"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2134789125735600285",
+    "in_reply_to_user_id": "2093000855146684416",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2134702028425470121",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@jamsonon @TTWong51878687 @anblk984 他都已经准备规模化养殖北京人了，非法组织卖血，这个罪名估计是最小的一个罪了吧🤓"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1723532985679704064",
+        "conversation_id": "2134526799967395953",
+        "created_at": "2026-12-20T23:12:44.000Z",
+        "display_text_range": [
+          36,
+          75
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-21T00:12:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2134789125735600285"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2093000855146684416",
+              "start": 0,
+              "username": "jamsonon"
+            },
+            {
+              "end": 25,
+              "id": "1578415116860551168",
+              "start": 10,
+              "username": "TTWong51878687"
+            },
+            {
+              "end": 35,
+              "id": "1103830967163117568",
+              "start": 26,
+              "username": "anblk984"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2134789125735600285",
+        "in_reply_to_user_id": "2093000855146684416",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2134702028425470121",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@jamsonon @TTWong51878687 @anblk984 他都已经准备规模化养殖北京人了，非法组织卖血，这个罪名估计是最小的一个罪了吧🤓"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2093000855146684416",
+        "conversation_id": "2134526799967395953",
+        "created_at": "2026-12-20T17:26:39.000Z",
+        "display_text_range": [
+          26,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-20T18:26:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2134702028425470121"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1578415116860551168",
+              "start": 0,
+              "username": "TTWong51878687"
+            },
+            {
+              "end": 25,
+              "id": "1103830967163117568",
+              "start": 16,
+              "username": "anblk984"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2134702028425470121",
+        "in_reply_to_user_id": "1578415116860551168",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 769,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2134528170473013484",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@TTWong51878687 @anblk984 有非法组织卖血罪"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-12T02:47:55.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "BT",
+              "full_name": "Bhutan",
+              "geo": {
+                "coordinates": [
+                  90.5,
+                  27.5
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "Oct 2007 | SCU | Computer Network major | 165cm/46kg | Network Operations | Huawei HCIE-Datacom | CISP certified (CNITSEC) \nHRT since 24.03.19✨\nOpen to friends",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "hfrin.com",
+                "end": 23,
+                "expanded_url": "https://www.hfrin.com/",
+                "start": 0,
+                "url": "https://t.co/N9WRdgcDlZ"
+              }
+            ]
+          }
+        },
+        "id": "1723532985679704064",
+        "is_identity_verified": false,
+        "location": "不明",
+        "most_recent_tweet_id": "2134789125735600285",
+        "name": "HFRin🍼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1723532985679704064/1795720558",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114715648920371200/m9lZGIvV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2628,
+          "following_count": 230,
+          "like_count": 2704,
+          "listed_count": 4,
+          "media_count": 532,
+          "tweet_count": 3100
+        },
+        "url": "https://t.co/N9WRdgcDlZ",
+        "username": "HFRin_CN",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-27T15:41:54.000Z",
+        "description": "",
+        "id": "2093000855146684416",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2134702028425470121",
+        "name": "yum777",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115474320772431872/d0yNe8P4_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1,
+          "following_count": 25,
+          "like_count": 57,
+          "listed_count": 0,
+          "media_count": 1,
+          "tweet_count": 19
+        },
+        "url": "",
+        "username": "jamsonon",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-10-07T16:01:20.000Z",
+        "description": "牢中人 | 男 | 腰肌劳损、肩周炎、记忆衰退\n赛博鼠鼠，没事找咱聊",
+        "id": "1578415116860551168",
+        "is_identity_verified": false,
+        "location": "北京市西城区新华门大街28号",
+        "most_recent_tweet_id": "2134659577195180141",
+        "name": "赛博鼠鼠TT",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1578415116860551168/1778761960",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2054903695117303808/bU0E4Xl__normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 159,
+          "following_count": 34,
+          "like_count": 3998,
+          "listed_count": 8,
+          "media_count": 118,
+          "tweet_count": 4151
+        },
+        "url": "",
+        "username": "TTWong51878687",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-03-08T01:33:05.000Z",
+        "description": "黄泛区说书人/十七岁美少蛆/数学家教接单中/狐鸣鬼泣，醒时尽皆虚妄；嬉笑怒骂，更无一物是真/半缘修道半缘@juunanachan/小游戏置顶@losb555",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 64,
+                "start": 52,
+                "username": "juunanachan"
+              },
+              {
+                "end": 78,
+                "start": 70,
+                "username": "losb555"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/orewamaruganesu",
+                "end": 23,
+                "expanded_url": "https://t.me/orewamaruganesu",
+                "start": 0,
+                "url": "https://t.co/H2pejl6igE"
+              }
+            ]
+          }
+        },
+        "id": "1103830967163117568",
+        "is_identity_verified": false,
+        "location": "梁家河冲浪里          下面是tg频道",
+        "most_recent_tweet_id": "2134784897378295990",
+        "name": "琵琶牧々",
+        "pinned_tweet_id": "2115023871271432360",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1103830967163117568/1782207138",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2091015106889166848/J7fbT7o7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 19615,
+          "following_count": 1085,
+          "like_count": 141252,
+          "listed_count": 83,
+          "media_count": 4128,
+          "tweet_count": 33987
+        },
+        "url": "https://t.co/H2pejl6igE",
+        "username": "anblk984",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

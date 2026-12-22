@@ -1,0 +1,398 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2135011314426589184",
+        "3_2135011335129673728"
+      ]
+    },
+    "author_id": "1723532985679704064",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2134693742703685782",
+    "created_at": "2026-12-21T13:55:48.000Z",
+    "display_text_range": [
+      11,
+      11
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-21T14:55:48.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2135011355715375152"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2132128807880712192",
+          "start": 0,
+          "username": "halalulala"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/PlYEvnjIn0",
+          "end": 35,
+          "expanded_url": "https://x.com/HFRin_CN/status/2135011355715375152/photo/1",
+          "media_key": "3_2135011314426589184",
+          "start": 12,
+          "url": "https://t.co/PlYEvnjIn0"
+        },
+        {
+          "display_url": "pic.x.com/PlYEvnjIn0",
+          "end": 35,
+          "expanded_url": "https://x.com/HFRin_CN/status/2135011355715375152/photo/2",
+          "media_key": "3_2135011335129673728",
+          "start": 12,
+          "url": "https://t.co/PlYEvnjIn0"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2135011355715375152",
+    "in_reply_to_user_id": "1723532985679704064",
+    "lang": "qme",
+    "media_metadata": [
+      {
+        "media_key": "3_2135011314426589184"
+      },
+      {
+        "media_key": "3_2135011335129673728"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2135010556775985571",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@halalulala https://t.co/PlYEvnjIn0"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4096,
+        "media_key": "3_2135011314426589184",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaEVeovWMAAvmNQ.jpg",
+        "width": 2774
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2135011335129673728",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaEVf13WMAAGScb.jpg",
+        "width": 2774
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2135010533807915008",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaEUxMtWgAAQdsH.jpg",
+        "width": 2774
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2135011314426589184",
+            "3_2135011335129673728"
+          ]
+        },
+        "author_id": "1723532985679704064",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2134693742703685782",
+        "created_at": "2026-12-21T13:55:48.000Z",
+        "display_text_range": [
+          11,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-21T14:55:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2135011355715375152"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2132128807880712192",
+              "start": 0,
+              "username": "halalulala"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/PlYEvnjIn0",
+              "end": 35,
+              "expanded_url": "https://x.com/HFRin_CN/status/2135011355715375152/photo/1",
+              "media_key": "3_2135011314426589184",
+              "start": 12,
+              "url": "https://t.co/PlYEvnjIn0"
+            },
+            {
+              "display_url": "pic.x.com/PlYEvnjIn0",
+              "end": 35,
+              "expanded_url": "https://x.com/HFRin_CN/status/2135011355715375152/photo/2",
+              "media_key": "3_2135011335129673728",
+              "start": 12,
+              "url": "https://t.co/PlYEvnjIn0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2135011355715375152",
+        "in_reply_to_user_id": "1723532985679704064",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2135011314426589184"
+          },
+          {
+            "media_key": "3_2135011335129673728"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135010556775985571",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@halalulala https://t.co/PlYEvnjIn0"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2135010533807915008"
+          ]
+        },
+        "author_id": "1723532985679704064",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2134693742703685782",
+        "created_at": "2026-12-21T13:52:37.000Z",
+        "display_text_range": [
+          11,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-21T14:52:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2135010556775985571"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2132128807880712192",
+              "start": 0,
+              "username": "halalulala"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/f3CDGblmYa",
+              "end": 35,
+              "expanded_url": "https://x.com/HFRin_CN/status/2135010556775985571/photo/1",
+              "media_key": "3_2135010533807915008",
+              "start": 12,
+              "url": "https://t.co/f3CDGblmYa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2135010556775985571",
+        "in_reply_to_user_id": "2132128807880712192",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2135010533807915008"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 3,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2134693742703685782",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@halalulala https://t.co/f3CDGblmYa"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-12T02:47:55.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "BT",
+              "full_name": "Bhutan",
+              "geo": {
+                "coordinates": [
+                  90.5,
+                  27.5
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "Oct 2007 | SCU | Computer Network major | 165cm/46kg | Network Operations | Huawei HCIE-Datacom | CISP certified (CNITSEC) \nHRT since 24.03.19✨\nOpen to friends",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "hfrin.com",
+                "end": 23,
+                "expanded_url": "https://www.hfrin.com/",
+                "start": 0,
+                "url": "https://t.co/N9WRdgcDlZ"
+              }
+            ]
+          }
+        },
+        "id": "1723532985679704064",
+        "is_identity_verified": false,
+        "location": "不明",
+        "most_recent_tweet_id": "2135011355715375152",
+        "name": "HFRin🍼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1723532985679704064/1795720558",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114715648920371200/m9lZGIvV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2632,
+          "following_count": 233,
+          "like_count": 2704,
+          "listed_count": 4,
+          "media_count": 536,
+          "tweet_count": 3104
+        },
+        "url": "https://t.co/N9WRdgcDlZ",
+        "username": "HFRin_CN",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-12-13T15:03:24.000Z",
+        "description": "我恨你",
+        "id": "2132128807880712192",
+        "is_identity_verified": false,
+        "location": "恨你",
+        "most_recent_tweet_id": "2134997238862811627",
+        "name": "我到底惹谁了我恨你们我讨厌你们我会永远看着你们",
+        "pinned_tweet_id": "2134911494378885120",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2132128807880712192/1797327296",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2133505200711426048/RbDWi62I_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 84,
+          "following_count": 102,
+          "like_count": 163,
+          "listed_count": 1,
+          "media_count": 9,
+          "tweet_count": 67
+        },
+        "url": "",
+        "username": "halalulala",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
