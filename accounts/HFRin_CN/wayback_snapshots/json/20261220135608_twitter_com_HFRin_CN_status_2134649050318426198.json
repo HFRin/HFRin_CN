@@ -1,0 +1,204 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2134649020001947649",
+        "3_2134649035785191424"
+      ]
+    },
+    "author_id": "1723532985679704064",
+    "conversation_id": "2134649050318426198",
+    "created_at": "2026-12-20T13:56:08.000Z",
+    "display_text_range": [
+      0,
+      68
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-20T14:56:08.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2134649050318426198"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/EBlbPfgDnt",
+          "end": 92,
+          "expanded_url": "https://x.com/HFRin_CN/status/2134649050318426198/photo/1",
+          "media_key": "3_2134649020001947649",
+          "start": 69,
+          "url": "https://t.co/EBlbPfgDnt"
+        },
+        {
+          "display_url": "pic.x.com/EBlbPfgDnt",
+          "end": 92,
+          "expanded_url": "https://x.com/HFRin_CN/status/2134649050318426198/photo/2",
+          "media_key": "3_2134649035785191424",
+          "start": 69,
+          "url": "https://t.co/EBlbPfgDnt"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2134649050318426198",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2134649020001947649"
+      },
+      {
+        "media_key": "3_2134649035785191424"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "白猫吃的满脑肥肠，动都动不了怎么抓老鼠？\n黑猫没有吃的皮包骨头，瘦的走都走不动，怎么抓老鼠？\n（没有任何的隐喻映射，单纯。讨论猫咪而已） https://t.co/EBlbPfgDnt"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1706,
+        "media_key": "3_2134649020001947649",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZ_L-U1aEAEYGih.jpg",
+        "width": 1080
+      },
+      {
+        "height": 2522,
+        "media_key": "3_2134649035785191424",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZ_L_PobQAA-04J.jpg",
+        "width": 1440
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2134649020001947649",
+            "3_2134649035785191424"
+          ]
+        },
+        "author_id": "1723532985679704064",
+        "conversation_id": "2134649050318426198",
+        "created_at": "2026-12-20T13:56:08.000Z",
+        "display_text_range": [
+          0,
+          68
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-20T14:56:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2134649050318426198"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/EBlbPfgDnt",
+              "end": 92,
+              "expanded_url": "https://x.com/HFRin_CN/status/2134649050318426198/photo/1",
+              "media_key": "3_2134649020001947649",
+              "start": 69,
+              "url": "https://t.co/EBlbPfgDnt"
+            },
+            {
+              "display_url": "pic.x.com/EBlbPfgDnt",
+              "end": 92,
+              "expanded_url": "https://x.com/HFRin_CN/status/2134649050318426198/photo/2",
+              "media_key": "3_2134649035785191424",
+              "start": 69,
+              "url": "https://t.co/EBlbPfgDnt"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2134649050318426198",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2134649020001947649"
+          },
+          {
+            "media_key": "3_2134649035785191424"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "白猫吃的满脑肥肠，动都动不了怎么抓老鼠？\n黑猫没有吃的皮包骨头，瘦的走都走不动，怎么抓老鼠？\n（没有任何的隐喻映射，单纯。讨论猫咪而已） https://t.co/EBlbPfgDnt"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-12T02:47:55.000Z",
+        "description": "Oct 2007 | SCU | Computer Network major | 165cm/46kg | Network Operations | Huawei HCIE-Datacom | CISP certified (CNITSEC) \nHRT since 24.03.19✨\nOpen to friends",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "hfrin.com",
+                "end": 23,
+                "expanded_url": "https://www.hfrin.com/",
+                "start": 0,
+                "url": "https://t.co/N9WRdgcDlZ"
+              }
+            ]
+          }
+        },
+        "id": "1723532985679704064",
+        "is_identity_verified": false,
+        "location": "不明",
+        "most_recent_tweet_id": "2134649050318426198",
+        "name": "HFRin🍼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1723532985679704064/1795720558",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114715648920371200/m9lZGIvV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2627,
+          "following_count": 230,
+          "like_count": 2703,
+          "listed_count": 4,
+          "media_count": 532,
+          "tweet_count": 3099
+        },
+        "url": "https://t.co/N9WRdgcDlZ",
+        "username": "HFRin_CN",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}
