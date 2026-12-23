@@ -1,0 +1,245 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1723532985679704064",
+    "conversation_id": "2135100520725610581",
+    "created_at": "2026-12-21T22:42:32.000Z",
+    "display_text_range": [
+      12,
+      58
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-21T23:42:32.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2135143912364769607"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2132128807880712192",
+          "start": 0,
+          "username": "halalulala"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2135143912364769607",
+    "in_reply_to_user_id": "2132128807880712192",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2135100520725610581",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@halalulala 小弟弟，你用手握住腿中间的那个长长的蘑菇上下滑动拍视频喊我名字，然后姐姐请你吃麦当劳怎么样呀"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1723532985679704064",
+        "conversation_id": "2135100520725610581",
+        "created_at": "2026-12-21T22:42:32.000Z",
+        "display_text_range": [
+          12,
+          58
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-21T23:42:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2135143912364769607"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2132128807880712192",
+              "start": 0,
+              "username": "halalulala"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2135143912364769607",
+        "in_reply_to_user_id": "2132128807880712192",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135100520725610581",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@halalulala 小弟弟，你用手握住腿中间的那个长长的蘑菇上下滑动拍视频喊我名字，然后姐姐请你吃麦当劳怎么样呀"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2132128807880712192",
+        "card_uri": "https://t.co/ImfoDZb18X",
+        "conversation_id": "2135100520725610581",
+        "created_at": "2026-12-21T19:50:07.000Z",
+        "display_text_range": [
+          0,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-21T20:50:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2135100520725610581"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "呵呵's Space · Where live audio conversations happen",
+              "display_url": "x.com/i/spaces/1evlO…",
+              "end": 23,
+              "expanded_url": "https://x.com/i/spaces/1evlONLRvBRMAL",
+              "images": [
+                {
+                  "height": 630,
+                  "url": "https://pbs.twimg.com/news_img/2135100521933615104/bSFHjlTs?format=jpg&name=orig",
+                  "width": 1200
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2135100521933615104/bSFHjlTs?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 0,
+              "status": 200,
+              "title": "Happening now: 如果早上了麻烦叫醒我 / X",
+              "unwound_url": "https://x.com/i/spaces/1evlONLRvBRMAL",
+              "url": "https://t.co/ImfoDZb18X"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2135100520725610581",
+        "lang": "zxx",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 59,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/ImfoDZb18X"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-12T02:47:55.000Z",
+        "description": "Oct 2007 | SCU | Computer Network major | 165cm/46kg | Network Operations | Huawei HCIE-Datacom | CISP certified (CNITSEC) \nHRT since 24.03.19✨\nOpen to friends",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "hfrin.com",
+                "end": 23,
+                "expanded_url": "https://www.hfrin.com/",
+                "start": 0,
+                "url": "https://t.co/N9WRdgcDlZ"
+              }
+            ]
+          }
+        },
+        "id": "1723532985679704064",
+        "is_identity_verified": false,
+        "location": "不明",
+        "most_recent_tweet_id": "2135143912364769607",
+        "name": "HFRin🍼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1723532985679704064/1795720558",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114715648920371200/m9lZGIvV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2631,
+          "following_count": 233,
+          "like_count": 2704,
+          "listed_count": 4,
+          "media_count": 536,
+          "tweet_count": 3105
+        },
+        "url": "https://t.co/N9WRdgcDlZ",
+        "username": "HFRin_CN",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-12-13T15:03:24.000Z",
+        "description": "呵呵呵呵呵呵",
+        "id": "2132128807880712192",
+        "is_identity_verified": false,
+        "location": "呵呵呵呵",
+        "most_recent_tweet_id": "2135130849272332463",
+        "name": "呵呵",
+        "pinned_tweet_id": "2135112078587564338",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2132128807880712192/1797327296",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2133505200711426048/RbDWi62I_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 87,
+          "following_count": 102,
+          "like_count": 164,
+          "listed_count": 1,
+          "media_count": 10,
+          "tweet_count": 66
+        },
+        "url": "",
+        "username": "halalulala",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
