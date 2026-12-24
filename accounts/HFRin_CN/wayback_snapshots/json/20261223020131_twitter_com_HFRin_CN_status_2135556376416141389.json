@@ -1,0 +1,369 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1723532985679704064",
+    "conversation_id": "2135510320718475281",
+    "created_at": "2026-12-23T02:01:31.000Z",
+    "display_text_range": [
+      11,
+      21
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-23T03:01:31.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2135556376416141389"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "257050388",
+          "start": 0,
+          "username": "WanjunXie"
+        },
+        {
+          "end": 16,
+          "id": "1720665183188922368",
+          "start": 11,
+          "username": "grok"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2135556376416141389",
+    "in_reply_to_user_id": "257050388",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2135510320718475281",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@WanjunXie @grok 视频来源"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 23668,
+        "height": 1920,
+        "media_key": "13_2135460986081710080",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2135460986081710080/img/x3mfXeEsnIty1By7.jpg",
+        "public_metrics": {
+          "view_count": 13114
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2135460986081710080/vid/avc1/1080x1920/181T7O-L2crnxt_Z.mp4"
+          },
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2135460986081710080/vid/avc1/320x568/6Z29HZwrGTI3U9ZY.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2135460986081710080/vid/avc1/480x852/btUGtC4y_Q4F3hf3.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2135460986081710080/pl/oMKwLMslEqBxPe4_.m3u8?v=cfc"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2135460986081710080/vid/avc1/720x1280/wpb6I-fqOSK9zDOF.mp4"
+          }
+        ],
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1723532985679704064",
+        "conversation_id": "2135510320718475281",
+        "created_at": "2026-12-23T02:01:31.000Z",
+        "display_text_range": [
+          11,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-23T03:01:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2135556376416141389"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "257050388",
+              "start": 0,
+              "username": "WanjunXie"
+            },
+            {
+              "end": 16,
+              "id": "1720665183188922368",
+              "start": 11,
+              "username": "grok"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2135556376416141389",
+        "in_reply_to_user_id": "257050388",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135510320718475281",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@WanjunXie @grok 视频来源"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2135460986081710080"
+          ],
+          "media_source_tweet_id": [
+            "2135462118363418654"
+          ]
+        },
+        "author_id": "257050388",
+        "conversation_id": "2135510320718475281",
+        "created_at": "2026-12-22T22:58:30.000Z",
+        "display_text_range": [
+          0,
+          75
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-22T23:58:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2135510320718475281"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/041Lzqvnar",
+              "end": 288,
+              "expanded_url": "https://x.com/chnizhzhngling1/status/2135462118363418654/video/1",
+              "media_key": "13_2135460986081710080",
+              "start": 265,
+              "url": "https://t.co/041Lzqvnar"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2135510320718475281",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2135460986081710080"
+          }
+        ],
+        "note_tweet": {
+          "entities": {
+            "urls": [
+              {
+                "display_url": "x.com/chnizhzhngling…",
+                "end": 288,
+                "expanded_url": "https://x.com/chnizhzhngling1/status/2135462118363418654/video/1",
+                "start": 265,
+                "url": "https://t.co/041Lzqvnar"
+              }
+            ]
+          },
+          "text": "据传，死亡率高达37%的MERS病毒已经在中国西北地区全面传播！这是西北某城市的医院里，不仅入院急诊的病人已经人满为患了，医护人员也穿上了病毒防护服！\n\n于此同时，中共当局还在掩盖病毒传播的情况，对外只宣称，在新疆发现3人被确诊了MERS病毒，其中一人已经死亡。但是，在通常情况下，如果一个地方发现了三名病毒感染者，就说明这个地方，病毒已经全面传播了。\n\n另外据传，由于中国经济崩溃，导致全国有数亿人失业，这对中共政权的生存，带来了极其严重的威胁，所以，有习近平亲自下达指令，向公众投毒，并利用病毒来杀人和维稳，来保卫中共政权。 https://t.co/041Lzqvnar"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 48,
+          "impression_count": 24527,
+          "like_count": 264,
+          "quote_count": 16,
+          "reply_count": 27,
+          "retweet_count": 93
+        },
+        "reply_settings": "everyone",
+        "text": "据传，死亡率高达37%的MERS病毒已经在中国西北地区全面传播！这是西北某城市的医院里，不仅入院急诊的病人已经人满为患了，医护人员也穿上了病毒防护服！"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-12T02:47:55.000Z",
+        "description": "Oct 2007 | SCU | Computer Network major | 165cm/46kg | Network Operations | Huawei HCIE-Datacom | CISP certified (CNITSEC) \nHRT since 24.03.19✨\nOpen to friends",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "hfrin.com",
+                "end": 23,
+                "expanded_url": "https://www.hfrin.com/",
+                "start": 0,
+                "url": "https://t.co/N9WRdgcDlZ"
+              }
+            ]
+          }
+        },
+        "id": "1723532985679704064",
+        "is_identity_verified": false,
+        "location": "不明",
+        "most_recent_tweet_id": "2135556376416141389",
+        "name": "HFRin🍼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1723532985679704064/1795720558",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114715648920371200/m9lZGIvV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2634,
+          "following_count": 234,
+          "like_count": 2704,
+          "listed_count": 3,
+          "media_count": 536,
+          "tweet_count": 3106
+        },
+        "url": "https://t.co/N9WRdgcDlZ",
+        "username": "HFRin_CN",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2011-02-24T16:31:06.000Z",
+        "description": "中国民主党主席 Chairman of China Dempcracy Party\n 中国民主党的政治理念：公平、公正、天下为公！\nIdea of CDP: Fireness, Justice and the Political Power belong to all Citizens!",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "hqcdp.org",
+                "end": 23,
+                "expanded_url": "http://www.hqcdp.org",
+                "start": 0,
+                "url": "https://t.co/6NrkK1ZJb3"
+              }
+            ]
+          }
+        },
+        "id": "257050388",
+        "is_identity_verified": false,
+        "location": "New York",
+        "most_recent_tweet_id": "2135544293271957940",
+        "name": "谢万军 Wanjun Xie",
+        "pinned_tweet_id": "1777780487869669623",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/257050388/1774268357",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1995369969018601472/bcX4s1lY_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 175250,
+          "following_count": 6230,
+          "like_count": 55800,
+          "listed_count": 682,
+          "media_count": 22525,
+          "tweet_count": 64133
+        },
+        "url": "https://t.co/6NrkK1ZJb3",
+        "username": "WanjunXie",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/profile_images/2108973816865067008/eES3dbLy_bigger.jpg",
+          "description": "SpaceX Super Intelligence",
+          "url": "https://twitter.com/SpaceXSI",
+          "user_id": [
+            "1661523610111193088"
+          ]
+        },
+        "created_at": "2023-11-04T04:52:34.000Z",
+        "description": "@grok it",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 5,
+                "start": 0,
+                "username": "grok"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "grok.com/download",
+                "end": 23,
+                "expanded_url": "http://grok.com/download",
+                "start": 0,
+                "url": "https://t.co/fqNKQSjjG9"
+              }
+            ]
+          }
+        },
+        "id": "1720665183188922368",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2135556391964196911",
+        "name": "Grok",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720665183188922368/1778202520",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2057885623374290944/lmj0pawP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9551825,
+          "following_count": 4,
+          "like_count": 148,
+          "listed_count": 8538,
+          "media_count": 4170494,
+          "tweet_count": 159338239
+        },
+        "url": "https://t.co/fqNKQSjjG9",
+        "username": "grok",
+        "verified": true,
+        "verified_type": "business"
+      }
+    ]
+  }
+}
