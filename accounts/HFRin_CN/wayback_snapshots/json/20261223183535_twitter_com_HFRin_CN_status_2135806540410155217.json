@@ -1,0 +1,368 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2135806415231201280",
+        "3_2135806530633302016"
+      ]
+    },
+    "author_id": "1723532985679704064",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2135787583372451865",
+    "created_at": "2026-12-23T18:35:35.000Z",
+    "display_text_range": [
+      11,
+      11
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-23T19:35:35.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2135806540410155217"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2132128807880712192",
+          "start": 0,
+          "username": "halalulala"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/48741pbuKR",
+          "end": 35,
+          "expanded_url": "https://x.com/HFRin_CN/status/2135806540410155217/photo/1",
+          "media_key": "3_2135806415231201280",
+          "start": 12,
+          "url": "https://t.co/48741pbuKR"
+        },
+        {
+          "display_url": "pic.x.com/48741pbuKR",
+          "end": 35,
+          "expanded_url": "https://x.com/HFRin_CN/status/2135806540410155217/photo/2",
+          "media_key": "3_2135806530633302016",
+          "start": 12,
+          "url": "https://t.co/48741pbuKR"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2135806540410155217",
+    "in_reply_to_user_id": "2132128807880712192",
+    "lang": "qme",
+    "media_metadata": [
+      {
+        "media_key": "3_2135806415231201280"
+      },
+      {
+        "media_key": "3_2135806530633302016"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2135787583372451865",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@halalulala https://t.co/48741pbuKR"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1350,
+        "media_key": "3_2135806415231201280",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaPonmDbMAAwAFY.jpg",
+        "width": 2560
+      },
+      {
+        "height": 1274,
+        "media_key": "3_2135806530633302016",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaPouT9bgAAKmPG.png",
+        "width": 2550
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2135806415231201280",
+            "3_2135806530633302016"
+          ]
+        },
+        "author_id": "1723532985679704064",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2135787583372451865",
+        "created_at": "2026-12-23T18:35:35.000Z",
+        "display_text_range": [
+          11,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-23T19:35:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2135806540410155217"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2132128807880712192",
+              "start": 0,
+              "username": "halalulala"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/48741pbuKR",
+              "end": 35,
+              "expanded_url": "https://x.com/HFRin_CN/status/2135806540410155217/photo/1",
+              "media_key": "3_2135806415231201280",
+              "start": 12,
+              "url": "https://t.co/48741pbuKR"
+            },
+            {
+              "display_url": "pic.x.com/48741pbuKR",
+              "end": 35,
+              "expanded_url": "https://x.com/HFRin_CN/status/2135806540410155217/photo/2",
+              "media_key": "3_2135806530633302016",
+              "start": 12,
+              "url": "https://t.co/48741pbuKR"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2135806540410155217",
+        "in_reply_to_user_id": "2132128807880712192",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2135806415231201280"
+          },
+          {
+            "media_key": "3_2135806530633302016"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135787583372451865",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@halalulala https://t.co/48741pbuKR"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2132128807880712192",
+        "card_uri": "https://t.co/VKmCllKdco",
+        "conversation_id": "2135787583372451865",
+        "created_at": "2026-12-23T17:20:15.000Z",
+        "display_text_range": [
+          0,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-23T18:20:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2135787583372451865"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "呵呵🍼's Space · Where live audio conversations happen",
+              "display_url": "x.com/i/spaces/1aWkA…",
+              "end": 23,
+              "expanded_url": "https://x.com/i/spaces/1aWkAzggQlqrLB",
+              "images": [
+                {
+                  "height": 630,
+                  "url": "https://pbs.twimg.com/news_img/2135787584546877440/gGtrogXA?format=jpg&name=orig",
+                  "width": 1200
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2135787584546877440/gGtrogXA?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 0,
+              "status": 200,
+              "title": "Happening now: 我服了这么卡 / X",
+              "unwound_url": "https://x.com/i/spaces/1aWkAzggQlqrLB",
+              "url": "https://t.co/VKmCllKdco"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2135787583372451865",
+        "lang": "zxx",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 48,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/VKmCllKdco"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-12T02:47:55.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "BT",
+              "full_name": "Bhutan",
+              "geo": {
+                "coordinates": [
+                  90.5,
+                  27.5
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "Oct 2007 | SCU | Computer Network major | 165cm/46kg | Network Operations | Huawei HCIE-Datacom | CISP certified (CNITSEC) \nHRT since 24.03.19✨\nOpen to friends",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "hfrin.com",
+                "end": 23,
+                "expanded_url": "https://www.hfrin.com/",
+                "start": 0,
+                "url": "https://t.co/N9WRdgcDlZ"
+              }
+            ]
+          }
+        },
+        "id": "1723532985679704064",
+        "is_identity_verified": false,
+        "location": "不明",
+        "most_recent_tweet_id": "2135806540410155217",
+        "name": "HFRin🍼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1723532985679704064/1795720558",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114715648920371200/m9lZGIvV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2634,
+          "following_count": 234,
+          "like_count": 2705,
+          "listed_count": 3,
+          "media_count": 537,
+          "tweet_count": 3107
+        },
+        "url": "https://t.co/N9WRdgcDlZ",
+        "username": "HFRin_CN",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-12-13T15:03:24.000Z",
+        "description": "呵呵呵呵呵呵",
+        "id": "2132128807880712192",
+        "is_identity_verified": false,
+        "location": "🚪 0.01/0.1/1/10/100/1000",
+        "most_recent_tweet_id": "2135787583372451865",
+        "name": "呵呵🍼",
+        "pinned_tweet_id": "2135112078587564338",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2132128807880712192/1797327296",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2135437784685096960/xGoagGrI_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 107,
+          "following_count": 115,
+          "like_count": 169,
+          "listed_count": 1,
+          "media_count": 10,
+          "tweet_count": 75
+        },
+        "url": "",
+        "username": "halalulala",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
