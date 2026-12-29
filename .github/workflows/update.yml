@@ -84,8 +84,15 @@ jobs:
           while IFS= read -r U; do
             if [ -z "$U" ]; then continue; fi
             if [ ! -d "accounts/${U}/wayback_snapshots" ]; then continue; fi
-            cd accounts/${U} && python3 /tmp/archive.py fetch-cdx "$U" || true
-            cd ../..
+            ok=0
+            for attempt in 1 2 3; do
+              cd accounts/${U}
+              if python3 /tmp/archive.py fetch-cdx "$U"; then cd ../..; ok=1; break; fi
+              cd ../..
+              echo "::warning::fetch-cdx 第 ${attempt} 次失败（$U），稍后重试"
+              sleep $((attempt * 15))
+            done
+            [ "$ok" -eq 1 ] || echo "::warning::fetch-cdx 最终失败（$U），沿用本地 cdx_data.json"
           done <<< "${{ steps.info.outputs.accounts }}"
 
       - name: fetch-html
@@ -95,6 +102,18 @@ jobs:
             if [ -z "$U" ]; then continue; fi
             if [ ! -d "accounts/${U}/wayback_snapshots" ]; then continue; fi
             cd accounts/${U} && python3 /tmp/archive.py fetch-html || true
+            cd ../..
+          done <<< "${{ steps.info.outputs.accounts }}"
+
+      - name: fx-sync（FxEmbed 补抓最新推文）
+        if: steps.check.outputs.skip == 'false'
+        run: |
+          while IFS= read -r U; do
+            if [ -z "$U" ]; then continue; fi
+            if [ ! -d "accounts/${U}/wayback_snapshots" ]; then continue; fi
+            cd accounts/${U}
+            python3 ../../tools/sync_fxtwitter.py --user "$U" --snap-dir ./wayback_snapshots || echo "::warning::fx-sync 失败（$U）"
+            python3 /tmp/archive.py render-html || echo "::warning::render-html 失败（$U）"
             cd ../..
           done <<< "${{ steps.info.outputs.accounts }}"
 
