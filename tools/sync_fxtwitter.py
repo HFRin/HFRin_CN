@@ -25,6 +25,7 @@ from datetime import datetime, timezone
 # 默认走服务器上的只读中转（GitHub Actions 出口 IP 会被 FxEmbed 直接返回 404）；
 # 可通过环境变量 FX_API_BASE 覆盖，直连 api.fxtwitter.com 作为最后兜底。
 DEFAULT_API_BASES = ["https://hrt.hfserver.top/fx-relay", "https://api.fxtwitter.com"]
+FX_CDN_BASE = os.environ.get("FX_CDN_BASE", "https://hrt.hfserver.top/fx-relay/fx-cdn").rstrip("/")
 UA = "HFRinTracker-ArchiveSync/1.0 (+https://twitter.hfrin.com/)"
 
 
@@ -205,6 +206,82 @@ def map_status(st: dict, ctx: dict, depth: int = 0) -> dict:
     return data
 
 
+def video_urls(st: dict):
+    media = st.get("media") or {}
+    items = media.get("all") if isinstance(media, dict) else []
+    for m in items or []:
+        if not isinstance(m, dict):
+            continue
+        mtype = (m.get("type") or "").lower()
+        if mtype not in ("video", "animated_gif", "gif"):
+            continue
+        best_url, best_br = "", -1
+        for f in m.get("formats") or []:
+            u = (f or {}).get("url") or ""
+            if not u:
+                continue
+            if (f.get("container") == "mp4") or (".mp4" in u):
+                br = f.get("bitrate") or f.get("bit_rate") or 0
+                if br >= best_br:
+                    best_br, best_url = br, u
+        if not best_url:
+            best_url = m.get("url") or ""
+        if best_url:
+            yield best_url
+
+
+def video_filename(ts: str, url: str) -> str:
+    parsed = urllib.parse.urlparse(url)
+    base = re.sub(r"[^\w\-_.]", "_", (parsed.netloc + parsed.path).strip("/"))[:120]
+    if not base.lower().endswith(".mp4"):
+        base += ".mp4"
+    return ts + "_" + base
+
+
+def ensure_videos(st: dict, snap_dir: str, dry_run: bool = False) -> int:
+    """下载该推文的视频到 video/（命名与 archive.py fetch-video 一致）。"""
+    video_dir = os.path.join(snap_dir, "video")
+    os.makedirs(video_dir, exist_ok=True)
+    try:
+        ts = to_ts(st.get("created_at") or "")
+    except Exception:
+        return 0
+    done = 0
+    for url in video_urls(st):
+        fname = video_filename(ts, url)
+        fpath = os.path.join(video_dir, fname)
+        if os.path.exists(fpath) and os.path.getsize(fpath) > 0:
+            continue
+        if dry_run:
+            log("DRY video %s" % fname)
+            done += 1
+            continue
+        parsed = urllib.parse.urlparse(url)
+        proxy = FX_CDN_BASE + "/" + parsed.netloc + (parsed.path or "") + ("?" + parsed.query if parsed.query else "")
+        part = fpath + ".part"
+        try:
+            req = urllib.request.Request(proxy, headers={"User-Agent": UA, "Accept": "*/*"})
+            with urllib.request.urlopen(req, timeout=120) as r, open(part, "wb") as f:
+                while True:
+                    chunk = r.read(262144)
+                    if not chunk:
+                        break
+                    f.write(chunk)
+            if os.path.getsize(part) < 1024:
+                raise RuntimeError("downloaded file too small")
+            os.replace(part, fpath)
+            log("video saved %s (%d KB)" % (fname, os.path.getsize(fpath) // 1024))
+            done += 1
+        except Exception as e:  # noqa: BLE001
+            try:
+                if os.path.exists(part):
+                    os.remove(part)
+            except OSError:
+                pass
+            log("video download failed %s: %s" % (fname, e))
+    return done
+
+
 def collect(user: str, snap_dir: str, max_pages: int):
     html_dir = os.path.join(snap_dir, "html")
     json_dir = os.path.join(snap_dir, "json")
@@ -217,6 +294,7 @@ def collect(user: str, snap_dir: str, max_pages: int):
                     known.add(m.group(1))
 
     new: dict[str, dict] = {}
+    recent: dict[str, dict] = {}
     cursor = None
     seen_cursors = set()
     wanted = user.lower()
@@ -235,6 +313,7 @@ def collect(user: str, snap_dir: str, max_pages: int):
             author = (st.get("author") or {}).get("screen_name") or ""
             if author.lower() != wanted:
                 continue
+            recent.setdefault(sid, st)
             if sid in known:
                 hit_known = True
                 continue
@@ -245,7 +324,7 @@ def collect(user: str, snap_dir: str, max_pages: int):
             break
         seen_cursors.add(bottom)
         cursor = bottom
-    return known, list(new.values())
+    return known, list(new.values()), list(recent.values())
 
 
 def main() -> int:
@@ -262,7 +341,7 @@ def main() -> int:
     os.makedirs(json_dir, exist_ok=True)
     os.makedirs(html_dir, exist_ok=True)
 
-    known, statuses = collect(args.user, snap, max(1, args.pages))
+    known, statuses, recent = collect(args.user, snap, max(1, args.pages))
     statuses.sort(key=lambda s: (str(s.get("created_at") or ""), int(s.get("id") or 0)))
     added = 0
     for st in statuses:
@@ -298,7 +377,10 @@ def main() -> int:
             with open(jpath, "w", encoding="utf-8") as f:
                 json.dump(payload, f, ensure_ascii=False)
         added += 1
-    log("existing %d, fetched new %d, written %d" % (len(known), len(statuses), added))
+    videos = 0
+    for st in recent:
+        videos += ensure_videos(st, snap, args.dry_run)
+    log("existing %d, fetched new %d, written %d, videos %d" % (len(known), len(statuses), added, videos))
     return 0
 
 
