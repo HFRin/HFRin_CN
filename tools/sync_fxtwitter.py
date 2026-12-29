@@ -22,7 +22,9 @@ import urllib.parse
 import urllib.request
 from datetime import datetime, timezone
 
-API_BASE = "https://api.fxtwitter.com/2/profile/{user}/statuses"
+# 默认走服务器上的只读中转（GitHub Actions 出口 IP 会被 FxEmbed 直接返回 404）；
+# 可通过环境变量 FX_API_BASE 覆盖，直连 api.fxtwitter.com 作为最后兜底。
+DEFAULT_API_BASES = ["https://hrt.hfserver.top/fx-relay", "https://api.fxtwitter.com"]
 UA = "HFRinTracker-ArchiveSync/1.0 (+https://twitter.hfrin.com/)"
 
 
@@ -50,31 +52,38 @@ def http_json(url: str, timeout: int = 30) -> dict:
         return json.loads(r.read().decode("utf-8", "replace"))
 
 
-def fetch_page(user: str, cursor: str | None = None, retries: int = 6):
-    params = [("with_replies", "1"), ("limit", "20")]
-    if cursor:
-        params.append(("cursor", cursor))
-    url = API_BASE.format(user=urllib.parse.quote(user)) + "?" + urllib.parse.urlencode(params)
+def api_bases() -> list[str]:
+    env = os.environ.get("FX_API_BASE", "").strip()
+    bases = [env] if env else list(DEFAULT_API_BASES)
+    for b in DEFAULT_API_BASES:
+        if b not in bases:
+            bases.append(b)
+    return [b.rstrip("/") for b in bases if b]
+
+
+def statuses_url(base: str, user: str, query: list[tuple[str, str]]) -> str:
+    return base + "/2/profile/" + urllib.parse.quote(user) + "/statuses?" + urllib.parse.urlencode(query)
+
+
+def fetch_page(user: str, cursor: str | None = None, retries: int = 4):
+    variants = [[("with_replies", "1"), ("limit", "20")], [("limit", "20")]]
     last = ""
     for attempt in range(retries):
-        try:
-            data = http_json(url)
-            if isinstance(data, dict) and data.get("code") == 200 and isinstance(data.get("results"), list) and data.get("results"):
-                return data
-            last = "code=%r" % (data.get("code") if isinstance(data, dict) else type(data).__name__)
-        except Exception as e:  # noqa: BLE001
-            last = "%s: %s" % (type(e).__name__, e)
-        # FxEmbed 的 with_replies 时间线偶发 500，降级为默认时间线再试一次
-        try:
-            alt_params = [("limit", "20")]
-            if cursor:
-                alt_params.append(("cursor", cursor))
-            alt_url = API_BASE.format(user=urllib.parse.quote(user)) + "?" + urllib.parse.urlencode(alt_params)
-            alt = http_json(alt_url)
-            if isinstance(alt, dict) and alt.get("code") == 200 and isinstance(alt.get("results"), list) and alt.get("results"):
-                return alt
-        except Exception as e:  # noqa: BLE001
-            last = "%s: %s" % (type(e).__name__, e)
+        for base in api_bases():
+            for params in variants:
+                q = list(params)
+                if cursor:
+                    q.append(("cursor", cursor))
+                url = statuses_url(base, user, q)
+                try:
+                    data = http_json(url)
+                    if isinstance(data, dict) and data.get("code") == 200 and isinstance(data.get("results"), list) and data.get("results"):
+                        return data
+                    last = "%s -> code=%r" % (base, data.get("code") if isinstance(data, dict) else type(data).__name__)
+                except urllib.error.HTTPError as e:
+                    last = "%s -> HTTP %s" % (base, e.code)
+                except Exception as e:  # noqa: BLE001
+                    last = "%s -> %s: %s" % (base, type(e).__name__, e)
         time.sleep(2 + attempt * 2)
     log("page fetch failed after %d tries: %s" % (retries, last))
     return None
