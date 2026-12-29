@@ -24,8 +24,8 @@ from datetime import datetime, timezone
 
 # 默认走服务器上的只读中转（GitHub Actions 出口 IP 会被 FxEmbed 直接返回 404）；
 # 可通过环境变量 FX_API_BASE 覆盖，直连 api.fxtwitter.com 作为最后兜底。
-DEFAULT_API_BASES = ["https://hrt.hfserver.top/fx-relay", "https://api.fxtwitter.com"]
-FX_CDN_BASE = os.environ.get("FX_CDN_BASE", "https://hrt.hfserver.top/fx-relay/fx-cdn").rstrip("/")
+DEFAULT_API_BASES = ["https://fx.hfrin.com/fx-relay", "https://api.fxtwitter.com"]
+FX_CDN_BASE = os.environ.get("FX_CDN_BASE", "https://fx.hfrin.com/fx-relay/fx-cdn").rstrip("/")
 UA = "HFRinTracker-ArchiveSync/1.0 (+https://twitter.hfrin.com/)"
 
 
